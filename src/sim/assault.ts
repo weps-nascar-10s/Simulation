@@ -149,6 +149,9 @@ const BOSS_ENEMY_ALIASES: Record<string, string> = {
   브랑그: '30024',
   마리오: '30012',
   도살자: '30007',
+  침식체: '30009',
+  엽석연: '30042',
+  '연옥을 누비는 자': '30052',
 };
 
 export function findBossDef(index: DatasetIndex, bossName: string): { def: number; enemyId: string; enemyName: string } | null {
@@ -300,7 +303,7 @@ export function runAssaultEstimate(index: DatasetIndex, preset: PartyPreset, opt
     state.activeIndex = options.characterIndex;
     const combatant = state.combatants[options.characterIndex]!;
     townStats = combatant.townStats;
-    activeEffects = [...combatant.activeEffects, ...activeAbilityEffectsForCharacter(index, preset, options.characterIndex)];
+    activeEffects = [...combatant.activeEffects, ...activeAbilityEffectsForCharacter(index, preset, options.characterIndex, { tags: new Set(['stunned', 'chain', 'ultimate', 'ex', 'basic', 'dodge', 'swap']) })];
     enemy = state.enemy;
     config = state.config;
     level = character.level;

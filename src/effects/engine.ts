@@ -119,7 +119,7 @@ export interface ActiveEffectModifiers {
   unknownTargets: string[];
 }
 
-export function gatherModifiers(active: ActiveEffect[], index: number, now: number): ActiveEffectModifiers {
+export function gatherModifiers(active: ActiveEffect[], index: number, now: number, tags?: ReadonlySet<string>): ActiveEffectModifiers {
   const out: ActiveEffectModifiers = {
     statModifiers: [],
     dmgBonus: 0,
@@ -132,6 +132,7 @@ export function gatherModifiers(active: ActiveEffect[], index: number, now: numb
   };
   for (const effect of activeFor(active, index, now)) {
     const def = effect.definition;
+    if (def.condition && !(tags?.has(def.condition))) continue;
     const magnitude = def.magnitude * effect.stacks;
     if (STAT_TARGETS.has(def.target_stat)) {
       out.statModifiers.push({
@@ -162,8 +163,8 @@ export function gatherModifiers(active: ActiveEffect[], index: number, now: numb
 }
 
 /** Recomputed combat stats: frozen town stats plus active effect modifiers. */
-export function combatStats(town: StatBlock, active: ActiveEffect[], index: number, now: number): StatBlock {
-  const mods = gatherModifiers(active, index, now).statModifiers;
+export function combatStats(town: StatBlock, active: ActiveEffect[], index: number, now: number, tags?: ReadonlySet<string>): StatBlock {
+  const mods = gatherModifiers(active, index, now, tags).statModifiers;
   return aggregateStats(town, mods).stats;
 }
 

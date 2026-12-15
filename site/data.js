@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "meta": {
     "datasetVersion": "0.3.0+3.5.1",
     "gameVersion": "3.5.1",
-    "generatedAt": "2026-12-15T08:07:16.341Z"
+    "generatedAt": "2026-12-15T08:22:23.347Z"
   },
   "seasons": [
     {
@@ -56,7 +56,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 75669077,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "흰페이",
@@ -111,7 +111,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 75669077,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "브랑그",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 75669077,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "흰페이",
@@ -181,7 +181,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 75669077,
-          "def": null
+          "def": 952.8
         }
       ]
     },
@@ -196,7 +196,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 84885182,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "흰페이",
@@ -276,7 +276,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 89735764,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "브랑그",
@@ -416,7 +416,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 116413965,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "프리스트",
@@ -496,7 +496,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 161506628,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "핀드",
@@ -516,7 +516,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 161506628,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "브랑그",
@@ -576,7 +576,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 130965710,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "사냥꾼",
@@ -636,7 +636,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 161506628,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "빨페이",
@@ -676,12 +676,12 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 194023275,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "엽석연",
           "hp": 179451809,
-          "def": null
+          "def": 952.8
         }
       ]
     },
@@ -736,7 +736,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 197396989,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "베스퍼",
@@ -756,7 +756,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 197396989,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "모독자",
@@ -781,7 +781,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 197396989,
-          "def": null
+          "def": 952.8
         }
       ]
     },
@@ -801,7 +801,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 197396989,
-          "def": null
+          "def": 952.8
         }
       ]
     },
@@ -841,7 +841,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 194023275,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "기르타(융합)",
@@ -861,7 +861,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 210855875,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "프리스트",
@@ -916,7 +916,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 206369580,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "잔불(융합)",
@@ -941,7 +941,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 206369580,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "잔불(융합)",
@@ -961,7 +961,7 @@ window.SITE_DATA = {
         {
           "name": "연옥을 누비는 자",
           "hp": 170120999,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "잔불",
@@ -986,7 +986,7 @@ window.SITE_DATA = {
         {
           "name": "침식체",
           "hp": 232827930,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "베스퍼",
@@ -1011,7 +1011,7 @@ window.SITE_DATA = {
         {
           "name": "연옥을 누비는 자",
           "hp": 196982210,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "티폰",
@@ -1036,7 +1036,7 @@ window.SITE_DATA = {
         {
           "name": "연옥을 누비는 자",
           "hp": 196982210,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "잔불",
@@ -1086,7 +1086,7 @@ window.SITE_DATA = {
         {
           "name": "엽석연",
           "hp": 224314761,
-          "def": null
+          "def": 952.8
         },
         {
           "name": "기르타",

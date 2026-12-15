@@ -31,6 +31,20 @@ const ELEMENTS: Record<string, ElementKey> = {
 const CONDITIONAL =
   /\b(when|whenever|upon|after|while|if|for each|each stack|per stack|for\s+\d+(?:\.\d+)?\s*s(?:ec(?:onds?)?)?|stacking|stacks?|can trigger|once every|cooldown|lasts?)\b/i;
 
+function engineConditionTag(sentence: string): string | null {
+  const text = sentence.toLowerCase();
+  if (/stun/.test(text)) return 'stunned';
+  if (/chain/.test(text)) return 'chain';
+  if (/ultimate/.test(text)) return 'ultimate';
+  if (/ex special/.test(text)) return 'ex';
+  if (/dodge/.test(text)) return 'dodge';
+  if (/basic attack/.test(text)) return 'basic';
+  if (/swap/.test(text)) return 'swap';
+  if (/behind/.test(text)) return 'behind';
+  if (/hp.*(50|half)|below 50|less than 50/.test(text)) return 'hp_low';
+  return null;
+}
+
 type TargetStat = EffectDefinition['target_stat'];
 
 /** How a parsed subject turns its number into an effect magnitude. */
@@ -102,6 +116,7 @@ function makeEffect(
   input: EnginePassiveInput,
   refinement: number,
   index: number,
+  condition: string | null = null,
 ): EffectDefinition | null {
   const scaled = toMagnitude(info, value, isPercent);
   if (!scaled || scaled.magnitude <= 0) return null;
@@ -118,7 +133,7 @@ function makeEffect(
     operation: scaled.operation,
     target: info.target,
     trigger: 'always',
-    condition: null,
+    condition,
     duration_sec: null,
     max_stacks: 1,
     stack_rule: 'none',
@@ -136,7 +151,9 @@ function parseEffects(input: EnginePassiveInput, refinement: number, description
   const effects: EffectDefinition[] = [];
 
   for (const sentence of description.split(/(?<=[.!?])\s+/)) {
-    if (CONDITIONAL.test(sentence)) continue;
+    const conditional = CONDITIONAL.test(sentence);
+    const condition = conditional ? engineConditionTag(sentence) : null;
+    if (conditional && condition === null) continue;
     // Some passives put two unconditional clauses in one sentence:
     // "CRIT Rate increases by 25%, and Electric DMG increases by 15%."
     for (const rawClause of sentence.split(/,\s+and\s+/i)) {
@@ -146,7 +163,7 @@ function parseEffects(input: EnginePassiveInput, refinement: number, description
 
       const info = parseSubject(match[1]!);
       if (!info) continue;
-      const effect = makeEffect(info, Number(match[2]), match[3] === '%', input, refinement, effects.length);
+      const effect = makeEffect(info, Number(match[2]), match[3] === '%', input, refinement, effects.length, condition);
       if (effect) effects.push(effect);
     }
   }

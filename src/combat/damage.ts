@@ -35,6 +35,7 @@ export interface DamageInput {
    * the timeline stun check with a blended multiplier.
    */
   stunUptime?: number;
+  contextTags?: ReadonlySet<string>;
 }
 
 export interface DamageResult {
@@ -51,8 +52,8 @@ export function expectedCritMultiplier(critRate: number, critDmg: number): numbe
 
 export function calculateDamage(input: DamageInput): DamageResult {
   const { action, enemy, config, time } = input;
-  const stats = combatStats(input.townStats, input.activeEffects, input.attackerIndex, time);
-  const effects = gatherModifiers(input.activeEffects, input.attackerIndex, time);
+  const stats = combatStats(input.townStats, input.activeEffects, input.attackerIndex, time, input.contextTags);
+  const effects = gatherModifiers(input.activeEffects, input.attackerIndex, time, input.contextTags);
   const element: ElementKey = input.attackerElement ?? action.element;
 
   const base = stats.atk * action.atkMultiplier;

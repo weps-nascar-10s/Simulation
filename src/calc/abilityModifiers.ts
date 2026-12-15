@@ -75,16 +75,33 @@ function makeEffect(gameId: number, abilityName: string, target: string, magnitu
   return { definition, stacks: 1, appliedAt: 0, expiresAt: null, targetIndexes: [] };
 }
 
+function conditionTag(clause: string): string | null {
+  const text = clause.toLowerCase();
+  if (/hp.*(50|half)|below 50|less than 50/.test(text)) return 'hp_low';
+  if (/behind/.test(text)) return 'behind';
+  if (/stun/.test(text)) return 'stunned';
+  if (/chain/.test(text)) return 'chain';
+  if (/ultimate/.test(text)) return 'ultimate';
+  if (/ex special/.test(text)) return 'ex';
+  return null;
+}
+
+export interface AdditionalAbilityRuntimeContext {
+  tags?: ReadonlySet<string>;
+}
+
 export function activeAbilityEffectsForCharacter(
   index: DatasetIndex,
   preset: PartyPreset,
   characterIndex: number,
+  context: AdditionalAbilityRuntimeContext = {},
 ): ActiveEffect[] {
   const members = getPartyMembers(preset.characters.map((c) => index.characters.get(c.characterId)!.gameId), index);
   const activations = evaluatePartyAbilities(members);
   const member = members[characterIndex];
   if (!member) return [];
   const activeAbilities = activations.filter((entry) => entry.gameId === member.gameId && entry.active);
+  const runtimeTags = context.tags ?? new Set(['stunned', 'chain', 'ultimate', 'ex', 'basic', 'dodge', 'swap']);
 
   const effects: ActiveEffect[] = [];
   let effectIndex = 0;
@@ -98,6 +115,8 @@ export function activeAbilityEffectsForCharacter(
       const increaseMatches = [...clause.matchAll(/(?:increases?|boosted|enhanced|raised)\s*(?:by)?\s*(\d+(?:\.\d+)?)\s*%/gi)].map((match) => Number(match[1]) / 100);
       const percents = increaseMatches.length > 0 ? increaseMatches : [...clause.matchAll(/(\d+(?:\.\d+)?)\s*%/g)].map((match) => Number(match[1]) / 100);
       if (percents.length === 0) continue;
+      const clauseTag = conditionTag(clause);
+      if (clauseTag && !runtimeTags.has(clauseTag)) continue;
       const inferred = inferTarget(clause);
       if (!inferred.target) continue;
       for (const percent of percents) {
