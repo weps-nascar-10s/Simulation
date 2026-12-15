@@ -194,6 +194,7 @@ function main(): void {
     resistance: numberArg(args, 'resistance', 0),
     mechanicScore: numberArg(args, 'mechanic', 0),
     manualStats,
+    mode: (String(args.get('mode') ?? 'trial') as 'trial' | 'adversity'),
   });
 
   if (args.has('json')) {

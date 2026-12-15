@@ -1,9 +1,10 @@
+import { calculate as calculateAssault } from './calc.js';
+
 (() => {
   'use strict';
 
   const DATA = window.SITE_DATA;
   const $ = (id) => document.getElementById(id);
-  const DEF_CONSTANT = 794;
   const DEFAULT_DEF = 952.8;
   const ELEMENT_LABEL = {
     physical: '물리',
@@ -284,60 +285,35 @@
     const enemyDef = readNumber('enemyDef', '적 방어력', { min: 0 });
     const resistance = readNumber('resistance', '원소 저항');
     const mechanic = readNumber('mechanic', '기믹 점수', { min: 0 });
+    const assaultMode = $('assaultMode') ? $('assaultMode').value : 'trial';
 
-    const defMultiplier = DEF_CONSTANT / (
-      DEF_CONSTANT + Math.max(0, enemyDef * (1 - character.defReduction) * (1 - character.penRatio) - character.penFlat)
-    );
-    const critMultiplier = 1 + Math.min(Math.max(character.critRate, 0), 1) * Math.max(character.critDmg, 0);
-    const resMultiplier = Math.max(0, 1 + character.resPen - resistance);
-    const stunMultiplier = 1 + (0.5 + character.stunDmgBonus) * stunUptime;
-    const baseDamage = character.atk * (coefficient / 100);
-    const directDamage = baseDamage * defMultiplier * (1 + character.dmgBonus) * critMultiplier * resMultiplier * stunMultiplier;
-    const anomalyDamage = anomalyCoefficient > 0
-      ? character.atk * (anomalyCoefficient / 100) * (character.anomalyMastery / 100)
-        * (1 + (character.level - 1) / 59) * 1.15
-        * defMultiplier * resMultiplier * stunMultiplier
-      : 0;
-    const perRotation = directDamage + anomalyDamage;
-    const rotations = time / rotation;
-    const total = perRotation * rotations;
-    const scored = scoreDamage(total, boss.hp, DATA.score.bars);
-    const damageScore = scored.score;
-    const totalScore = damageScore + Math.round(mechanic);
-    const rank = rankFor(totalScore);
-    const defSource = Math.abs(enemyDef - (boss.def ?? DEFAULT_DEF)) < 0.05
-      ? (boss.def == null ? '기본 952.8' : 'Nanoka 적 Lv.70')
-      : '사용자 입력';
-
-    return {
-      boss,
+    const result = calculateAssault(DATA, {
+      boss: { name: boss.name, hp: boss.hp },
+      enemyDef,
       character,
-      skillCharacterName: currentSkillCharacter().name,
-      coefficient,
+      skillCoefficient: coefficient,
       rotation,
       time,
       stunUptime,
       anomalyCoefficient,
-      enemyDef,
       resistance,
       mechanic,
-      defMultiplier,
-      critMultiplier,
-      resMultiplier,
-      stunMultiplier,
-      directDamage,
-      anomalyDamage,
-      perRotation,
-      rotations,
-      total,
-      damageScore,
-      totalScore,
-      rank,
-      scored,
-      defSource,
-      move: currentMove(),
-      mode: $('mode').value,
-    };
+      mode: assaultMode,
+    });
+
+    const defSource = Math.abs(enemyDef - (boss.def ?? DEFAULT_DEF)) < 0.05
+      ? (boss.def == null ? '기본 952.8' : 'Nanoka 적 Lv.70')
+      : '사용자 입력';
+
+    result.boss = boss;
+    result.character = character;
+    result.skillCharacterName = currentSkillCharacter().name;
+    result.coefficient = coefficient;
+    result.defSource = defSource;
+    result.move = currentMove();
+    result.mode = $('mode').value;
+    result.assaultMode = assaultMode;
+    return result;
   }
 
   function render(result) {
@@ -441,6 +417,8 @@
     fillSkills();
     fillManualFromCharacter();
     $('mode').addEventListener('change', syncMode);
+    const assaultModeSelect = $('assaultMode');
+    if (assaultModeSelect) assaultModeSelect.addEventListener('change', run);
     $('skillLevel').addEventListener('input', syncMove);
     $('skillUses').addEventListener('input', syncMove);
     $('skill').addEventListener('input', () => {

@@ -54,6 +54,8 @@ export interface AssaultOptions {
   mechanicScore?: number;
   /** When set, use these stats instead of a party preset. */
   manualStats?: AssaultManualStats;
+  /** Trial (격전) or Adversity (절망) mode. Adversity unlocks after 9 trial stars. */
+  mode?: 'trial' | 'adversity';
 }
 
 export interface AssaultOutput {
@@ -84,6 +86,7 @@ export interface AssaultOutput {
     resistance: number;
     mechanicScore: number;
     manual: boolean;
+    mode: 'trial' | 'adversity';
   };
   damage: {
     perRotation: number;
@@ -225,6 +228,9 @@ export function runAssaultEstimate(index: DatasetIndex, preset: PartyPreset, opt
   if (!Number.isFinite(resistance)) throw new Error('Resistance must be a number');
   const mechanicScore = options.mechanicScore ?? 0;
   if (!Number.isFinite(mechanicScore) || mechanicScore < 0) throw new Error('Mechanic score must be non-negative');
+  const mode = options.mode ?? 'trial';
+  if (mode !== 'trial' && mode !== 'adversity') throw new Error('Mode must be trial or adversity');
+  const thresholds = mode === 'adversity' ? index.assault.score.adversity_thresholds : index.assault.score.thresholds;
 
   let characterInfo: AssaultOutput['character'];
   let townStats: StatBlock;
@@ -348,7 +354,7 @@ export function runAssaultEstimate(index: DatasetIndex, preset: PartyPreset, opt
   const rotations = timeLimit / options.rotationTime;
   const total = perRotation * rotations;
   const dps = total / timeLimit;
-  const damageScore = scoreAssaultDamage(total, boss.hp, index.assault);
+  const damageScore = scoreAssaultDamage(total, boss.hp, index.assault, thresholds);
   const totalScore = Math.min(index.assault.score.max_damage_score, damageScore.score + Math.round(mechanicScore));
 
   const assumptions = [
@@ -383,6 +389,7 @@ export function runAssaultEstimate(index: DatasetIndex, preset: PartyPreset, opt
       resistance,
       mechanicScore,
       manual: Boolean(options.manualStats),
+      mode,
     },
     damage: {
       perRotation,

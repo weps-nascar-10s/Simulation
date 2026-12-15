@@ -81,6 +81,7 @@ const data = {
     maxDamageScore: dataset.assault.score.max_damage_score,
     totalHpMultiplier: dataset.assault.score.total_hp_multiplier,
     thresholds: dataset.assault.score.thresholds,
+    adversityThresholds: dataset.assault.score.adversity_thresholds,
     bars: dataset.assault.score.bars.map((bar) => ({
       hpMultiplier: bar.hp_multiplier,
       points: bar.points,

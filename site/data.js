@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "meta": {
     "datasetVersion": "0.3.0+3.5.1",
     "gameVersion": "3.5.1",
-    "generatedAt": "2026-12-15T04:01:05.198Z"
+    "generatedAt": "2026-12-15T06:00:04.191Z"
   },
   "seasons": [
     {
@@ -1133,6 +1133,11 @@ window.SITE_DATA = {
       "b": 6000,
       "a": 14000,
       "s": 20000
+    },
+    "adversityThresholds": {
+      "b": 10000,
+      "a": 20000,
+      "s": 30000
     },
     "bars": [
       {
