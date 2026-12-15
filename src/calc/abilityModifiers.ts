@@ -73,7 +73,7 @@ export function activeAbilityEffectsForCharacter(
   let effectIndex = 0;
   for (const activation of activeAbilities) {
     const raw = structuredRaw(member.gameId) ?? activation.effectText;
-    const clauses = raw.split(/(?<=[.!?])\s+|\n+/).filter(Boolean);
+    const clauses = raw.split(/(?<=[.!?])\s+|\n+|,|;/).filter(Boolean);
     for (const clause of clauses) {
       const percents = [...clause.matchAll(/(\d+(?:\.\d+)?)\s*%/g)].map((match) => Number(match[1]) / 100);
       if (percents.length === 0) continue;

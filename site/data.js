@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "meta": {
     "datasetVersion": "0.3.0+3.5.1",
     "gameVersion": "3.5.1",
-    "generatedAt": "2026-12-15T07:35:22.073Z"
+    "generatedAt": "2026-12-15T07:39:10.397Z"
   },
   "seasons": [
     {
