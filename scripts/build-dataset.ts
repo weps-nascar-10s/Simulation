@@ -270,18 +270,32 @@ function loadZsimMotion(): Array<{ gameId: number; damageRatio: number; ticks: n
   const file = join(ROOT, 'data', 'normalized', 'zsim-skill-motion.json');
   if (!existsSync(file)) return [];
   try {
-    return JSON.parse(readFileSync(file, 'utf8')) as Array<{ gameId: number; damageRatio: number; ticks: number }>;
+    return JSON.parse(readFileSync(file, 'utf8')) as Array<{
+      gameId: number;
+      damageRatio: number;
+      ticks: number;
+      swapCancelTicks?: number;
+      energyCost?: number;
+      energyGain?: number;
+      energyThreshold?: number;
+      decibelCost?: number;
+      decibelGain?: number;
+      decibelThreshold?: number;
+      feverGain?: number;
+      maxRepeatTimes?: number;
+      doImmediately?: boolean;
+    }>;
   } catch {
     return [];
   }
 }
 
-function buildSkillMoves(detail: NanokaDetail, gameId: number, motionRows: Array<{ gameId: number; damageRatio: number; ticks: number }>): CharacterSkillMove[] {
+function buildSkillMoves(detail: NanokaDetail, gameId: number, motionRows: Array<{ gameId: number; damageRatio: number; ticks: number; swapCancelTicks?: number; energyCost?: number; energyGain?: number; energyThreshold?: number; decibelCost?: number; decibelGain?: number; decibelThreshold?: number; feverGain?: number; maxRepeatTimes?: number; doImmediately?: boolean }>): CharacterSkillMove[] {
   const moves: CharacterSkillMove[] = [];
   const motionByRatio = new Map(
     motionRows
       .filter((row) => row.gameId === gameId)
-      .map((row) => [row.damageRatio.toFixed(6), row.ticks] as const),
+      .map((row) => [row.damageRatio.toFixed(6), row] as const),
   );
   for (const [slot, block] of Object.entries(detail.skill ?? {})) {
     for (const item of block.description ?? []) {
@@ -312,14 +326,17 @@ function buildSkillMoves(detail: NanokaDetail, gameId: number, motionRows: Array
       const basePercent = hits.reduce((sum, hit) => sum + hit.basePercent, 0);
       const growthPercent = hits.reduce((sum, hit) => sum + hit.growthPercent, 0);
       let durationTicks: number | null = 0;
+      const motionRowsForMove: Array<(typeof motionRows)[number]> = [];
       for (const hit of hits) {
-        const ticks = motionByRatio.get((hit.basePercent / 100).toFixed(6));
-        if (ticks === undefined) {
+        const row = motionByRatio.get((hit.basePercent / 100).toFixed(6));
+        if (row === undefined) {
           durationTicks = null;
           break;
         }
-        durationTicks = (durationTicks ?? 0) + ticks;
+        durationTicks = (durationTicks ?? 0) + row.ticks;
+        motionRowsForMove.push(row);
       }
+      const firstMotion = motionRowsForMove[0];
       const slug = stripMarkup(item.name)
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
@@ -335,6 +352,16 @@ function buildSkillMoves(detail: NanokaDetail, gameId: number, motionRows: Array
         maxLevel: 16,
         durationTicks,
         durationSec: durationTicks === null ? null : durationTicks / 60,
+        swapCancelTicks: firstMotion?.swapCancelTicks ?? 0,
+        energyCost: firstMotion?.energyCost ?? 0,
+        energyGain: firstMotion?.energyGain ?? 0,
+        energyThreshold: firstMotion?.energyThreshold ?? 0,
+        decibelCost: firstMotion?.decibelCost ?? 0,
+        decibelGain: firstMotion?.decibelGain ?? 0,
+        decibelThreshold: firstMotion?.decibelThreshold ?? 0,
+        feverGain: firstMotion?.feverGain ?? 0,
+        maxRepeatTimes: firstMotion?.maxRepeatTimes ?? 1,
+        doImmediately: firstMotion?.doImmediately ?? false,
       });
     }
   }

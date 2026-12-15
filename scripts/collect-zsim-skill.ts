@@ -64,6 +64,15 @@ const motion = rows
     ticks: Number(row.ticks),
     swapCancelTicks: Number(row.swap_cancel_ticks || 0),
     hitTimes: row.hit_times,
+    energyCost: Number(row.sp_consume || 0),
+    energyGain: Number(row.sp_recovery || 0),
+    energyThreshold: Number(row.sp_threshold || 0),
+    decibelCost: Number(row.adrenaline_consume || 0),
+    decibelGain: Number(row.adrenaline_recovery || 0),
+    decibelThreshold: Number(row.adrenaline_threshold || 0),
+    feverGain: Number(row.fever_recovery || 0),
+    maxRepeatTimes: Number(row.max_repeat_times || 1),
+    doImmediately: row.do_immediately === 'TRUE',
   }))
   .filter((row) => Number.isFinite(row.gameId) && Number.isFinite(row.damageRatio) && Number.isFinite(row.ticks) && row.ticks >= 0);
 

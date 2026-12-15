@@ -53,6 +53,26 @@ export interface CharacterSkillMove {
   durationTicks?: number | null;
   /** ZSim measured animation length in seconds, when available. */
   durationSec?: number | null;
+  /** Energy consumed by the move. */
+  energyCost?: number;
+  /** Energy gained by the move. */
+  energyGain?: number;
+  /** Energy threshold required to use the move. */
+  energyThreshold?: number;
+  /** Decibel consumed by the move. */
+  decibelCost?: number;
+  /** Decibel gained by the move. */
+  decibelGain?: number;
+  /** Decibel threshold required to use the move. */
+  decibelThreshold?: number;
+  /** Fever gained by the move. */
+  feverGain?: number;
+  /** Swap cancel time in ticks. */
+  swapCancelTicks?: number;
+  /** Maximum repeat count. */
+  maxRepeatTimes?: number;
+  /** Whether the move can be used immediately. */
+  doImmediately?: boolean;
 }
 
 export interface CharacterCoreLevel {

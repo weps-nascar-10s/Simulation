@@ -30,6 +30,16 @@ function skillMovesOf(record: { skillMoves: CharacterRecord['skillMoves'] }) {
     growthPercent: move.growthPercent,
     maxLevel: move.maxLevel,
     durationSec: move.durationSec ?? null,
+    energyCost: move.energyCost ?? 0,
+    energyGain: move.energyGain ?? 0,
+    energyThreshold: move.energyThreshold ?? 0,
+    decibelCost: move.decibelCost ?? 0,
+    decibelGain: move.decibelGain ?? 0,
+    decibelThreshold: move.decibelThreshold ?? 0,
+    feverGain: move.feverGain ?? 0,
+    swapCancelTicks: move.swapCancelTicks ?? 0,
+    maxRepeatTimes: move.maxRepeatTimes ?? 1,
+    doImmediately: move.doImmediately ?? false,
   }));
 }
 

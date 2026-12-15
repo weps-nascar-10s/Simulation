@@ -1,6 +1,6 @@
 import { loadDataset, indexDataset } from '../src/data/dataset.ts';
 import { readFileSync } from 'node:fs';
-import { optimizeAssaultParty } from '../src/ai/assaultOptimizer.ts';
+import { optimizeAssaultSequence } from '../src/ai/assaultSequenceOptimizer.ts';
 
 const args = process.argv.slice(2);
 function getArg(name: string): string | undefined {
@@ -15,17 +15,16 @@ const preset = JSON.parse(readFileSync(presetPath, 'utf8'));
 const season = Number(getArg('--season') ?? 30);
 const bossIndex = Number(getArg('--boss') ?? 0);
 const skillLevel = Number(getArg('--skill-level') ?? 12);
-const skillUses = Number(getArg('--skill-uses') ?? 2);
 const timeLimit = Number(getArg('--time') ?? 180);
 const stunUptime = Number(getArg('--stun-uptime') ?? 1);
 
-const result = optimizeAssaultParty(index, preset, {
+const result = optimizeAssaultSequence(index, preset, {
   season,
   bossIndex,
   skillLevel,
-  skillUses,
   timeLimit,
   stunUptime,
+  beamWidth: 96,
 });
 
 console.log(JSON.stringify(result, null, 2));
