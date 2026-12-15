@@ -17,6 +17,7 @@
     "sim": "node scripts/sim.ts",
     "assault": "node scripts/assault.ts",
     "collect:assault": "node scripts/collect-assault.ts",
+    "collect:additional-abilities": "node scripts/collect-additional-abilities.ts",
     "ui": "node scripts/serve.ts",
     "report": "node scripts/report.ts",
     "typecheck": "tsc --noEmit",
