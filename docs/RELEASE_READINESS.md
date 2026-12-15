@@ -42,7 +42,7 @@
 | 검사 | 결과 |
 | --- | --- |
 | `npm run typecheck` | 통과 |
-| `npm test` | 73/73 통과 |
+| `npm test` | 77/77 통과 |
 | `node scripts/build-dataset.ts` | 캐릭터 65, 엔진 109, 세트 32, 아이템 576, 적 283, 스킬 793, 강습전 시즌 53·점수표 29칸 |
 | `node scripts/validate-dataset.ts` | error 0, warning 0, info 3 (빈 미래 시즌·스킬 수 포함) |
 | `node scripts/demo.ts` | Lockspring Lv.70 전투 승리(약 25초) |
