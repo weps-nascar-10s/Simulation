@@ -1,0 +1,38 @@
+{
+  "dataset_version": "0.3.0+3.5.1",
+  "game_version": "3.5.1",
+  "generated_at": "2026-12-15T03:38:41.937Z",
+  "sources": {
+    "nanoka": {
+      "collected_at": "2026-12-15T02:27:00.740Z",
+      "url": "https://zzz.nanoka.cc"
+    },
+    "nanoka_monsters": {
+      "collected_at": "2026-12-15T02:27:01.440Z",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/monster.json"
+    },
+    "enka": {
+      "collected_at": "2026-12-11T19:42:37.787Z",
+      "url": "https://github.com/EnkaNetwork/API-docs"
+    },
+    "assault": {
+      "collected_at": "2026-12-15T03:12:38.926Z",
+      "url": "https://docs.google.com/spreadsheets/d/135f_Nq_LW8QUEg1e6pE1JFWPEICoqaf0GOgZPBuanKw/htmlview"
+    }
+  },
+  "counts": {
+    "characters": 65,
+    "engines": 109,
+    "discSets": 32,
+    "discItems": 576,
+    "enemies": 283,
+    "skills": 1865,
+    "skillMoves": 793,
+    "skillHits": 1215,
+    "coreLevels": 455,
+    "enginePassives": 109,
+    "engineAutoEffects": 37,
+    "assaultSeasons": 53,
+    "assaultScoreBars": 29
+  }
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ZZZ 강습전 점수 계산기</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23151b23'/><text y='70' x='50' text-anchor='middle' font-size='58' fill='%23f0b429'>Z</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>ZZZ 강습전 점수 계산기</h1>
+        <p id="meta" class="muted">데이터 로드 중…</p>
+      </div>
+      <div class="badges">
+        <span class="badge">서버 없이 실행</span>
+        <span class="badge warn">커뮤니티 점수표 기반 추정</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="panel-head">
+          <h2>강습전 점수 예측</h2>
+          <span class="muted">29칸 HP 바 · 캐릭터 스킬표 계수</span>
+        </div>
+
+        <div class="grid controls">
+          <label>
+            시즌
+            <select id="season"></select>
+          </label>
+          <label>
+            보스
+            <select id="boss"></select>
+          </label>
+          <label>
+            입력 모드
+            <select id="mode">
+              <option value="preset">예시 파티</option>
+              <option value="manual">수동 스탯</option>
+            </select>
+          </label>
+          <label>
+            딜러 / 스킬표 캐릭터
+            <select id="character"></select>
+          </label>
+          <label>
+            스킬
+            <select id="skillMove">
+              <option value="">직접 입력</option>
+            </select>
+          </label>
+          <label>
+            스킬 레벨
+            <input id="skillLevel" type="number" value="12" step="1" min="1" max="16" />
+          </label>
+          <label>
+            회전 내 사용 횟수
+            <input id="skillUses" type="number" value="1" step="0.1" min="0.1" />
+          </label>
+          <label>
+            스킬 계수 (%)
+            <input id="skill" type="number" value="3850" step="0.1" min="0.1" />
+          </label>
+          <label>
+            회전 시간 (초)
+            <input id="rotation" type="number" value="20" step="0.1" min="0.1" />
+          </label>
+          <label>
+            제한 시간 (초)
+            <input id="time" type="number" value="180" step="1" min="1" />
+          </label>
+          <label>
+            그로기 비중 (%)
+            <input id="stun" type="number" value="0" step="1" min="0" max="100" />
+          </label>
+          <label>
+            이상 계수 (%)
+            <input id="anomaly" type="number" value="0" step="0.01" min="0" />
+          </label>
+          <label>
+            적 방어력
+            <input id="enemyDef" type="number" value="952.8" step="0.1" min="0" />
+          </label>
+          <label>
+            원소 저항
+            <input id="resistance" type="number" value="0" step="0.01" />
+          </label>
+          <label>
+            기믹 점수
+            <input id="mechanic" type="number" value="0" step="1" min="0" />
+          </label>
+        </div>
+
+        <div id="manual" class="grid controls hidden">
+          <label>ATK <input id="manualAtk" type="number" value="5449.8" step="0.1" min="0" /></label>
+          <label>CRIT Rate (%) <input id="manualCritRate" type="number" value="100" step="0.1" min="0" /></label>
+          <label>CRIT DMG (%) <input id="manualCritDmg" type="number" value="293.4" step="0.1" min="0" /></label>
+          <label>DMG Bonus (%) <input id="manualDmgBonus" type="number" value="198" step="0.1" min="0" /></label>
+          <label>PEN Ratio (%) <input id="manualPenRatio" type="number" value="0" step="0.1" min="0" /></label>
+          <label>PEN Flat <input id="manualPenFlat" type="number" value="36" step="0.1" min="0" /></label>
+          <label>Anomaly Mastery <input id="manualMastery" type="number" value="97" step="0.1" min="0" /></label>
+          <label>RES PEN (%) <input id="manualResPen" type="number" value="35" step="0.1" min="0" /></label>
+          <label>DEF Reduction (%) <input id="manualDefReduction" type="number" value="41" step="0.1" min="0" /></label>
+          <label>Stun DMG Bonus (%) <input id="manualStunBonus" type="number" value="60" step="0.1" min="0" /></label>
+          <label>
+            원소
+            <select id="manualElement">
+              <option value="physical">물리</option>
+              <option value="fire">화염</option>
+              <option value="ice">냉기</option>
+              <option value="electric">전기</option>
+              <option value="ether">에테르</option>
+              <option value="wind">바람</option>
+              <option value="lumina">루미나</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="run" type="button">점수 계산</button>
+          <span class="muted">스킬을 고르면 Nanoka 스킬표에서 계수를 채웁니다. 수동 스탯 모드에서는 65명 스킬표를 고를 수 있습니다. 여러 스킬 회전은 계수를 직접 합산하세요.</span>
+        </div>
+        <p id="error" class="error hidden" role="alert"></p>
+
+        <div id="result" class="hidden" aria-live="polite">
+          <div id="summary" class="summary"></div>
+          <div class="columns">
+            <article class="panel">
+              <h2>피해</h2>
+              <div id="damage"></div>
+            </article>
+            <article class="panel">
+              <h2>점수</h2>
+              <div id="score"></div>
+            </article>
+          </div>
+          <article class="panel">
+            <h2>가정</h2>
+            <ul id="assumptions" class="notes"></ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="muted">
+      데이터 출처: Nanoka (캐릭터·스킬표·적), 공개 강습전 계산기/점수표 시트. 이 계산기는 추정기이며 공식 점수식이 아닙니다.
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

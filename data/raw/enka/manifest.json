@@ -1,0 +1,35 @@
+{
+  "site": "enka",
+  "collected_at": "2026-12-15T02:27:00.581Z",
+  "source": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz",
+  "entries": [
+    {
+      "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/avatars.json",
+      "status": 200,
+      "sha256": "526cb742ad2bcb465b01b5f456ab1f9909c50344802dad5369ed2a0d76dd6561",
+      "fetched_at": "2026-12-11T19:42:37.787Z",
+      "file": "avatars.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/weapons.json",
+      "status": 200,
+      "sha256": "f17651cf3002a4eeadd5315bde484d5dd06c7849ee71d66b3573eb5c177ac7b4",
+      "fetched_at": "2026-12-11T19:42:37.873Z",
+      "file": "weapons.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+      "status": 200,
+      "sha256": "5b4d54dc2e764141ef3b196d6f0b88973ffe6e79b8ba0c58fd9a0b5fbbc6ed82",
+      "fetched_at": "2026-12-11T19:42:37.971Z",
+      "file": "equipments.json"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/property.json",
+      "status": 200,
+      "sha256": "7c8a3607d2722146ee6f4e99d29d6686f6bb7aeeb432155a3208af5bf369147c",
+      "fetched_at": "2026-12-11T19:42:38.090Z",
+      "file": "property.json"
+    }
+  ]
+}

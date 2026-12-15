@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ZZZ Combat Simulator</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23151b23'/><text y='70' x='50' text-anchor='middle' font-size='58' fill='%23f0b429'>Z</text></svg>" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>ZZZ Combat Simulator</h1>
+        <p id="meta" class="muted">데이터 로드 중…</p>
+      </div>
+      <div class="badges">
+        <span class="badge warn">전투 모드 배율: fixture</span>
+        <span class="badge warn">전투 점수: 미검증</span>
+        <span class="badge">강습전: 스킬표 기반</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel" id="assaultPanel">
+        <div class="panel-head">
+          <h2>강습전 점수 예측</h2>
+          <span class="muted">시트 기반 추정 · 29칸 점수표 · 캐릭터 스킬표 계수</span>
+        </div>
+        <div class="grid controls">
+          <label>
+            시즌
+            <select id="assaultSeason"></select>
+          </label>
+          <label>
+            보스
+            <select id="assaultBoss"></select>
+          </label>
+          <label>
+            입력 모드
+            <select id="assaultMode">
+              <option value="preset">파티 프리셋</option>
+              <option value="manual">수동 스탯</option>
+            </select>
+          </label>
+          <label>
+            파티 프리셋
+            <select id="assaultPreset"></select>
+          </label>
+          <label>
+            딜러
+            <select id="assaultCharacter"></select>
+          </label>
+          <label>
+            스킬
+            <select id="assaultSkillMove">
+              <option value="">직접 입력</option>
+            </select>
+          </label>
+          <label>
+            스킬 레벨
+            <input id="assaultSkillLevel" type="number" value="12" step="1" min="1" max="16" />
+          </label>
+          <label>
+            회전 내 사용 횟수
+            <input id="assaultSkillUses" type="number" value="1" step="0.1" min="0.1" />
+          </label>
+          <label>
+            스킬 계수 (%)
+            <input id="assaultSkill" type="number" value="3850" step="0.1" min="0.1" />
+          </label>
+          <label>
+            회전 시간 (초)
+            <input id="assaultRotation" type="number" value="20" step="0.1" min="0.1" />
+          </label>
+          <label>
+            제한 시간 (초)
+            <input id="assaultTime" type="number" value="180" step="1" min="1" />
+          </label>
+          <label>
+            그로기 비중 (%)
+            <input id="assaultStun" type="number" value="0" step="1" min="0" max="100" />
+          </label>
+          <label>
+            이상 계수 (%)
+            <input id="assaultAnomaly" type="number" value="0" step="0.01" min="0" />
+          </label>
+          <label>
+            적 방어력
+            <input id="assaultDef" type="number" value="952.8" step="0.1" min="0" />
+          </label>
+          <label>
+            원소 저항
+            <input id="assaultRes" type="number" value="0" step="0.01" />
+          </label>
+          <label>
+            기믹 점수
+            <input id="assaultMechanic" type="number" value="0" step="1" min="0" />
+          </label>
+        </div>
+        <div id="assaultManual" class="grid controls hidden">
+          <label>ATK <input id="manualAtk" type="number" value="5449.8" step="0.1" min="0" /></label>
+          <label>CRIT Rate (%) <input id="manualCritRate" type="number" value="100" step="0.1" min="0" /></label>
+          <label>CRIT DMG (%) <input id="manualCritDmg" type="number" value="293.4" step="0.1" min="0" /></label>
+          <label>DMG Bonus (%) <input id="manualDmgBonus" type="number" value="198" step="0.1" min="0" /></label>
+          <label>PEN Ratio (%) <input id="manualPenRatio" type="number" value="0" step="0.1" min="0" /></label>
+          <label>PEN Flat <input id="manualPenFlat" type="number" value="36" step="0.1" min="0" /></label>
+          <label>Anomaly Mastery <input id="manualMastery" type="number" value="0" step="0.1" min="0" /></label>
+          <label>RES PEN (%) <input id="manualResPen" type="number" value="35" step="0.1" min="0" /></label>
+          <label>DEF Reduction (%) <input id="manualDefReduction" type="number" value="41" step="0.1" min="0" /></label>
+          <label>Stun DMG Bonus (%) <input id="manualStunBonus" type="number" value="60" step="0.1" min="0" /></label>
+          <label>
+            원소
+            <select id="manualElement">
+              <option value="physical">물리</option>
+              <option value="fire">화염</option>
+              <option value="ice">냉기</option>
+              <option value="electric">전기</option>
+              <option value="ether">에테르</option>
+              <option value="wind">바람</option>
+              <option value="lumina">루미나</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <button id="assaultRun" type="button">점수 계산</button>
+          <span class="muted">스킬을 고르면 Nanoka 스킬표의 Lv.1/성장값으로 계수를 채웁니다. 여러 스킬 회전은 계수를 직접 합산하세요. 21개 보스는 Nanoka 적 Lv.70 DEF를 자동 사용하고, 나머지는 952.8입니다.</span>
+        </div>
+        <p id="assaultError" class="error hidden" role="alert"></p>
+        <div id="assaultResult" class="hidden" aria-live="polite">
+          <div id="assaultSummary" class="summary"></div>
+          <div class="columns">
+            <article class="panel">
+              <h2>피해</h2>
+              <div id="assaultDamage"></div>
+            </article>
+            <article class="panel">
+              <h2>점수</h2>
+              <div id="assaultScore"></div>
+            </article>
+          </div>
+          <article class="panel">
+            <h2>가정</h2>
+            <ul id="assaultAssumptions" class="notes"></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>전투 설정</h2>
+          <span id="status" class="muted" role="status"></span>
+        </div>
+        <div class="grid controls">
+          <label>
+            파티 프리셋
+            <select id="preset"></select>
+          </label>
+          <label>
+            적
+            <input id="enemyFilter" type="search" placeholder="이름으로 거르기" aria-label="적 이름 검색" autocomplete="off" />
+            <select id="enemy" size="6" aria-label="적 목록"></select>
+          </label>
+          <label>
+            적 레벨
+            <input id="level" type="number" min="1" max="100" value="60" />
+          </label>
+          <label>
+            제한 시간 (초)
+            <input id="time" type="number" min="1" max="600" value="120" />
+          </label>
+          <label>
+            정책
+            <select id="policy"></select>
+          </label>
+          <label>
+            최대 행동 수
+            <input id="maxActions" type="number" min="1" max="500" value="200" />
+          </label>
+        </div>
+        <div class="actions">
+          <button id="run" type="button">전투 실행</button>
+          <span class="muted">적 수치는 Nanoka 데이터입니다. 행동 배율은 픽스처이고 점수 규칙은 검증되지 않았습니다.</span>
+        </div>
+        <p id="error" class="error hidden" role="alert"></p>
+      </section>
+
+      <section id="result" class="hidden" aria-live="polite">
+        <div class="summary" id="summary"></div>
+
+        <div class="columns">
+          <article class="panel">
+            <h2>적</h2>
+            <div id="enemyDetail"></div>
+          </article>
+          <article class="panel">
+            <h2>점수</h2>
+            <div id="scores"></div>
+          </article>
+        </div>
+
+        <article class="panel">
+          <h2>파티</h2>
+          <div id="party" class="party"></div>
+        </article>
+
+        <article class="panel">
+          <details open>
+            <summary><h2>전투 로그</h2></summary>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>시간</th><th>종류</th><th>내용</th></tr>
+                </thead>
+                <tbody id="log"></tbody>
+              </table>
+            </div>
+          </details>
+        </article>
+      </section>
+    </main>
+
+    <footer class="muted">
+      데이터 출처: Nanoka (캐릭터·엔진·적·스킬표), Enka (기본 수치), ZenlessData (엔진 배율). 강습전 추정기는 사용 가능하지만, 전투 모드의 행동 배율과 점수 규칙은 연구용입니다.
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

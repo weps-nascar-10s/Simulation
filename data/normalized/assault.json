@@ -1,0 +1,1220 @@
+{
+  "dataset_version": "0.1.0",
+  "collected_at": "2026-12-15T03:12:38.926Z",
+  "sources": {
+    "calculator": {
+      "url": "https://docs.google.com/spreadsheets/d/135f_Nq_LW8QUEg1e6pE1JFWPEICoqaf0GOgZPBuanKw/htmlview",
+      "notes": "Damage formula, season HP, anomaly coefficients. Public community calculator."
+    },
+    "score_table": {
+      "url": "https://docs.google.com/spreadsheets/d/1bM0GEhqGjKvi1ut8233V7CcH68wr01FRT__cat_W0YQ/edit",
+      "notes": "29 HP bars, points per bar, HP multipliers. Community datamine table."
+    },
+    "score_thresholds": {
+      "url": "https://www.thegamer.com/zenless-zone-zero-zzz-complete-deadly-assault-guide",
+      "notes": "Trial mode thresholds: B 6,000 / A 14,000 / S 20,000. Damage score cap 60,000."
+    }
+  },
+  "score": {
+    "max_damage_score": 60000,
+    "total_hp_multiplier": 87400,
+    "bars": [
+      {
+        "hp_multiplier": 1200,
+        "points": 1000,
+        "cumulative_points": 1000,
+        "cumulative_hp_fraction": 0.013729977116704805
+      },
+      {
+        "hp_multiplier": 1200,
+        "points": 1000,
+        "cumulative_points": 2000,
+        "cumulative_hp_fraction": 0.02745995423340961
+      },
+      {
+        "hp_multiplier": 1200,
+        "points": 1000,
+        "cumulative_points": 3000,
+        "cumulative_hp_fraction": 0.041189931350114416
+      },
+      {
+        "hp_multiplier": 1200,
+        "points": 1000,
+        "cumulative_points": 4000,
+        "cumulative_hp_fraction": 0.05491990846681922
+      },
+      {
+        "hp_multiplier": 1700,
+        "points": 1200,
+        "cumulative_points": 5200,
+        "cumulative_hp_fraction": 0.07437070938215103
+      },
+      {
+        "hp_multiplier": 1700,
+        "points": 1200,
+        "cumulative_points": 6400,
+        "cumulative_hp_fraction": 0.09382151029748284
+      },
+      {
+        "hp_multiplier": 1700,
+        "points": 1200,
+        "cumulative_points": 7600,
+        "cumulative_hp_fraction": 0.11327231121281464
+      },
+      {
+        "hp_multiplier": 1700,
+        "points": 1200,
+        "cumulative_points": 8800,
+        "cumulative_hp_fraction": 0.13272311212814644
+      },
+      {
+        "hp_multiplier": 2200,
+        "points": 1800,
+        "cumulative_points": 10600,
+        "cumulative_hp_fraction": 0.15789473684210525
+      },
+      {
+        "hp_multiplier": 2200,
+        "points": 1800,
+        "cumulative_points": 12400,
+        "cumulative_hp_fraction": 0.18306636155606407
+      },
+      {
+        "hp_multiplier": 2200,
+        "points": 1800,
+        "cumulative_points": 14200,
+        "cumulative_hp_fraction": 0.20823798627002288
+      },
+      {
+        "hp_multiplier": 2200,
+        "points": 1800,
+        "cumulative_points": 16000,
+        "cumulative_hp_fraction": 0.2334096109839817
+      },
+      {
+        "hp_multiplier": 2500,
+        "points": 2400,
+        "cumulative_points": 18400,
+        "cumulative_hp_fraction": 0.2620137299771167
+      },
+      {
+        "hp_multiplier": 2500,
+        "points": 2400,
+        "cumulative_points": 20800,
+        "cumulative_hp_fraction": 0.2906178489702517
+      },
+      {
+        "hp_multiplier": 2500,
+        "points": 2400,
+        "cumulative_points": 23200,
+        "cumulative_hp_fraction": 0.31922196796338675
+      },
+      {
+        "hp_multiplier": 2500,
+        "points": 2400,
+        "cumulative_points": 25600,
+        "cumulative_hp_fraction": 0.34782608695652173
+      },
+      {
+        "hp_multiplier": 3000,
+        "points": 2600,
+        "cumulative_points": 28200,
+        "cumulative_hp_fraction": 0.38215102974828374
+      },
+      {
+        "hp_multiplier": 3000,
+        "points": 2600,
+        "cumulative_points": 30800,
+        "cumulative_hp_fraction": 0.41647597254004576
+      },
+      {
+        "hp_multiplier": 3000,
+        "points": 2600,
+        "cumulative_points": 33400,
+        "cumulative_hp_fraction": 0.45080091533180777
+      },
+      {
+        "hp_multiplier": 3000,
+        "points": 2600,
+        "cumulative_points": 36000,
+        "cumulative_hp_fraction": 0.4851258581235698
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2600,
+        "cumulative_points": 38600,
+        "cumulative_hp_fraction": 0.5423340961098398
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2600,
+        "cumulative_points": 41200,
+        "cumulative_hp_fraction": 0.5995423340961098
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2600,
+        "cumulative_points": 43800,
+        "cumulative_hp_fraction": 0.6567505720823799
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 46500,
+        "cumulative_hp_fraction": 0.7139588100686499
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 49200,
+        "cumulative_hp_fraction": 0.7711670480549199
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 51900,
+        "cumulative_hp_fraction": 0.8283752860411899
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 54600,
+        "cumulative_hp_fraction": 0.88558352402746
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 57300,
+        "cumulative_hp_fraction": 0.9427917620137299
+      },
+      {
+        "hp_multiplier": 5000,
+        "points": 2700,
+        "cumulative_points": 60000,
+        "cumulative_hp_fraction": 1
+      }
+    ],
+    "thresholds": {
+      "b": 6000,
+      "a": 14000,
+      "s": 20000
+    },
+    "adversity_thresholds": {
+      "b": 10000,
+      "a": 20000,
+      "s": 30000
+    }
+  },
+  "seasons": [
+    {
+      "season": 1,
+      "bosses": [
+        {
+          "name": "브랑그",
+          "hp": 76362803
+        },
+        {
+          "name": "흰페이",
+          "hp": 58395085
+        },
+        {
+          "name": "마리오",
+          "hp": 58049652
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "bosses": [
+        {
+          "name": "브랑그",
+          "hp": 76362803
+        },
+        {
+          "name": "티폰",
+          "hp": 58889396
+        },
+        {
+          "name": "도살자",
+          "hp": 59700536
+        }
+      ]
+    },
+    {
+      "season": 3,
+      "bosses": [
+        {
+          "name": "매살자",
+          "hp": 85970436
+        },
+        {
+          "name": "침식체",
+          "hp": 75669077
+        },
+        {
+          "name": "흰페이",
+          "hp": 70074102
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "bosses": [
+        {
+          "name": "매살자",
+          "hp": 85970436
+        },
+        {
+          "name": "티폰",
+          "hp": 64522295
+        },
+        {
+          "name": "마리오",
+          "hp": 69659582
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "bosses": [
+        {
+          "name": "빨페이",
+          "hp": 70074102
+        },
+        {
+          "name": "브랑그",
+          "hp": 89838592
+        },
+        {
+          "name": "도살자",
+          "hp": 71640643
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "bosses": [
+        {
+          "name": "침식체",
+          "hp": 75669077
+        },
+        {
+          "name": "브랑그",
+          "hp": 89838592
+        },
+        {
+          "name": "빨페이",
+          "hp": 77261189
+        }
+      ]
+    },
+    {
+      "season": 7,
+      "bosses": [
+        {
+          "name": "침식체",
+          "hp": 75669077
+        },
+        {
+          "name": "흰페이",
+          "hp": 78608768
+        },
+        {
+          "name": "티폰",
+          "hp": 79372665
+        }
+      ]
+    },
+    {
+      "season": 8,
+      "bosses": [
+        {
+          "name": "마리오",
+          "hp": 78367030
+        },
+        {
+          "name": "티폰",
+          "hp": 79372665
+        },
+        {
+          "name": "빨페이",
+          "hp": 78608768
+        }
+      ]
+    },
+    {
+      "season": 9,
+      "bosses": [
+        {
+          "name": "도살자",
+          "hp": 65297461
+        },
+        {
+          "name": "브랑그",
+          "hp": 103314381
+        },
+        {
+          "name": "침식체",
+          "hp": 75669077
+        }
+      ]
+    },
+    {
+      "season": 10,
+      "bosses": [
+        {
+          "name": "브랑그",
+          "hp": 110501469
+        },
+        {
+          "name": "침식체",
+          "hp": 84885182
+        },
+        {
+          "name": "흰페이",
+          "hp": 78608768
+        }
+      ]
+    },
+    {
+      "season": 11,
+      "bosses": [
+        {
+          "name": "마리오",
+          "hp": 84171995
+        },
+        {
+          "name": "매살자",
+          "hp": 102985418
+        },
+        {
+          "name": "티폰",
+          "hp": 82445155
+        }
+      ]
+    },
+    {
+      "season": 12,
+      "bosses": [
+        {
+          "name": "마리오",
+          "hp": 84171995
+        },
+        {
+          "name": "브랑그",
+          "hp": 110501469
+        },
+        {
+          "name": "빨페이",
+          "hp": 84672873
+        }
+      ]
+    },
+    {
+      "season": 13,
+      "bosses": [
+        {
+          "name": "프리스트",
+          "hp": 77665112
+        },
+        {
+          "name": "마리오",
+          "hp": 89976961
+        },
+        {
+          "name": "빨페이",
+          "hp": 83100698
+        }
+      ]
+    },
+    {
+      "season": 14,
+      "bosses": [
+        {
+          "name": "빨페이",
+          "hp": 83100698
+        },
+        {
+          "name": "침식체",
+          "hp": 89735764
+        },
+        {
+          "name": "브랑그",
+          "hp": 114544205
+        }
+      ]
+    },
+    {
+      "season": 15,
+      "bosses": [
+        {
+          "name": "프리스트",
+          "hp": 77665112
+        },
+        {
+          "name": "흰페이",
+          "hp": 83100698
+        },
+        {
+          "name": "매살자",
+          "hp": 107463045
+        }
+      ]
+    },
+    {
+      "season": 16,
+      "bosses": [
+        {
+          "name": "프리스트",
+          "hp": 91370720
+        },
+        {
+          "name": "핀드",
+          "hp": 101800565
+        },
+        {
+          "name": "빨페이",
+          "hp": 89838592
+        }
+      ]
+    },
+    {
+      "season": 17,
+      "bosses": [
+        {
+          "name": "핀드",
+          "hp": 101800565
+        },
+        {
+          "name": "매살자",
+          "hp": 118657112
+        },
+        {
+          "name": "마리오",
+          "hp": 98684408
+        }
+      ]
+    },
+    {
+      "season": 18,
+      "bosses": [
+        {
+          "name": "매살자",
+          "hp": 118657112
+        },
+        {
+          "name": "프리스트",
+          "hp": 91370720
+        },
+        {
+          "name": "티폰",
+          "hp": 89614299
+        }
+      ]
+    },
+    {
+      "season": 19,
+      "bosses": [
+        {
+          "name": "모독자",
+          "hp": 99020956
+        },
+        {
+          "name": "핀드",
+          "hp": 121503901
+        },
+        {
+          "name": "프리스트",
+          "hp": 109644864
+        }
+      ]
+    },
+    {
+      "season": 20,
+      "bosses": [
+        {
+          "name": "모독자",
+          "hp": 99020956
+        },
+        {
+          "name": "매살자",
+          "hp": 134328806
+        },
+        {
+          "name": "빨페이",
+          "hp": 102415995
+        }
+      ]
+    },
+    {
+      "season": 21,
+      "bosses": [
+        {
+          "name": "핀드",
+          "hp": 121503901
+        },
+        {
+          "name": "침식체",
+          "hp": 116413965
+        },
+        {
+          "name": "프리스트",
+          "hp": 109644864
+        }
+      ]
+    },
+    {
+      "season": 22,
+      "bosses": [
+        {
+          "name": "프리스트",
+          "hp": 114213400
+        },
+        {
+          "name": "모독자",
+          "hp": 109630345
+        },
+        {
+          "name": "매살자",
+          "hp": 136567620
+        }
+      ]
+    },
+    {
+      "season": 23,
+      "bosses": [
+        {
+          "name": "사냥꾼",
+          "hp": 120421465
+        },
+        {
+          "name": "핀드",
+          "hp": 134639458
+        },
+        {
+          "name": "모독자",
+          "hp": 109630345
+        }
+      ]
+    },
+    {
+      "season": 24,
+      "bosses": [
+        {
+          "name": "사냥꾼",
+          "hp": 120421465
+        },
+        {
+          "name": "티폰",
+          "hp": 112657976
+        },
+        {
+          "name": "프리스트",
+          "hp": 114213400
+        }
+      ]
+    },
+    {
+      "season": 25,
+      "bosses": [
+        {
+          "name": "마리오",
+          "hp": 127709235
+        },
+        {
+          "name": "엽석연",
+          "hp": 161506628
+        },
+        {
+          "name": "핀드",
+          "hp": 160910571
+        }
+      ]
+    },
+    {
+      "season": 26,
+      "bosses": [
+        {
+          "name": "사냥꾼",
+          "hp": 137873851
+        },
+        {
+          "name": "엽석연",
+          "hp": 161506628
+        },
+        {
+          "name": "브랑그",
+          "hp": 170693326
+        }
+      ]
+    },
+    {
+      "season": 27,
+      "bosses": [
+        {
+          "name": "창조주",
+          "hp": 216746115
+        },
+        {
+          "name": "핀드",
+          "hp": 154342793
+        },
+        {
+          "name": "사냥꾼",
+          "hp": 152708379
+        }
+      ]
+    },
+    {
+      "season": 28,
+      "bosses": [
+        {
+          "name": "모독자",
+          "hp": 123068903
+        },
+        {
+          "name": "마리오",
+          "hp": 145124130
+        },
+        {
+          "name": "프리스트",
+          "hp": 127919008
+        }
+      ]
+    },
+    {
+      "season": 29,
+      "bosses": [
+        {
+          "name": "창조주",
+          "hp": 216746115
+        },
+        {
+          "name": "침식체",
+          "hp": 130965710
+        },
+        {
+          "name": "사냥꾼",
+          "hp": 152708379
+        }
+      ]
+    },
+    {
+      "season": 30,
+      "bosses": [
+        {
+          "name": "창조주",
+          "hp": 248465059
+        },
+        {
+          "name": "프리스트",
+          "hp": 144365738
+        },
+        {
+          "name": "매살자",
+          "hp": 179105075
+        }
+      ]
+    },
+    {
+      "season": 31,
+      "bosses": [
+        {
+          "name": "베스퍼",
+          "hp": 229611112
+        },
+        {
+          "name": "모독자",
+          "hp": 134385584
+        },
+        {
+          "name": "사냥꾼",
+          "hp": 157071476
+        }
+      ]
+    },
+    {
+      "season": 32,
+      "bosses": [
+        {
+          "name": "핀드",
+          "hp": 170762239
+        },
+        {
+          "name": "엽석연",
+          "hp": 161506628
+        },
+        {
+          "name": "빨페이",
+          "hp": 116790170
+        }
+      ]
+    },
+    {
+      "season": 33,
+      "bosses": [
+        {
+          "name": "청소부",
+          "hp": 289749832
+        },
+        {
+          "name": "프리스트",
+          "hp": 146193152
+        },
+        {
+          "name": "마리오",
+          "hp": 177051439
+        }
+      ]
+    },
+    {
+      "season": 34,
+      "bosses": [
+        {
+          "name": "베스퍼",
+          "hp": 264052779
+        },
+        {
+          "name": "침식체",
+          "hp": 194023275
+        },
+        {
+          "name": "엽석연",
+          "hp": 179451809
+        }
+      ]
+    },
+    {
+      "season": 35,
+      "bosses": [
+        {
+          "name": "청소부",
+          "hp": 289749832
+        },
+        {
+          "name": "창조주",
+          "hp": 285470493
+        },
+        {
+          "name": "모독자",
+          "hp": 148531435
+        }
+      ]
+    },
+    {
+      "season": 36,
+      "bosses": [
+        {
+          "name": "잔불",
+          "hp": 148745001
+        },
+        {
+          "name": "사냥꾼",
+          "hp": 174523862
+        },
+        {
+          "name": "모독자",
+          "hp": 155604360
+        }
+      ]
+    },
+    {
+      "season": 37,
+      "bosses": [
+        {
+          "name": "매살자",
+          "hp": 223881344
+        },
+        {
+          "name": "엽석연",
+          "hp": 197396989
+        },
+        {
+          "name": "베스퍼",
+          "hp": 309975001
+        }
+      ]
+    },
+    {
+      "season": 38,
+      "bosses": [
+        {
+          "name": "핀드",
+          "hp": 167478350
+        },
+        {
+          "name": "엽석연",
+          "hp": 197396989
+        },
+        {
+          "name": "모독자",
+          "hp": 155604360
+        }
+      ]
+    },
+    {
+      "season": 39,
+      "bosses": [
+        {
+          "name": "기르타",
+          "hp": 166501754
+        },
+        {
+          "name": "마리오",
+          "hp": 194466335
+        },
+        {
+          "name": "엽석연",
+          "hp": 197396989
+        }
+      ]
+    },
+    {
+      "season": 40,
+      "bosses": [
+        {
+          "name": "기르타",
+          "hp": 166501754
+        },
+        {
+          "name": "창조주",
+          "hp": 338335399
+        },
+        {
+          "name": "엽석연",
+          "hp": 197396989
+        }
+      ]
+    },
+    {
+      "season": 41,
+      "bosses": [
+        {
+          "name": "잔불",
+          "hp": 166774698
+        },
+        {
+          "name": "빨페이",
+          "hp": 148233678
+        },
+        {
+          "name": "핀드",
+          "hp": 190465574
+        }
+      ]
+    },
+    {
+      "season": 42,
+      "bosses": [
+        {
+          "name": "기르타(변종)",
+          "hp": 197200218
+        },
+        {
+          "name": "매살자",
+          "hp": 219403717
+        },
+        {
+          "name": "침식체",
+          "hp": 194023275
+        },
+        {
+          "name": "기르타(융합)",
+          "hp": 479636518
+        }
+      ]
+    },
+    {
+      "season": 43,
+      "bosses": [
+        {
+          "name": "기르타(변종)",
+          "hp": 197200218
+        },
+        {
+          "name": "엽석연",
+          "hp": 210855875
+        },
+        {
+          "name": "프리스트",
+          "hp": 182741441
+        },
+        {
+          "name": "레플 청소부",
+          "hp": 729925961
+        }
+      ]
+    },
+    {
+      "season": 44,
+      "bosses": [
+        {
+          "name": "도살자",
+          "hp": 190295458
+        },
+        {
+          "name": "기르타",
+          "hp": 184028254
+        },
+        {
+          "name": "창조주",
+          "hp": 338335399
+        },
+        {
+          "name": "레플 청소부",
+          "hp": 742510891
+        }
+      ]
+    },
+    {
+      "season": 45,
+      "bosses": [
+        {
+          "name": "쿠사리쿠",
+          "hp": 193367299
+        },
+        {
+          "name": "기르타(변종)",
+          "hp": 216920240
+        },
+        {
+          "name": "엽석연",
+          "hp": 206369580
+        },
+        {
+          "name": "잔불(융합)",
+          "hp": 360736662
+        }
+      ]
+    },
+    {
+      "season": 46,
+      "bosses": [
+        {
+          "name": "쿠사리쿠",
+          "hp": 193367299
+        },
+        {
+          "name": "핀드",
+          "hp": 223304467
+        },
+        {
+          "name": "엽석연",
+          "hp": 206369580
+        },
+        {
+          "name": "잔불(융합)",
+          "hp": 412270471
+        }
+      ]
+    },
+    {
+      "season": 47,
+      "bosses": [
+        {
+          "name": "쿠사리쿠",
+          "hp": 193367299
+        },
+        {
+          "name": "연옥을 누비는 자",
+          "hp": 170120999
+        },
+        {
+          "name": "잔불",
+          "hp": 207341517
+        },
+        {
+          "name": "기르타(융합)",
+          "hp": 536542546
+        }
+      ]
+    },
+    {
+      "season": 48,
+      "bosses": [
+        {
+          "name": "참월자",
+          "hp": 264564427
+        },
+        {
+          "name": "침식체",
+          "hp": 232827930
+        },
+        {
+          "name": "베스퍼",
+          "hp": 344416668
+        },
+        {
+          "name": "퇴행변종(융합)",
+          "hp": 588216213
+        }
+      ]
+    },
+    {
+      "season": 49,
+      "bosses": [
+        {
+          "name": "참월자",
+          "hp": 264564427
+        },
+        {
+          "name": "연옥을 누비는 자",
+          "hp": 196982210
+        },
+        {
+          "name": "티폰",
+          "hp": 215074319
+        },
+        {
+          "name": "레플 청소부",
+          "hp": 830605404
+        }
+      ]
+    },
+    {
+      "season": 50,
+      "bosses": [
+        {
+          "name": "쿠사리쿠",
+          "hp": 233839524
+        },
+        {
+          "name": "연옥을 누비는 자",
+          "hp": 196982210
+        },
+        {
+          "name": "잔불",
+          "hp": 207341517
+        },
+        {
+          "name": "기르타(융합)",
+          "hp": 585319140
+        }
+      ]
+    },
+    {
+      "season": 51,
+      "bosses": [
+        {
+          "name": "매듭",
+          "hp": 357976973
+        },
+        {
+          "name": "잔불",
+          "hp": 225371214
+        },
+        {
+          "name": "참월자",
+          "hp": 264564427
+        },
+        {
+          "name": "쿠사리쿠(융합)",
+          "hp": 613956869
+        }
+      ]
+    },
+    {
+      "season": 52,
+      "bosses": [
+        {
+          "name": "매듭",
+          "hp": 357976973
+        },
+        {
+          "name": "엽석연",
+          "hp": 224314761
+        },
+        {
+          "name": "기르타",
+          "hp": 201554755
+        },
+        {
+          "name": "퇴행변종(융합)",
+          "hp": 641690414
+        }
+      ]
+    },
+    {
+      "season": 53,
+      "bosses": [
+        {
+          "name": "쿠사리쿠",
+          "hp": 269814835
+        },
+        {
+          "name": "티폰",
+          "hp": 250920039
+        },
+        {
+          "name": "참월자",
+          "hp": 264564427
+        },
+        {
+          "name": "퇴행변종(융합)",
+          "hp": 641690414
+        }
+      ]
+    }
+  ],
+  "empty_seasons": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "anomaly": {
+    "elements": [
+      {
+        "name": "연소",
+        "attribute_per_tick": 50,
+        "disorder_base": 450,
+        "disorder_time": 100
+      },
+      {
+        "name": "침식",
+        "attribute_per_tick": 62.5,
+        "disorder_base": 450,
+        "disorder_time": 125
+      },
+      {
+        "name": "감전",
+        "attribute_per_tick": 125,
+        "disorder_base": 450,
+        "disorder_time": 125
+      },
+      {
+        "name": "쇄빙",
+        "attribute_per_tick": 500,
+        "disorder_base": 450,
+        "disorder_time": 7.5
+      },
+      {
+        "name": "강타",
+        "attribute_per_tick": 713,
+        "disorder_base": 450,
+        "disorder_time": 7.5
+      },
+      {
+        "name": "풍화",
+        "attribute_per_tick": 1250,
+        "disorder_base": 100,
+        "disorder_time": 0
+      },
+      {
+        "name": "서리",
+        "attribute_per_tick": 0,
+        "disorder_base": 600,
+        "disorder_time": 75
+      }
+    ]
+  },
+  "formula": {
+    "def_constant": 794,
+    "anomaly_base_damage_bonus": 1.15,
+    "anomaly_level_curve": "1 + (level - 1) / 59",
+    "notes": "DEF coefficient = 794 / (794 + max(0, DEF * (1 - PEN%) - PEN))."
+  }
+}

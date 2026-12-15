@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-15T03:38:42.916Z",
+  "game_version": "3.5.1",
+  "dataset_version": "0.3.0+3.5.1",
+  "counts": {
+    "characters": 65,
+    "skills": 1865,
+    "skillMoves": 793,
+    "skillHits": 1215,
+    "coreLevels": 455,
+    "mindscapes": 390,
+    "engines": 109,
+    "discSets": 32,
+    "discItems": 576,
+    "enemies": 283,
+    "effects": 0,
+    "assaultSeasons": 53,
+    "assaultBosses": 171,
+    "assaultScoreBars": 29,
+    "assaultAnomalyElements": 7
+  },
+  "completeness": {
+    "charactersWithFaction": 65,
+    "charactersWithSkillMoves": 65,
+    "charactersWithRecommendedSets": 65,
+    "enginesWithPassiveText": 109,
+    "enginesWithPassiveEffects": 37,
+    "enginePassiveEffectRecords": 190,
+    "discSetsWith2pcText": 32,
+    "discSetsWith4pcText": 32,
+    "discSetsWithNumeric2pc": 14,
+    "enemiesWithLevelCurves": 283,
+    "enemiesWithResistance": 237,
+    "enemiesWithWeakness": 237,
+    "assaultSeasonsWithBosses": 53,
+    "assaultEmptySeasons": 7
+  },
+  "enemiesByRarity": {
+    "1": 102,
+    "2": 69,
+    "3": 73,
+    "4": 39
+  },
+  "byElement": {
+    "electric": 14,
+    "physical": 14,
+    "ether": 10,
+    "fire": 14,
+    "ice": 9,
+    "wind": 3,
+    "lumina": 1
+  },
+  "byProfession": {
+    "stun": 12,
+    "attack": 18,
+    "support": 8,
+    "rupture": 5,
+    "defense": 6,
+    "anomaly": 14,
+    "armorer": 2
+  }
+}

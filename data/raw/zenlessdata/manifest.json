@@ -1,0 +1,19 @@
+{
+  "site": "zenlessdata",
+  "collected_at": "2026-12-15T02:27:00.659Z",
+  "source": "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg",
+  "entries": [
+    {
+      "file": "WeaponLevelTemplateTb.json",
+      "url": "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponLevelTemplateTb.json",
+      "sha256": "963c3a848cabc0a14f2262f5477c2c7a4d5c9c934af8f74c9fd9b9e66061eee8",
+      "fetched_at": "2026-12-11T19:51:36.611Z"
+    },
+    {
+      "file": "WeaponStarTemplateTb.json",
+      "url": "https://git.mero.moe/dimbreath/ZenlessData/raw/branch/master/FileCfg/WeaponStarTemplateTb.json",
+      "sha256": "054668f490e71fdf64369dc0a9f94269098193aa0d89907b8db1b6fee1c13e1a",
+      "fetched_at": "2026-12-11T19:51:36.904Z"
+    }
+  ]
+}

@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "zzz:discset:31000",
+  "gameId": 31000,
+  "names": {
+   "en": "Woodpecker Electro"
+  },
+  "twoPieceText": "CRIT Rate +8%",
+  "fourPieceText": "Landing a critical hit on an enemy with a Basic Attack, Dodge Counter, or EX Special Attack increases the equipper's ATK by 9% for 6s. The buff duration for different skills are calculated separately.",
+  "twoPieceStats": {
+   "critRate": 0.08
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31100",
+  "gameId": 31100,
+  "names": {
+   "en": "Puffer Electro"
+  },
+  "twoPieceText": "PEN Ratio +8%",
+  "fourPieceText": "Ultimate DMG increases by 20%. Launching an Ultimate increases the equipper's ATK by 15% for 12s.",
+  "twoPieceStats": {
+   "penRatio": 0.08
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31200",
+  "gameId": 31200,
+  "names": {
+   "en": "Shockstar Disco"
+  },
+  "twoPieceText": "Impact +6%",
+  "fourPieceText": "Basic Attacks, Dash Attacks, and Dodge Counters inflict 20% more Daze to the main target.",
+  "twoPieceStats": {
+   "impact": 0.06
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31300",
+  "gameId": 31300,
+  "names": {
+   "en": "Freedom Blues"
+  },
+  "twoPieceText": "Anomaly Proficiency +30",
+  "fourPieceText": "When an EX Special Attack hits an enemy, reduce the target's Anomaly Buildup RES to the equipper's Attribute by 20% for 8s. This effect does not stack with others of the same attribute.",
+  "twoPieceStats": {
+   "anomalyProficiency": 30
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31400",
+  "gameId": 31400,
+  "names": {
+   "en": "Hormone Punk"
+  },
+  "twoPieceText": "ATK +10%",
+  "fourPieceText": "Upon becoming the active character in combat, the equipper's ATK increases by 25% for 10s. This effect can trigger once every 20s.",
+  "twoPieceStats": {
+   "atk": 0.1
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31500",
+  "gameId": 31500,
+  "names": {
+   "en": "Soul Rock"
+  },
+  "twoPieceText": "DEF +16%",
+  "fourPieceText": "Upon receiving an enemy attack and losing HP, the equipper takes 40% less DMG for 2.5s. This effect can trigger once every 15s.",
+  "twoPieceStats": {
+   "def": 0.16
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31600",
+  "gameId": 31600,
+  "names": {
+   "en": "Swing Jazz"
+  },
+  "twoPieceText": "Energy Regen +20%",
+  "fourPieceText": "Launching a Chain Attack or Ultimate increases all squad members' DMG by 15% for 12s. Passive effects of the same name do not stack.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31800",
+  "gameId": 31800,
+  "names": {
+   "en": "Chaos Jazz"
+  },
+  "twoPieceText": "Anomaly Proficiency +30",
+  "fourPieceText": "Fire DMG and Electric DMG increases by 15%. While off-field, EX Special Attack and Assist Attack DMG increases by 20%. When switching on-field, this buff continues for 5s, and this continuation effect can trigger once every 7.5s.",
+  "twoPieceStats": {
+   "anomalyProficiency": 30
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:31900",
+  "gameId": 31900,
+  "names": {
+   "en": "Proto Punk"
+  },
+  "twoPieceText": "Increases Shield effect by 15%.",
+  "fourPieceText": "When any squad member triggers a Defensive Assist or Evasive Assist, all squad members deal 15% increased DMG, lasting 10s. Passive effects of the same name do not stack.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32200",
+  "gameId": 32200,
+  "names": {
+   "en": "Inferno Metal"
+  },
+  "twoPieceText": "Fire DMG +10%",
+  "fourPieceText": "Upon hitting a Burning enemy, the equipper's CRIT Rate is increased by 28% for 8s.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32300",
+  "gameId": 32300,
+  "names": {
+   "en": "Chaotic Metal"
+  },
+  "twoPieceText": "Ether DMG +10%",
+  "fourPieceText": "The equipper's CRIT DMG increases by 20%. When any character in the squad triggers Corruption DMG, this effect further increases by 5.5% for 8s, stacking up to 6 times. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32400",
+  "gameId": 32400,
+  "names": {
+   "en": "Thunder Metal"
+  },
+  "twoPieceText": "Electric DMG +10%",
+  "fourPieceText": "As long as an enemy in combat is Shocked, the equipper's ATK is increased by 28%.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32500",
+  "gameId": 32500,
+  "names": {
+   "en": "Polar Metal"
+  },
+  "twoPieceText": "Ice DMG +10%",
+  "fourPieceText": "Increase the DMG of Basic Attack and Dash Attack by 20%. When any squad member inflicts Freeze or Shatter, this effect increases by an additional 20% for 12s.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32600",
+  "gameId": 32600,
+  "names": {
+   "en": "Fanged Metal"
+  },
+  "twoPieceText": "Physical DMG +10%",
+  "fourPieceText": "Whenever a squad member inflicts Assault on an enemy, the equipper deals 35% additional DMG to the target for 12s.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32700",
+  "gameId": 32700,
+  "names": {
+   "en": "Branch & Blade Song"
+  },
+  "twoPieceText": "CRIT DMG +16%",
+  "fourPieceText": "When Anomaly Mastery exceeds or equals 115 points, the equipper's CRIT DMG increases by 30%. When any squad member applies Freeze or triggers the Shatter effect on an enemy, the equipper's CRIT Rate increases by 12%, lasting 15s.",
+  "twoPieceStats": {
+   "critDmg": 0.16
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32800",
+  "gameId": 32800,
+  "names": {
+   "en": "Astral Voice"
+  },
+  "twoPieceText": "ATK +10%",
+  "fourPieceText": "Whenever any squad member enters the field using a Quick Assist, all squad members gain 1 stack of Astral, up to a maximum of 3 stacks, and lasting 15s. Repeated triggers reset the duration. Each stack of Astral increases the DMG dealt by the character entering the field using a Quick Assist by 8%. Passive effects of the same name do not stack.",
+  "twoPieceStats": {
+   "atk": 0.1
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:32900",
+  "gameId": 32900,
+  "names": {
+   "en": "Shadow Harmony"
+  },
+  "twoPieceText": "The DMG of Aftershocks and Dash Attacks is increased by 15%.",
+  "fourPieceText": "Upon hitting an enemy with an Aftershock or Dash Attack, if the DMG dealt aligns with the equipper's attribute, the equipper gains 1 stack of a buff effect, at most once per use of a skill. For each stack, the equipper's ATK increases by 4%, and CRIT Rate increases by 4%. The effect can stack up to 3 times and lasts for 15s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33000",
+  "gameId": 33000,
+  "names": {
+   "en": "Phaethon's Melody"
+  },
+  "twoPieceText": "Anomaly Mastery +8%.",
+  "fourPieceText": "When any squad member uses an EX Special Attack, the equipper's Anomaly Proficiency increases by 45 for 8s. If the character using the EX Special Attack is not the equipper, the equipper's Ether DMG is increased by 25%.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33100",
+  "gameId": 33100,
+  "names": {
+   "en": "Yunkui Tales"
+  },
+  "twoPieceText": "HP +10%",
+  "fourPieceText": "When using EX Special Attack, Chain Attack, or Ultimate, CRIT Rate increases by 4%, stacking up to 3 times and lasting 15s. Repeated triggers reset the duration. When having 3 stacks of this effect, Sheer DMG increases by 10%.",
+  "twoPieceStats": {
+   "hp": 0.1
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33200",
+  "gameId": 33200,
+  "names": {
+   "en": "King of the Summit"
+  },
+  "twoPieceText": "Increases Daze of attacks by 6%",
+  "fourPieceText": "When the equipper is a Stun character and uses an EX Special Attack or Chain Attack, increases CRIT DMG of all squad members by 15%, and when the equipper's CRIT Rate is more than or equal to 50%, further increases CRIT DMG by 15%, lasting 15s. Repeated triggers reset the duration. Passive effects of the same name do not stack.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33300",
+  "gameId": 33300,
+  "names": {
+   "en": "Dawn's Bloom"
+  },
+  "twoPieceText": "Increases Basic Attack DMG by 15%.",
+  "fourPieceText": "Increases Basic Attack DMG by 20%. When equipped by an Attack character, using an EX Special Attack or Ultimate will further increase Basic Attack DMG by 20% for 25s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33400",
+  "gameId": 33400,
+  "names": {
+   "en": "Moonlight Lullaby"
+  },
+  "twoPieceText": "Energy Regen +20%",
+  "fourPieceText": "When the equipper is a Support character and uses an EX Special Attack or Ultimate, the DMG dealt by all squad members increases by 18% for 25s. Repeated triggers reset the duration. Passive effects of the same name do not stack.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33500",
+  "gameId": 33500,
+  "names": {
+   "en": "White Water Ballad"
+  },
+  "twoPieceText": "Physical DMG +10%",
+  "fourPieceText": "When the equipper is within any Ether Veil, their CRIT Rate increases by 10%. After leaving the Ether Veil, this buff remains for 15s. If the equipper is an Attack character, activating an Ether Veil or extending an Ether Veil's duration increases their CRIT Rate by 10% and ATK by 10% for 30s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33600",
+  "gameId": 33600,
+  "names": {
+   "en": "Shining Aria"
+  },
+  "twoPieceText": "Ether DMG +10%",
+  "fourPieceText": "When the equipper's Basic Attack hits an enemy, their Anomaly Proficiency increases by 36, lasting 8s. Repeated triggers reset the duration. When any enemy on the field is Stunned, the equipper's DMG increases by 25% for 18s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33700",
+  "gameId": 33700,
+  "names": {
+   "en": "Bunny in Wonderland"
+  },
+  "twoPieceText": "HP +10%",
+  "fourPieceText": "When the equipper is a Defense character: When the equipper launches an EX Special Attack or any squad member triggers a Defensive Assist or Evasive Assist, all squad members' DMG increases by 6%, stacking up to 3 times, lasting 25s. Stacks decay one at a time, and duration refreshes when gained or decayed. Passive effects of the same name do not stack.",
+  "twoPieceStats": {
+   "hp": 0.1
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33800",
+  "gameId": 33800,
+  "names": {
+   "en": "Notes From the Chained"
+  },
+  "twoPieceText": "Ice DMG +10%.",
+  "fourPieceText": "When the equipper triggers Abloom, their Anomaly Proficiency increases by 48 for 30s; repeated triggers reset the duration. When the equipper triggers a Freeze effect, their All-Attribute Anomaly DMG and Disorder DMG increase by 16% for 30s; repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:33900",
+  "gameId": 33900,
+  "names": {
+   "en": "Wuthering Salon"
+  },
+  "twoPieceText": "Wind DMG +10%.",
+  "fourPieceText": "When the equipper uses an EX Special Attack, their Anomaly Proficiency increases by 25, stacking up to 2 times, and lasting 40s; repeated triggers reset the duration. When the equipper triggers Windswept, their DMG increases by 18% for 40s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:34000",
+  "gameId": 34000,
+  "names": {
+   "en": "The Sky Ablaze"
+  },
+  "twoPieceText": "Ether DMG +10%.",
+  "fourPieceText": "When the equipper is an Ether attribute Agent, their CRIT DMG increases by 30%. When the equipper uses an EX Special Attack or Ultimate, their ATK increases by 10% for 30s. Repeated triggers reset the duration.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:34100",
+  "gameId": 34100,
+  "names": {
+   "en": "Feathered Fate"
+  },
+  "twoPieceText": "Anomaly Proficiency +30",
+  "fourPieceText": "When the equipper enters the battlefield or is switched in as the active character, they gain the following buff: Anomaly Proficiency increases by 50. If the equipper is a Lumiflux character, Attribute Anomaly DMG increases by 15%, lasting 15s.\nThis buff remains active while the equipper is off-field.",
+  "twoPieceStats": {
+   "anomalyProficiency": 30
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:34200",
+  "gameId": 34200,
+  "names": {
+   "en": "Thorned Rose"
+  },
+  "twoPieceText": "DEF +16%",
+  "fourPieceText": "The equipper's DMG increases by 15%. When the equipper's initial DEF is at least 1,000/1,800, CRIT Rate increases by 8/16%.",
+  "twoPieceStats": {
+   "def": 0.16
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:34300",
+  "gameId": 34300,
+  "names": {
+   "en": "Monument of the Star"
+  },
+  "twoPieceText": "DEF +16%",
+  "fourPieceText": "The equipper's CRIT Rate increases by 12%. When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF.",
+  "twoPieceStats": {
+   "def": 0.16
+  },
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ },
+ {
+  "id": "zzz:discset:34400",
+  "gameId": 34400,
+  "names": {
+   "en": "Bloodwing Nocturne"
+  },
+  "twoPieceText": "Energy Regen +20%",
+  "fourPieceText": "The equipper's CRIT DMG increases by 30%, and Daze dealt by attacks increases by 5%. If the equipper is a Stun character, using an EX Special Attack or Chain Attack while their CRIT Rate is greater than or equal to 50% increases all squad members' Sharp DMG dealt by 8% for 25s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad.",
+  "twoPieceStats": {},
+  "sources": [
+   {
+    "source_site": "enka",
+    "source_url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/equipments.json",
+    "source_type": "github_store",
+    "collected_at": "2026-12-11T19:42:37.971Z",
+    "game_version": "3.5.1",
+    "source_version": "5b4d54dc2e76",
+    "confidence": "single_source",
+    "verification_status": "verified",
+    "notes": "Unconditional 2-piece set stats.",
+    "last_verified_at": "2026-12-11T19:42:37.971Z"
+   },
+   {
+    "source_site": "nanoka",
+    "source_url": "https://zzz.nanoka.cc/equipment",
+    "source_type": "embedded_json",
+    "collected_at": "2026-12-11T19:56:53.176Z",
+    "game_version": "3.5.1",
+    "source_version": "3.5.1",
+    "confidence": "single_source",
+    "verification_status": "partially_verified",
+    "notes": "Localized set effect text.",
+    "last_verified_at": "2026-12-11T19:56:53.176Z"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1967 @@
+{
+  "source_page": "https://zzz.nanoka.cc/monster",
+  "build": "3.5.2+21242081",
+  "game_version": "3.5.2",
+  "snapshot_dir": "3.5.2",
+  "list_url": "https://static.nanoka.cc/zzz/3.5.2+21242081/monster.json",
+  "collected_at": "2026-12-15T02:27:01.440Z",
+  "entries": [
+    {
+      "id": "10000",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10000.json",
+      "sha256": "07467bf22adf059ccb66c755b7559548d8dfd6867b3e0e17b6d77c8c17a97129",
+      "fetched_at": "2026-12-15T02:14:24.140Z"
+    },
+    {
+      "id": "10001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10001.json",
+      "sha256": "47faad7129959805c6eeb0fbce2ca9b0dcc797699e5e76065353d548c01b8da7",
+      "fetched_at": "2026-12-15T02:14:24.576Z"
+    },
+    {
+      "id": "10002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10002.json",
+      "sha256": "1e387b497027bd0fad11e05f0867b65f129d7777b7b2259474d49e1838346ce2",
+      "fetched_at": "2026-12-15T02:14:25.009Z"
+    },
+    {
+      "id": "10003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10003.json",
+      "sha256": "50e9ed4dad8c71a4ecbe3fab026e867653e14bdcc7db5651fb0ed6e98b89c5dd",
+      "fetched_at": "2026-12-15T02:14:25.442Z"
+    },
+    {
+      "id": "10004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10004.json",
+      "sha256": "270da5cc8982317346b3f66403f5675fc159e6b0d25017295d66c25692543b4b",
+      "fetched_at": "2026-12-15T02:14:25.862Z"
+    },
+    {
+      "id": "10005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10005.json",
+      "sha256": "14f81b2f8fe70f2eebf42e147297a2c9e33a51ecfed4ce37a3f0bb86da8d994c",
+      "fetched_at": "2026-12-15T02:14:26.295Z"
+    },
+    {
+      "id": "10006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10006.json",
+      "sha256": "4d4dcbdb37456ee6007a38062c2c7db1c4f55fe272eac2155c8476e146f4f895",
+      "fetched_at": "2026-12-15T02:14:26.746Z"
+    },
+    {
+      "id": "10007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10007.json",
+      "sha256": "71cfa7b39ca273ad3b0bf5e602e45ba7e469b6b13c86d061a3aaa622ab868a8f",
+      "fetched_at": "2026-12-15T02:14:27.169Z"
+    },
+    {
+      "id": "10008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10008.json",
+      "sha256": "04d280831bc3de05e26eeb95380e4cbc5fb19f999a33748e6df0c049a88148db",
+      "fetched_at": "2026-12-15T02:14:27.602Z"
+    },
+    {
+      "id": "10009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10009.json",
+      "sha256": "899ab0423135ca2ff21c0b2ac55d6bf25ec9b077ed3653f30b8d8faf44c7f90d",
+      "fetched_at": "2026-12-15T02:14:28.033Z"
+    },
+    {
+      "id": "10010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10010.json",
+      "sha256": "d0f52b181c2d7a9d28fd4c611bc389dda3c6e669dfdf8da362bfa00feca107ab",
+      "fetched_at": "2026-12-15T02:14:28.454Z"
+    },
+    {
+      "id": "10011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10011.json",
+      "sha256": "7bb17e126d5c4c9cc477ae7804d983899766d9e6e04047f2eb4299b9277e9ce1",
+      "fetched_at": "2026-12-15T02:14:28.885Z"
+    },
+    {
+      "id": "10012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10012.json",
+      "sha256": "59e655be085d4597e0ac3819470ab43059875414b4c3590b68969c7e5fac345c",
+      "fetched_at": "2026-12-15T02:14:29.309Z"
+    },
+    {
+      "id": "10013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10013.json",
+      "sha256": "3f396e04f61c8ae8c3667af8323ffdd262b32524292206fbce0cd3c894af539a",
+      "fetched_at": "2026-12-15T02:14:29.716Z"
+    },
+    {
+      "id": "10014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10014.json",
+      "sha256": "38c72ec16298a6cbcf0038d0f8704d60554398a44cfda3c343a968bd122d2f73",
+      "fetched_at": "2026-12-15T02:14:30.141Z"
+    },
+    {
+      "id": "10015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10015.json",
+      "sha256": "2777bf833137249ddb6f2327dafbe5534b2cb4b49d9a7e22f2c6c1bba3386d94",
+      "fetched_at": "2026-12-15T02:14:30.564Z"
+    },
+    {
+      "id": "10016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10016.json",
+      "sha256": "e8096b0962b4ab490f00eff0c0755b2a3954ebf7584b7d93766ae901ade2fe43",
+      "fetched_at": "2026-12-15T02:14:30.982Z"
+    },
+    {
+      "id": "10017",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10017.json",
+      "sha256": "aa3d39a4974c1de2e888626ee028aa4b6f7a24f0c21a9918e04f2f78ed93ae38",
+      "fetched_at": "2026-12-15T02:14:31.408Z"
+    },
+    {
+      "id": "10018",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10018.json",
+      "sha256": "4b6a624b116ca1ce42f52550f2ac0f9d07240415530916f7f4411bc5d88d0279",
+      "fetched_at": "2026-12-15T02:14:31.824Z"
+    },
+    {
+      "id": "10019",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10019.json",
+      "sha256": "4f8b2bc997167f02ab741152e4b0682949ec4108c79d49dbc3a4b9b054f3beb9",
+      "fetched_at": "2026-12-15T02:14:32.245Z"
+    },
+    {
+      "id": "10020",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10020.json",
+      "sha256": "8b923d6531aacb21a5b75819cbf2ec784684893995a1c6e4bbb6df02db1f0b68",
+      "fetched_at": "2026-12-15T02:14:32.667Z"
+    },
+    {
+      "id": "10021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10021.json",
+      "sha256": "391d8d5b30499547879bb1414a7e1b84a12993808b7a900f1373824bf279a729",
+      "fetched_at": "2026-12-15T02:14:33.111Z"
+    },
+    {
+      "id": "10022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10022.json",
+      "sha256": "678447fcef174b555bbe4903e1438456da507fd385fdd8506f98700b4bec4e0d",
+      "fetched_at": "2026-12-15T02:14:33.540Z"
+    },
+    {
+      "id": "10023",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10023.json",
+      "sha256": "c6936e9f4bba31142ef57a4a41be6f0e5bae17cd855cc47b8c9e8bdc44dd3847",
+      "fetched_at": "2026-12-15T02:14:33.965Z"
+    },
+    {
+      "id": "10024",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10024.json",
+      "sha256": "f23ca38366036181f7262140db4abf7f2685081c3ead212b3e25d8f5f4dafce2",
+      "fetched_at": "2026-12-15T02:14:34.400Z"
+    },
+    {
+      "id": "10025",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10025.json",
+      "sha256": "ad76c589026dac5e9f5be8669df2b5d6ccb677579e589fa4418a8e42329b80b2",
+      "fetched_at": "2026-12-15T02:14:34.828Z"
+    },
+    {
+      "id": "10026",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10026.json",
+      "sha256": "7fb8f4db5015a7809fbcff5b228fb0df2e2dc6cd83525486323ec2c7cb520344",
+      "fetched_at": "2026-12-15T02:14:35.245Z"
+    },
+    {
+      "id": "10027",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10027.json",
+      "sha256": "ab60a1022ac502c8318887f767f104fb6b88bbfc876a0adf04365189d2a6398c",
+      "fetched_at": "2026-12-15T02:14:35.664Z"
+    },
+    {
+      "id": "10028",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10028.json",
+      "sha256": "1960d9634bcb0a7933eac795d122a400cfdadac6344b79a018b6e8eb49c243ff",
+      "fetched_at": "2026-12-15T02:14:36.106Z"
+    },
+    {
+      "id": "10029",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10029.json",
+      "sha256": "e81fe38ccd0cf0005791969cbaab396bcba3c532d14dad8134a0cab58d826cd2",
+      "fetched_at": "2026-12-15T02:14:36.549Z"
+    },
+    {
+      "id": "10030",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10030.json",
+      "sha256": "43bb81b1d802faba25f8246e38e435a0859db28d1b06799c202a0dcf16137ff1",
+      "fetched_at": "2026-12-15T02:14:36.964Z"
+    },
+    {
+      "id": "10031",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10031.json",
+      "sha256": "4164b2ae4201989286aebe22b3f23ae67ae635d3a4ee3f79c51f057a607d081d",
+      "fetched_at": "2026-12-15T02:14:37.400Z"
+    },
+    {
+      "id": "10032",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10032.json",
+      "sha256": "85adda23c891afacdb6309fa8592dcd8d0a7e33322df560720b7e3ec5334e644",
+      "fetched_at": "2026-12-15T02:14:37.842Z"
+    },
+    {
+      "id": "10033",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10033.json",
+      "sha256": "797eb52f8d1b2ea6fc0cda8b8a94648d8472b4552932c75916f67027dec6b025",
+      "fetched_at": "2026-12-15T02:14:38.266Z"
+    },
+    {
+      "id": "10034",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10034.json",
+      "sha256": "82c0f80e36dee7b65a9d65acb4d6771612e4c67a9a2206469434b074e6ec4318",
+      "fetched_at": "2026-12-15T02:14:38.722Z"
+    },
+    {
+      "id": "10035",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10035.json",
+      "sha256": "26139e7ac62aaa60ea2a9840824722d99c91af3a567e3062fe4e3f08db3c6c72",
+      "fetched_at": "2026-12-15T02:14:39.147Z"
+    },
+    {
+      "id": "10036",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10036.json",
+      "sha256": "db46c561ab781e43957c614ac79ad488636489d3667a9356493fedd4ada6d13e",
+      "fetched_at": "2026-12-15T02:14:39.572Z"
+    },
+    {
+      "id": "10037",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10037.json",
+      "sha256": "1931a8e4e799f8134e36bdf2b68a9836d93c1ddd079c79488ee67cb84c868f87",
+      "fetched_at": "2026-12-15T02:14:39.991Z"
+    },
+    {
+      "id": "10038",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10038.json",
+      "sha256": "7bf9754924fd5305ced386f8b8cae77a1fe9b69825de100b447259a98e670715",
+      "fetched_at": "2026-12-15T02:14:40.420Z"
+    },
+    {
+      "id": "10039",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10039.json",
+      "sha256": "c9b96a2f596e50ccf1d2e3d714059df6fdabeb6940d73a0ef10f8d80c6e3d4d2",
+      "fetched_at": "2026-12-15T02:14:40.836Z"
+    },
+    {
+      "id": "10040",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10040.json",
+      "sha256": "ad1d3aadd2df2231d9b98faed266680e5e4da9a8f0919a241980501edcb0363c",
+      "fetched_at": "2026-12-15T02:14:41.269Z"
+    },
+    {
+      "id": "10041",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10041.json",
+      "sha256": "7992573f1594178fc1e2e09b0cac933198ce7b19f166d17fbf205aee35332e17",
+      "fetched_at": "2026-12-15T02:14:41.698Z"
+    },
+    {
+      "id": "10042",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10042.json",
+      "sha256": "b24368e6c2fe4ad7a4b9eb57b59189d01d1d4a76d3b7ac517cfa98e6ea0fff43",
+      "fetched_at": "2026-12-15T02:14:42.128Z"
+    },
+    {
+      "id": "10043",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10043.json",
+      "sha256": "3e559e64c072b3db374a130e2dc06b692b0061cfc25429b3d2a6a56e95752884",
+      "fetched_at": "2026-12-15T02:14:42.575Z"
+    },
+    {
+      "id": "10044",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10044.json",
+      "sha256": "589e06bd04ecc3a5ffe4cac512ac5bea7e6fad30fed03f5bc295096f100d13fd",
+      "fetched_at": "2026-12-15T02:14:43.008Z"
+    },
+    {
+      "id": "10045",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10045.json",
+      "sha256": "5d85ae1050252b7dd4998c0ecf8e3700a271681849b820cba7c472cd613d7c51",
+      "fetched_at": "2026-12-15T02:14:43.426Z"
+    },
+    {
+      "id": "10046",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10046.json",
+      "sha256": "f46cbb35c48a0800fad1e32aa8c4e85e2dfe450ace80270e6925e4097aac7847",
+      "fetched_at": "2026-12-15T02:14:43.877Z"
+    },
+    {
+      "id": "10047",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10047.json",
+      "sha256": "b49989d2304a4fea36260fd04cf389128d4b9fd25acc38560fb7ffbd2485ceff",
+      "fetched_at": "2026-12-15T02:14:44.307Z"
+    },
+    {
+      "id": "10048",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10048.json",
+      "sha256": "76b180a3f5a3a47f0e9b900b1da9acb06cebdb0edfd82a696642104acaf4a605",
+      "fetched_at": "2026-12-15T02:14:44.719Z"
+    },
+    {
+      "id": "10049",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/10049.json",
+      "sha256": "f0032830c8ebbfe52e44f57a6456d4e528803579dd8ed8bb286865a54c07b2af",
+      "fetched_at": "2026-12-15T02:14:45.181Z"
+    },
+    {
+      "id": "19999",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/19999.json",
+      "sha256": "e409d9b78cea7e0210006da7e6f70380f3c25e959d148d3a296b7d20a3781410",
+      "fetched_at": "2026-12-15T02:14:45.601Z"
+    },
+    {
+      "id": "20000",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20000.json",
+      "sha256": "3689ae046255ee492b563e44d144277616675d653aba2f98db57a5e5af7500f0",
+      "fetched_at": "2026-12-15T02:14:46.019Z"
+    },
+    {
+      "id": "20001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20001.json",
+      "sha256": "0716a66d8a4c13350219c3b88349a490973a09d6db4c0e650d4618d21135a2e1",
+      "fetched_at": "2026-12-15T02:14:46.441Z"
+    },
+    {
+      "id": "20002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20002.json",
+      "sha256": "5aba0ca73b93a2e6673917f5a7a5cb019fe10444e796459bc24982bd6feefed8",
+      "fetched_at": "2026-12-15T02:14:46.856Z"
+    },
+    {
+      "id": "20003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20003.json",
+      "sha256": "c02b1419ddf808aab938cf0b45a1b9de910788b4f16bbfeb2fb49d1d484301f9",
+      "fetched_at": "2026-12-15T02:14:47.272Z"
+    },
+    {
+      "id": "20004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20004.json",
+      "sha256": "9b379a714592c1cc7253394497b00fd03298637d09cbc49acd9bc5911154a7fa",
+      "fetched_at": "2026-12-15T02:14:47.682Z"
+    },
+    {
+      "id": "20005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20005.json",
+      "sha256": "03a67b4ec381b45d116d8e7314d302f13b3055f20a0069ceaa41a199cf170b87",
+      "fetched_at": "2026-12-15T02:14:48.106Z"
+    },
+    {
+      "id": "20006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20006.json",
+      "sha256": "62491adbb5f3afa3b6734eb0c6950f2589164fc820863223715c624317e8dcd5",
+      "fetched_at": "2026-12-15T02:14:48.527Z"
+    },
+    {
+      "id": "20007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20007.json",
+      "sha256": "f8d314c5f81616b42e5de3f32f27ff8c73144211bdbed8aa5c8938227abbf65d",
+      "fetched_at": "2026-12-15T02:14:48.931Z"
+    },
+    {
+      "id": "20008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20008.json",
+      "sha256": "47248bb290dc186407eed8dd4dd40cb39c08d698a60faeea858d38e5695d250b",
+      "fetched_at": "2026-12-15T02:14:49.363Z"
+    },
+    {
+      "id": "20009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20009.json",
+      "sha256": "dd01bbb1d2dc97b1dae7397c39c1e52c34a38d9ddb2826c0148e38ea9271e66c",
+      "fetched_at": "2026-12-15T02:14:49.790Z"
+    },
+    {
+      "id": "20010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20010.json",
+      "sha256": "b650000ea09d5ff90a604cb0cc5c5d69f9e3db2b6761263980f752dfdf85aa4a",
+      "fetched_at": "2026-12-15T02:14:50.206Z"
+    },
+    {
+      "id": "20011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20011.json",
+      "sha256": "10a5d9786d6eafcd2b799d842b39c3c0903f750bcc48e472b54755583b03249f",
+      "fetched_at": "2026-12-15T02:14:50.646Z"
+    },
+    {
+      "id": "20012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20012.json",
+      "sha256": "f000733b93cf4d8ed9c51a17a646df114184e26eb5b7d2a23aaf16fa095f7ec2",
+      "fetched_at": "2026-12-15T02:14:51.067Z"
+    },
+    {
+      "id": "20013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20013.json",
+      "sha256": "3d8f32a4b93ea3379950634868001d4ebce6c8a6bccbb911efd8adfa13034a83",
+      "fetched_at": "2026-12-15T02:14:51.489Z"
+    },
+    {
+      "id": "20014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20014.json",
+      "sha256": "72b107b46c783c0a92c0905e3c9eb0762b9ae91e580c413f35c43cdae1e4f5e2",
+      "fetched_at": "2026-12-15T02:14:51.920Z"
+    },
+    {
+      "id": "20015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20015.json",
+      "sha256": "48abd2bada1dd8600f55b8a1419c45abb9b5794ed86829cf832dc6ee6c32cee4",
+      "fetched_at": "2026-12-15T02:14:52.343Z"
+    },
+    {
+      "id": "20016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20016.json",
+      "sha256": "d6daaa39e89bcce4c5a1ad6636173725a668c332f34ad907f03916edcb5e7fe3",
+      "fetched_at": "2026-12-15T02:14:52.794Z"
+    },
+    {
+      "id": "20017",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20017.json",
+      "sha256": "41acc6df951917752470dc32a3b3bcbdd766fc6f5f30284a07a78870677db54c",
+      "fetched_at": "2026-12-15T02:14:53.214Z"
+    },
+    {
+      "id": "20018",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20018.json",
+      "sha256": "bbd4486f0dfa79eb58a9abd4df1d3e8f035e092d5807dce37bdd4f51e283da2a",
+      "fetched_at": "2026-12-15T02:14:53.641Z"
+    },
+    {
+      "id": "20019",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20019.json",
+      "sha256": "f5ab5b2d4132ea17abffb251d4a305500b6c5e6098d1080ca2e4a5cefe0a7bd8",
+      "fetched_at": "2026-12-15T02:14:54.048Z"
+    },
+    {
+      "id": "20020",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20020.json",
+      "sha256": "7d229e161a7b1a603f77a7638753d2e48eed34b674c7403f424051e168339527",
+      "fetched_at": "2026-12-15T02:14:54.471Z"
+    },
+    {
+      "id": "20022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20022.json",
+      "sha256": "75e35e8322018d20dc88a73864a12fd2e725f796090a1a7529c1220eb9985825",
+      "fetched_at": "2026-12-15T02:14:55.068Z"
+    },
+    {
+      "id": "20023",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20023.json",
+      "sha256": "0b85d947d6d54b1453c2d03534dee410a9b24ef0a64edcbb906da405ec73b775",
+      "fetched_at": "2026-12-15T02:14:55.479Z"
+    },
+    {
+      "id": "20024",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20024.json",
+      "sha256": "7a0a18015f0e02b9cc10b8c6aa0019ad6fbe29f1b707a3bc34d1bcf2c2ca3774",
+      "fetched_at": "2026-12-15T02:14:55.896Z"
+    },
+    {
+      "id": "20025",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20025.json",
+      "sha256": "04396873c5568976912b6ea7c80486b13f548409dbf3d7348c1b0aba6d8a8a71",
+      "fetched_at": "2026-12-15T02:14:56.322Z"
+    },
+    {
+      "id": "20026",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20026.json",
+      "sha256": "7e2b98f83eb6505a15c57ede8d9f5179ce9f6fdf0274c2e3abd07d37bb1dad43",
+      "fetched_at": "2026-12-15T02:14:56.742Z"
+    },
+    {
+      "id": "20027",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20027.json",
+      "sha256": "297732fe4dc868986b5b00dad959f3016c8ece5f667890b67be745170929bfb5",
+      "fetched_at": "2026-12-15T02:14:57.166Z"
+    },
+    {
+      "id": "20028",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20028.json",
+      "sha256": "6f959d86afb0d6a5a60b446108eb690bcec469ddd9ef588f08f44f4390d9f62d",
+      "fetched_at": "2026-12-15T02:14:57.598Z"
+    },
+    {
+      "id": "20029",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20029.json",
+      "sha256": "b3cbf96ea08213cd164ff55a240fd2df22558f7ad32097b59eaa2501c1a5c786",
+      "fetched_at": "2026-12-15T02:14:58.015Z"
+    },
+    {
+      "id": "20030",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20030.json",
+      "sha256": "1f3b96e597e667a348be36e5375b06880561852d3ce0095b562fba690b3e3d56",
+      "fetched_at": "2026-12-15T02:14:58.439Z"
+    },
+    {
+      "id": "20031",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20031.json",
+      "sha256": "86ef71df4480cfdd1c1b62c67c9ac1ab8f5286c083897e0da18384f011077817",
+      "fetched_at": "2026-12-15T02:14:58.849Z"
+    },
+    {
+      "id": "20032",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20032.json",
+      "sha256": "0f3fabb1be0a03ec8b6f016ce8043eade2c5a3e5d2622993b976d78df8f127f8",
+      "fetched_at": "2026-12-15T02:14:59.271Z"
+    },
+    {
+      "id": "20033",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20033.json",
+      "sha256": "63c386fcb98a1515e0cd8b24783a17e3653433be3844178a184c16a63a27fbeb",
+      "fetched_at": "2026-12-15T02:14:59.747Z"
+    },
+    {
+      "id": "20034",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20034.json",
+      "sha256": "fec1da46b8d3a3a1388f14edf55721c2cfa4233f0bf2c519e462a855e9ffdf86",
+      "fetched_at": "2026-12-15T02:15:00.183Z"
+    },
+    {
+      "id": "20035",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20035.json",
+      "sha256": "49e80c6231ce6a7e33e347ec83174076fbd9622c67dbd305f1e773a3df9523a7",
+      "fetched_at": "2026-12-15T02:15:00.604Z"
+    },
+    {
+      "id": "20036",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20036.json",
+      "sha256": "5e29dcdc2ffaac79eb328fd277f2f2ab9c9eee9b14cce1be3e49c05456e01ef1",
+      "fetched_at": "2026-12-15T02:15:01.051Z"
+    },
+    {
+      "id": "20037",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20037.json",
+      "sha256": "d6d527cfaf69cc6a8ef6272ff0c7e702f752f81b3366c14a7d22d2b055c3003f",
+      "fetched_at": "2026-12-15T02:15:01.494Z"
+    },
+    {
+      "id": "20038",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20038.json",
+      "sha256": "61cbdd1d2fa6f2929bf5734916aeb7ff6071c2d875e69ae750e5fe77e39bb04f",
+      "fetched_at": "2026-12-15T02:15:01.910Z"
+    },
+    {
+      "id": "20039",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/20039.json",
+      "sha256": "2c677d443958fd4888e977209373f81aff3252862e826fa802c33a87049ec328",
+      "fetched_at": "2026-12-15T02:15:02.337Z"
+    },
+    {
+      "id": "29999",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/29999.json",
+      "sha256": "81ad49b514e58429562ab998c685d5a8e159e40ae897f69cb8c074484159236b",
+      "fetched_at": "2026-12-15T02:15:02.810Z"
+    },
+    {
+      "id": "30000",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30000.json",
+      "sha256": "8f0e978af808e0434b3b9f71a8e7cf15702d6518729ae1abdbb0fc8e7a2f82a6",
+      "fetched_at": "2026-12-15T02:15:03.265Z"
+    },
+    {
+      "id": "30001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30001.json",
+      "sha256": "1969867b542212a746735003d46b0d5f9325c9a4ff5df3277b1f0d6cd39d45ca",
+      "fetched_at": "2026-12-15T02:15:03.700Z"
+    },
+    {
+      "id": "30002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30002.json",
+      "sha256": "09b208d4e4eb427adcd50d4e3dafddae59187c8c88bedbceaf20e796b2876ea0",
+      "fetched_at": "2026-12-15T02:15:04.129Z"
+    },
+    {
+      "id": "30003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30003.json",
+      "sha256": "8477bc97a5dc3c89f664979965f4ce8b3bcee95a150ad497f595e3d296bcf7d8",
+      "fetched_at": "2026-12-15T02:15:04.448Z"
+    },
+    {
+      "id": "30004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30004.json",
+      "sha256": "323f42441588b74152161b3197a5e9d7f71e9621725bafbb6fe587e3dd4355d8",
+      "fetched_at": "2026-12-15T02:15:04.865Z"
+    },
+    {
+      "id": "30005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30005.json",
+      "sha256": "5ad42f1b769e66c9f3538ed31cc89280439d8dfef9e7e33d24eb1dc4e9402a3e",
+      "fetched_at": "2026-12-15T02:15:05.300Z"
+    },
+    {
+      "id": "30006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30006.json",
+      "sha256": "45fcb351f9804165bd7c15fb8604a40b2a827d800db7fc2f614abca0339022f3",
+      "fetched_at": "2026-12-15T02:15:05.714Z"
+    },
+    {
+      "id": "30007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30007.json",
+      "sha256": "d58c17b8e0d7df5ef7e0e90077135137e07bbcf0665b5f0cf02ca0c6fdfb7f0d",
+      "fetched_at": "2026-12-15T02:15:06.147Z"
+    },
+    {
+      "id": "30008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30008.json",
+      "sha256": "744922438e4d0e17672b77c5ef1907501b84339424ed52c0b5ea62040c445c06",
+      "fetched_at": "2026-12-15T02:15:06.565Z"
+    },
+    {
+      "id": "30009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30009.json",
+      "sha256": "1e7172d8938a6735516464a279fc1ba043a248b1358998b3c7e1681f4ae604a3",
+      "fetched_at": "2026-12-15T02:15:06.981Z"
+    },
+    {
+      "id": "30010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30010.json",
+      "sha256": "392bb6e15c51e030bf745fe2c5eb19bf5a8806876c5ec21528e067748f1effee",
+      "fetched_at": "2026-12-15T02:15:07.405Z"
+    },
+    {
+      "id": "30011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30011.json",
+      "sha256": "75c09af9119f7f662e893fb27fa4cd05cd28f1b3d3feb1a8ffa3ca47cd2c4ef6",
+      "fetched_at": "2026-12-15T02:15:07.840Z"
+    },
+    {
+      "id": "30012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30012.json",
+      "sha256": "e28bf3a9a05586b8ce33630245bb2921aa912e3f871e484d98e491cc6d92400c",
+      "fetched_at": "2026-12-15T02:15:08.274Z"
+    },
+    {
+      "id": "30013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30013.json",
+      "sha256": "29c776f7f7e7d85a48fde6cfc24fa759514061d1f044b2433ac857f5f7c704af",
+      "fetched_at": "2026-12-15T02:15:08.690Z"
+    },
+    {
+      "id": "30014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30014.json",
+      "sha256": "19b37ad42bf6a7d28a90678bb4a5bae78a33315bc245345facfa747f281fc29c",
+      "fetched_at": "2026-12-15T02:15:09.125Z"
+    },
+    {
+      "id": "30015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30015.json",
+      "sha256": "5f1084812a1134aa78b55e804831ab70858cb5cae7768edb53f0b1c78a5044d0",
+      "fetched_at": "2026-12-15T02:15:09.553Z"
+    },
+    {
+      "id": "30016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30016.json",
+      "sha256": "6fc55650e49f41964651d51955c5301345cc464974b786d6515c89108e51156e",
+      "fetched_at": "2026-12-15T02:15:09.978Z"
+    },
+    {
+      "id": "30017",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30017.json",
+      "sha256": "7df165c655844a706f1a8162b0d18b3ba03467a60ba2cc3685883d0b30210fb6",
+      "fetched_at": "2026-12-15T02:15:10.410Z"
+    },
+    {
+      "id": "30018",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30018.json",
+      "sha256": "e064fd540a23d50fe1e3a30c4244b285d186d89bf93b955a909eb1ad9d212852",
+      "fetched_at": "2026-12-15T02:15:10.860Z"
+    },
+    {
+      "id": "30019",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30019.json",
+      "sha256": "d0d2b071f00f6dd6929d76e0efbce7a39f5b60d4c5ef9d61c4b5aacc8c709aad",
+      "fetched_at": "2026-12-15T02:15:11.276Z"
+    },
+    {
+      "id": "30020",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30020.json",
+      "sha256": "459be522f8f8c339c2b34762bf1ee11eb36b5300b21c1a5c7039731d597eb69e",
+      "fetched_at": "2026-12-15T02:15:11.714Z"
+    },
+    {
+      "id": "30021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30021.json",
+      "sha256": "4b2117cf47c362492028fc12f50e14d2163565e798d8b7333aaa657c9af4bf1a",
+      "fetched_at": "2026-12-15T02:15:12.129Z"
+    },
+    {
+      "id": "30022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30022.json",
+      "sha256": "b48b986d4b906b70ff89b327dc5fb8c9062306326c61c882b3988f5b420de5da",
+      "fetched_at": "2026-12-15T02:15:12.555Z"
+    },
+    {
+      "id": "30023",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30023.json",
+      "sha256": "998ba34c78474649f3bf3c367a4da183221f289c714bbf4b0bb3ae9b6c66d9e2",
+      "fetched_at": "2026-12-15T02:15:12.966Z"
+    },
+    {
+      "id": "30024",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30024.json",
+      "sha256": "2859d74423a2484b6136197d04c25ffb3b5ab779af53a0ff261ba43567cb3035",
+      "fetched_at": "2026-12-15T02:15:13.389Z"
+    },
+    {
+      "id": "30025",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30025.json",
+      "sha256": "3bdeef1de56795df450aee631a201520708af116f39c572c5028a80c48a9d609",
+      "fetched_at": "2026-12-15T02:15:13.806Z"
+    },
+    {
+      "id": "30026",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30026.json",
+      "sha256": "799fb57deda4624cbaba2db3bbb158d24484dd9c74bfe15c0d12933f70d7f8a8",
+      "fetched_at": "2026-12-15T02:15:14.229Z"
+    },
+    {
+      "id": "30027",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30027.json",
+      "sha256": "3f7726adeac5aaa7d846fcf98814030680f7cd20d34118fe39363d3b1045b44e",
+      "fetched_at": "2026-12-15T02:15:14.652Z"
+    },
+    {
+      "id": "30028",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30028.json",
+      "sha256": "a01df50b5f430b1d18a955e2efbb89bcddaf12ee578b41c6e55c71e820927ef8",
+      "fetched_at": "2026-12-15T02:15:15.077Z"
+    },
+    {
+      "id": "30029",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30029.json",
+      "sha256": "1188bc731e533727ccc1a42b99d16392604f7f1b4faaa4d7d7d50b3110575dc3",
+      "fetched_at": "2026-12-15T02:15:15.519Z"
+    },
+    {
+      "id": "30030",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30030.json",
+      "sha256": "737eb847ac72662a7bc5501f7a8e032b22da755eb05b1154c5350d0c54499c63",
+      "fetched_at": "2026-12-15T02:15:15.938Z"
+    },
+    {
+      "id": "30031",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30031.json",
+      "sha256": "11149895414e030f4ab1ecce32ac5722be98605382cf76d54592722812ba4b1f",
+      "fetched_at": "2026-12-15T02:15:16.361Z"
+    },
+    {
+      "id": "30032",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30032.json",
+      "sha256": "9863c9dd137c29a7abb0de70009c78c6bf752f88aedfd3b0141541cd0ee084dc",
+      "fetched_at": "2026-12-15T02:15:16.773Z"
+    },
+    {
+      "id": "30033",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30033.json",
+      "sha256": "0d293f9e5e6d743002481f8a0f207a2edab9b96185b301994e85e0a7007a90a4",
+      "fetched_at": "2026-12-15T02:15:17.202Z"
+    },
+    {
+      "id": "30034",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30034.json",
+      "sha256": "e3ba9aa91485693f0ef1d24e82dba8e4cba979f5011f5c59a70ca813439a8c7e",
+      "fetched_at": "2026-12-15T02:15:17.638Z"
+    },
+    {
+      "id": "30035",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30035.json",
+      "sha256": "0c50008acf69df1bc17ca2736504112cd9f8f723dac49f8525fefc49716cb153",
+      "fetched_at": "2026-12-15T02:15:18.055Z"
+    },
+    {
+      "id": "30036",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30036.json",
+      "sha256": "21ec7cf48da91abda577b5ba03b2609dba5dc024fb9ad6ad241a7b21d3e59559",
+      "fetched_at": "2026-12-15T02:15:18.470Z"
+    },
+    {
+      "id": "30037",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30037.json",
+      "sha256": "f1b6bd5c84f25daab13a78a8501970e761d0c6c2f9a678859a87a8e5db442ab7",
+      "fetched_at": "2026-12-15T02:15:18.907Z"
+    },
+    {
+      "id": "30038",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30038.json",
+      "sha256": "f1edcd33182027b06d4bc0e31bcce1b81fd40dc9f0d98456d8c4d5049b192677",
+      "fetched_at": "2026-12-15T02:15:19.326Z"
+    },
+    {
+      "id": "30039",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30039.json",
+      "sha256": "35527e3dd48e9582d5d02103f906af3b92e32abc5f8904da3ec51aec4cd8b5e5",
+      "fetched_at": "2026-12-15T02:15:19.803Z"
+    },
+    {
+      "id": "30040",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30040.json",
+      "sha256": "a89b1fe7424273c8b58ce61619d0eb6585a38de2ca5c9cc2b32d758c2685bca4",
+      "fetched_at": "2026-12-15T02:15:20.240Z"
+    },
+    {
+      "id": "30041",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30041.json",
+      "sha256": "0075cf5d1bbe82dbf9bc37d0b752e51845eaf6c3df41ce997dd521218ae494d3",
+      "fetched_at": "2026-12-15T02:15:20.659Z"
+    },
+    {
+      "id": "30042",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30042.json",
+      "sha256": "922814129dfed726e48536405650f4ca190b706ba6f177e26e2b385a47d79a28",
+      "fetched_at": "2026-12-15T02:15:21.095Z"
+    },
+    {
+      "id": "30044",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30044.json",
+      "sha256": "36863f03ea8e735f36c44771a487aec1cdcbec1d1bb6855b0e3e47fbae0235e0",
+      "fetched_at": "2026-12-15T02:15:21.520Z"
+    },
+    {
+      "id": "30045",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30045.json",
+      "sha256": "40c825a2cec1e4b6d0614539750105d0b185ca6c50e31f5c1c914d51564709e8",
+      "fetched_at": "2026-12-15T02:15:21.954Z"
+    },
+    {
+      "id": "30046",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30046.json",
+      "sha256": "676afcdb26e3053c575be03a795921742a698b260ad3d85a74f4df3dd069d466",
+      "fetched_at": "2026-12-15T02:15:22.370Z"
+    },
+    {
+      "id": "30047",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30047.json",
+      "sha256": "d1c2e633107dcac5ade1b85e4f5a9132dd375fe8ed64d8d9d8964034c5a2f8df",
+      "fetched_at": "2026-12-15T02:15:22.772Z"
+    },
+    {
+      "id": "30048",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30048.json",
+      "sha256": "0d00410bf9c6f937235af97fd57b142d41d5e82afc8a254d7b179ab25b66188d",
+      "fetched_at": "2026-12-15T02:15:23.176Z"
+    },
+    {
+      "id": "30049",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30049.json",
+      "sha256": "6cc2dae5d9d1d486d6ccdfcd46be470a248ce6dfc8570f2989ee2e7dd308b2e9",
+      "fetched_at": "2026-12-15T02:15:23.590Z"
+    },
+    {
+      "id": "30050",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30050.json",
+      "sha256": "55da8da349982d44a75a2de982ad655478f1c82e841852358783be5451e57467",
+      "fetched_at": "2026-12-15T02:15:24.011Z"
+    },
+    {
+      "id": "30051",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30051.json",
+      "sha256": "da120b68c2941f964dfb8c1698755eeff287aed19d81f3b7b96bc9a447b19635",
+      "fetched_at": "2026-12-15T02:15:24.426Z"
+    },
+    {
+      "id": "30052",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30052.json",
+      "sha256": "78cee3c6f2769af6bcfcde328be5b7a84a1974ae23f1aba900318770073c1964",
+      "fetched_at": "2026-12-15T02:15:24.861Z"
+    },
+    {
+      "id": "30053",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30053.json",
+      "sha256": "1a64fc3b985de6aa1512e6998c71cc1d6eeee269b0f358e3bf7e858a8bdcc6e0",
+      "fetched_at": "2026-12-15T02:15:25.281Z"
+    },
+    {
+      "id": "30054",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30054.json",
+      "sha256": "8085b81d8aff3fdb06d03f5e84aa3b51932e2c8ae2c6cc300215a48d1e165539",
+      "fetched_at": "2026-12-15T02:15:25.710Z"
+    },
+    {
+      "id": "30055",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30055.json",
+      "sha256": "bcf49e87e334b6fb0f5ca55c672145ad6fbb3dd7f48d1589de3f7f0756cf527a",
+      "fetched_at": "2026-12-15T02:15:26.137Z"
+    },
+    {
+      "id": "30056",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30056.json",
+      "sha256": "c9dc605cc5e7242f32153dfbd7f8b582fc31ac7c7570921af29868a5c7210d96",
+      "fetched_at": "2026-12-15T02:15:26.545Z"
+    },
+    {
+      "id": "30057",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30057.json",
+      "sha256": "71f28486c983877ae02c2a288bac470ced2fdf7fd35f3ed6725af7e6d47cb21e",
+      "fetched_at": "2026-12-15T02:15:26.958Z"
+    },
+    {
+      "id": "30058",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30058.json",
+      "sha256": "5726496f802fb97164c28f736ad48007dcce96a0e5188f41a55697388e196af1",
+      "fetched_at": "2026-12-15T02:15:27.381Z"
+    },
+    {
+      "id": "30059",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30059.json",
+      "sha256": "793feb2b022b718b6081df5aff56e18cf447b9bc01ab5e306126f3ccb58cebc4",
+      "fetched_at": "2026-12-15T02:15:27.795Z"
+    },
+    {
+      "id": "30060",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30060.json",
+      "sha256": "65f22f93196a0113e606bad50ea520f7035e1f744ef7f6e25bcf1a857cf445d4",
+      "fetched_at": "2026-12-15T02:15:28.218Z"
+    },
+    {
+      "id": "30061",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30061.json",
+      "sha256": "493d0ab67e2dab29cf8ebbe2137de2d527514eaab7f45efd537b872f9fb841d9",
+      "fetched_at": "2026-12-15T02:15:28.622Z"
+    },
+    {
+      "id": "30062",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/30062.json",
+      "sha256": "b3b338207626e8f2f2cefc36edb7db6c2a5263a82b01c4983a21ea42debde588",
+      "fetched_at": "2026-12-15T02:15:29.045Z"
+    },
+    {
+      "id": "35001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/35001.json",
+      "sha256": "fd87df895a5987a952e477f50adcc374c404497645b3cbc9d58aacbc9ed7200e",
+      "fetched_at": "2026-12-15T02:15:29.466Z"
+    },
+    {
+      "id": "35002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/35002.json",
+      "sha256": "ea58d911851c0a26ca5dbcdf458c2e1e9a21555fe0180d70ed5b283d898c2c43",
+      "fetched_at": "2026-12-15T02:15:29.895Z"
+    },
+    {
+      "id": "40000",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40000.json",
+      "sha256": "47582d211d76e59ed8e7168e81555ecab9c250f621259fa8cd307bf0425a899d",
+      "fetched_at": "2026-12-15T02:15:30.315Z"
+    },
+    {
+      "id": "40001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40001.json",
+      "sha256": "410c31a9a37799e5c829be40f4ca3360a73389cac4287b6a80ae1ed0e72effd9",
+      "fetched_at": "2026-12-15T02:15:30.730Z"
+    },
+    {
+      "id": "40002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40002.json",
+      "sha256": "d3df344ee33d30c00122045d6862203a4acce9407ff92a8c18857407238a2901",
+      "fetched_at": "2026-12-15T02:15:31.146Z"
+    },
+    {
+      "id": "40003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40003.json",
+      "sha256": "548fcc14ba4eafd96d83b57596af0877340243dc0044f757ff5841056b7e7b50",
+      "fetched_at": "2026-12-15T02:15:31.562Z"
+    },
+    {
+      "id": "40004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40004.json",
+      "sha256": "d3b2c300a12c12605ecc26b7291b60a680868664086c186684d95410df55e2f6",
+      "fetched_at": "2026-12-15T02:15:31.990Z"
+    },
+    {
+      "id": "40005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40005.json",
+      "sha256": "794dbcde83a354cacd95e5cb0abe66e22c149bd37fc6508d4073a63a04b1e53a",
+      "fetched_at": "2026-12-15T02:15:32.401Z"
+    },
+    {
+      "id": "40006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40006.json",
+      "sha256": "a097679b614dbe8127f920ff22f0dd25229a0d5baaef37d8cbfb3b94814a29cd",
+      "fetched_at": "2026-12-15T02:15:32.807Z"
+    },
+    {
+      "id": "40007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40007.json",
+      "sha256": "726870e5ef96cbdac7ea6704c8b5ae9ceda078991509733e96114505531ff7fb",
+      "fetched_at": "2026-12-15T02:15:33.230Z"
+    },
+    {
+      "id": "40008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40008.json",
+      "sha256": "dc4e875649b01ea793abbdebaef95dd8229ac8118529705c5f6f9a3e3f536896",
+      "fetched_at": "2026-12-15T02:15:33.646Z"
+    },
+    {
+      "id": "40009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40009.json",
+      "sha256": "f67ae4a74b944af3efc1ec922b457121c249ff668b79421e4576e0d9c66123e6",
+      "fetched_at": "2026-12-15T02:15:34.053Z"
+    },
+    {
+      "id": "40010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40010.json",
+      "sha256": "4689f38cdc73ea1d0b2e4f90d3158894bea5c0e11aff1cd0c691979190a4d672",
+      "fetched_at": "2026-12-15T02:15:34.480Z"
+    },
+    {
+      "id": "40011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40011.json",
+      "sha256": "e6dd589ae28f5468fe9da66d7d42a2eb0a05c8a97a05bdc2edeef78999ab8d89",
+      "fetched_at": "2026-12-15T02:15:34.896Z"
+    },
+    {
+      "id": "40012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40012.json",
+      "sha256": "6b6a592426488002f5252d500fcac91516e757bebfdd9e28fa5734f660f0918b",
+      "fetched_at": "2026-12-15T02:15:35.335Z"
+    },
+    {
+      "id": "40013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40013.json",
+      "sha256": "0bdc19fb78351c7975a7c5359a46692e5b15cbfb18240e8bd5d374d6a2609963",
+      "fetched_at": "2026-12-15T02:15:35.796Z"
+    },
+    {
+      "id": "40014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40014.json",
+      "sha256": "67d3fab7c819dbf9ae65c8aaa7a20bad8f1c0debf4a5be46d04f335e212ae7c8",
+      "fetched_at": "2026-12-15T02:15:36.220Z"
+    },
+    {
+      "id": "40015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40015.json",
+      "sha256": "c8ce578eda2c19f292116b1e4d22167e2deef6c224b17cd91cccbebc66cf0366",
+      "fetched_at": "2026-12-15T02:15:36.650Z"
+    },
+    {
+      "id": "40016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40016.json",
+      "sha256": "cb07654c8e50112165ea712507ad24193439f03f9826c36b9f1a58b2e048c987",
+      "fetched_at": "2026-12-15T02:15:37.068Z"
+    },
+    {
+      "id": "40017",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40017.json",
+      "sha256": "54dcb4f19e8e73103f37ea6cb6f6308465a6afc0227be53880ed6970f0a3c8d6",
+      "fetched_at": "2026-12-15T02:15:37.494Z"
+    },
+    {
+      "id": "40018",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40018.json",
+      "sha256": "50f28a94e6831c86fae33162998378afe02e6da4d620492b7fe0f075a8f1dfb8",
+      "fetched_at": "2026-12-15T02:15:37.931Z"
+    },
+    {
+      "id": "40019",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40019.json",
+      "sha256": "b4d75d214dc49c07d5cd907831326b13ffb41dfbf9a9fbf2b66b90b29af6fbc2",
+      "fetched_at": "2026-12-15T02:15:38.338Z"
+    },
+    {
+      "id": "40020",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40020.json",
+      "sha256": "68ce9c0c57fd8670504ce262c00aab0d132b7a729dd9470b8659bb401a105cb7",
+      "fetched_at": "2026-12-15T02:15:38.751Z"
+    },
+    {
+      "id": "40021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/40021.json",
+      "sha256": "579305ad8da0e0788780d12c10f15ec992cc173ee490f32d1f83fd5eb57a9798",
+      "fetched_at": "2026-12-15T02:15:39.170Z"
+    },
+    {
+      "id": "100001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100001.json",
+      "sha256": "e5d5dc48fba25a311f850086bbc9bb767104747716ed956d8d5c952b6d7fc532",
+      "fetched_at": "2026-12-15T02:15:39.600Z"
+    },
+    {
+      "id": "100002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100002.json",
+      "sha256": "e149e3f895047ddce2996ea0c1886df8aa2d64cfd236442a384b86bc409285d0",
+      "fetched_at": "2026-12-15T02:15:40.015Z"
+    },
+    {
+      "id": "100003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100003.json",
+      "sha256": "350b2205c91ef067ddc6202121e999049168991b953b9aaeebfed5218c96bc67",
+      "fetched_at": "2026-12-15T02:15:40.447Z"
+    },
+    {
+      "id": "100004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100004.json",
+      "sha256": "c2417414e5143771e9d31ab87eb64189688eb2d6a9177caeaa902b621a76b2fa",
+      "fetched_at": "2026-12-15T02:15:40.865Z"
+    },
+    {
+      "id": "100011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100011.json",
+      "sha256": "f53de5724ef9620fa339618cf462101bf777824b2a8c997ab13679f17222ee63",
+      "fetched_at": "2026-12-15T02:15:41.295Z"
+    },
+    {
+      "id": "100012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100012.json",
+      "sha256": "53651d849b7b7c3be2122e76bed184e5416fcdd4443d8a4beff326d7a9aab8af",
+      "fetched_at": "2026-12-15T02:15:41.721Z"
+    },
+    {
+      "id": "100013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100013.json",
+      "sha256": "282d3ac1b82bac9734fd9c29feca270bb5fff66e5d235c4ff7a95e68533050f0",
+      "fetched_at": "2026-12-15T02:15:42.146Z"
+    },
+    {
+      "id": "100014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100014.json",
+      "sha256": "f3d6a61e2d7e36b620bef6e5864bcd5487bfcbc1bd9f9365cc077fa10e819ab2",
+      "fetched_at": "2026-12-15T02:15:42.571Z"
+    },
+    {
+      "id": "100021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100021.json",
+      "sha256": "1cc00d44140385f72cc98a48574e4ffadd7d26c3759bf5316bf39fb399b13300",
+      "fetched_at": "2026-12-15T02:15:43.223Z"
+    },
+    {
+      "id": "100031",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100031.json",
+      "sha256": "b2370950d23cc60df409bcf8310b24b692392aed769ac63a4c939622056815ee",
+      "fetched_at": "2026-12-15T02:15:43.659Z"
+    },
+    {
+      "id": "100032",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100032.json",
+      "sha256": "c42889e11c0392e21faba3bb3632dab50e4884f5bb5f34e5f1517d4bfd19b684",
+      "fetched_at": "2026-12-15T02:15:44.081Z"
+    },
+    {
+      "id": "100033",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100033.json",
+      "sha256": "25404ed640249028499f9299a648f2d70653bdfb2304337f0a82882c9a4cc966",
+      "fetched_at": "2026-12-15T02:15:44.498Z"
+    },
+    {
+      "id": "100041",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100041.json",
+      "sha256": "791068ca351f759b4a39c29048a68b70cff0d197de2f90dca04b992afa348e47",
+      "fetched_at": "2026-12-15T02:15:44.937Z"
+    },
+    {
+      "id": "100042",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100042.json",
+      "sha256": "51337b3446c9b51889c96c7521d3464d5cde47e16eb793924b59b49ffe39c2d5",
+      "fetched_at": "2026-12-15T02:15:45.350Z"
+    },
+    {
+      "id": "100043",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100043.json",
+      "sha256": "c999e9a47247ddf518ed9c18eb15f1cebd7e5db70eb5ab631d2575c45bf04269",
+      "fetched_at": "2026-12-15T02:15:45.774Z"
+    },
+    {
+      "id": "100044",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100044.json",
+      "sha256": "65b09797040f45925e235c06eab51e40da0c837811c478f0f70099374da23a01",
+      "fetched_at": "2026-12-15T02:15:46.194Z"
+    },
+    {
+      "id": "100051",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100051.json",
+      "sha256": "13e7dae072561294643ba955f30e64c0647b3611d99b71b4c383ba0b6893bd12",
+      "fetched_at": "2026-12-15T02:15:46.614Z"
+    },
+    {
+      "id": "100061",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100061.json",
+      "sha256": "a3815813f6c32746cfabd95173f171bc740d9d07e5fd207ec0ffec0e4bfdc539",
+      "fetched_at": "2026-12-15T02:15:47.046Z"
+    },
+    {
+      "id": "100071",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100071.json",
+      "sha256": "4bb7df53c7abd78a804e13695c258c3caf9796d4939d4dc31ed6db354f817a8b",
+      "fetched_at": "2026-12-15T02:15:47.480Z"
+    },
+    {
+      "id": "100081",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100081.json",
+      "sha256": "6d86db439e378484a01e0f8a2c62a631d730648ab77f08e537ccb432808add66",
+      "fetched_at": "2026-12-15T02:15:47.903Z"
+    },
+    {
+      "id": "100091",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100091.json",
+      "sha256": "121a584698dbb438a8d9fa5c12a07c32a84a980c31d8a36f4c030d3fc448f6bd",
+      "fetched_at": "2026-12-15T02:15:48.339Z"
+    },
+    {
+      "id": "100101",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100101.json",
+      "sha256": "6b98630820502800e5d4daef69ee73eeb1bc412efa87638d4e9748f82f0f7dec",
+      "fetched_at": "2026-12-15T02:15:48.760Z"
+    },
+    {
+      "id": "100111",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100111.json",
+      "sha256": "09fd26b05136d5196ca2ddcf8cca12eac8ca2a589e9a28cfbb841a23ad825478",
+      "fetched_at": "2026-12-15T02:15:49.170Z"
+    },
+    {
+      "id": "100121",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100121.json",
+      "sha256": "8a64a7353065770d4fce7db144c64bf799d9cbddf6f42fb10d7791c291cb4094",
+      "fetched_at": "2026-12-15T02:15:49.603Z"
+    },
+    {
+      "id": "100131",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100131.json",
+      "sha256": "e7f3a1e72ac002fed6ffcc671bfd72cc7753de55099e2aebf3cebf45994285c7",
+      "fetched_at": "2026-12-15T02:15:50.022Z"
+    },
+    {
+      "id": "100132",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100132.json",
+      "sha256": "6fb52058854ec86f55338b7545634fd377cf64afcae7c2b00da25a711e1e8952",
+      "fetched_at": "2026-12-15T02:15:50.432Z"
+    },
+    {
+      "id": "100141",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100141.json",
+      "sha256": "2800b8e9a19d7c6958be27ccd78a72b0161998465318fa6e76ae974000fc5ec6",
+      "fetched_at": "2026-12-15T02:15:50.908Z"
+    },
+    {
+      "id": "100151",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100151.json",
+      "sha256": "b0d98216f243e3b940a9f356a0ad85d039b8ed2d5350486917df29247c426210",
+      "fetched_at": "2026-12-15T02:15:51.332Z"
+    },
+    {
+      "id": "100161",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100161.json",
+      "sha256": "717100d0f9e1a04cc4a6e261329d2e69ce591d579269c5f1cebadb767ae6c50e",
+      "fetched_at": "2026-12-15T02:15:51.753Z"
+    },
+    {
+      "id": "100181",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100181.json",
+      "sha256": "744811670f8132630de764b003be23e33a3ede502f8478907a96716180f2d199",
+      "fetched_at": "2026-12-15T02:15:52.191Z"
+    },
+    {
+      "id": "100191",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100191.json",
+      "sha256": "37444f7dee9bf9ded72f5f482164df4cda330176455376b2fd0cc0f8b0ce3b29",
+      "fetched_at": "2026-12-15T02:15:52.617Z"
+    },
+    {
+      "id": "100211",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100211.json",
+      "sha256": "2be835987cca57c6d653aa0b1d771e2dfb314834a9396ee04d46c7bda433cdb7",
+      "fetched_at": "2026-12-15T02:15:53.032Z"
+    },
+    {
+      "id": "100231",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100231.json",
+      "sha256": "79294b7fb3bcd411dc0d327beb83dbfa06a3f8c6d5aba6ca63ca9c065071d42f",
+      "fetched_at": "2026-12-15T02:15:53.468Z"
+    },
+    {
+      "id": "100251",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100251.json",
+      "sha256": "6e5875497ed1762ff859db0933b45975bd964d8167b1681f15a0328d1f58bd1f",
+      "fetched_at": "2026-12-15T02:15:53.891Z"
+    },
+    {
+      "id": "100261",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100261.json",
+      "sha256": "8ec7981576882ee59c22937592454e3609db7c7393e36eca2e6ce5786308219d",
+      "fetched_at": "2026-12-15T02:15:54.309Z"
+    },
+    {
+      "id": "100271",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100271.json",
+      "sha256": "0d1579f5952324b9e929929fced4c0684b57306a49d37b763f89529db950ff91",
+      "fetched_at": "2026-12-15T02:15:54.722Z"
+    },
+    {
+      "id": "100281",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100281.json",
+      "sha256": "b5249242671ad3cc5155e6aa710c1929972b00a3f9891afc8c6139203c9b3a86",
+      "fetched_at": "2026-12-15T02:15:55.155Z"
+    },
+    {
+      "id": "100291",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100291.json",
+      "sha256": "43fd27baf9041027a1d5b48f3f449aecfdd64c904e4af6358925539af1537e4a",
+      "fetched_at": "2026-12-15T02:15:55.566Z"
+    },
+    {
+      "id": "100301",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100301.json",
+      "sha256": "2dcf26d6b7e0c2ac337904bf57237275dbdb7225c066165c6ae9386fab52aeeb",
+      "fetched_at": "2026-12-15T02:15:55.976Z"
+    },
+    {
+      "id": "100311",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/100311.json",
+      "sha256": "baa066672e4ace87aba3c323a83a0a5d0dd7acc65aac3e8c06a46cf23f7be01d",
+      "fetched_at": "2026-12-15T02:15:56.398Z"
+    },
+    {
+      "id": "200001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200001.json",
+      "sha256": "fb727ef46d8cf035a332b64319f7181606e4c67b0438007b0413b9109e5625a8",
+      "fetched_at": "2026-12-15T02:15:56.817Z"
+    },
+    {
+      "id": "200002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200002.json",
+      "sha256": "8164f2b4f5a37cf2b72899ae99e621139b5e21d3293d8f66fef84581e2e51ed8",
+      "fetched_at": "2026-12-15T02:15:57.236Z"
+    },
+    {
+      "id": "200003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200003.json",
+      "sha256": "695f63c365c7b97deef44bc7edb6dfeb1018c90c9a96c5b434b8cd36134937fb",
+      "fetched_at": "2026-12-15T02:15:57.653Z"
+    },
+    {
+      "id": "200004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200004.json",
+      "sha256": "35560ae93b9b919152855afc21c504182a0edbb5ae59c181aca479e710b84672",
+      "fetched_at": "2026-12-15T02:15:58.078Z"
+    },
+    {
+      "id": "200011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200011.json",
+      "sha256": "1bad0fdf0d1a8fa058867924a05d03f8cc284ffb024c2d6fbf9ef9b6887fb51e",
+      "fetched_at": "2026-12-15T02:15:58.505Z"
+    },
+    {
+      "id": "200012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200012.json",
+      "sha256": "8224ad84720590bdb0e75b58a41fd5e96c5c7ff85fa013eb366643082e696797",
+      "fetched_at": "2026-12-15T02:15:58.920Z"
+    },
+    {
+      "id": "200013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200013.json",
+      "sha256": "21011968804908fdfd84b3846dd4dfe09140d214ae4db9809c0b250361a42987",
+      "fetched_at": "2026-12-15T02:15:59.334Z"
+    },
+    {
+      "id": "200014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200014.json",
+      "sha256": "79d053a3fb1e7fc3f1e729a93478b8da2474e93b7d018ef9b28eb60b26aeaeb2",
+      "fetched_at": "2026-12-15T02:15:59.756Z"
+    },
+    {
+      "id": "200015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200015.json",
+      "sha256": "473e9f81ea959f4c8dfe1b2c84a64b1c107f21913223aa2ba3b3ecbbea8ae8c0",
+      "fetched_at": "2026-12-15T02:16:00.180Z"
+    },
+    {
+      "id": "200021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200021.json",
+      "sha256": "f998911e7219cdd82cb3400a3006a83e4ba7dc3fced4467ed9d3c7d703910e89",
+      "fetched_at": "2026-12-15T02:16:00.615Z"
+    },
+    {
+      "id": "200022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200022.json",
+      "sha256": "28d65d567f4ee9063543226bdacb6a0a2754242f4cf3b2c80a744108ffe490d9",
+      "fetched_at": "2026-12-15T02:16:01.028Z"
+    },
+    {
+      "id": "200023",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200023.json",
+      "sha256": "d6618895dcac0b2f4c4c869a7f0fb31cf505c5afa61781447d525bf76ff0fab0",
+      "fetched_at": "2026-12-15T02:16:01.460Z"
+    },
+    {
+      "id": "200031",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200031.json",
+      "sha256": "482a72e7bfc73e1d395d410c77906b2593108f12cd8ee1894a9f8105394fab0a",
+      "fetched_at": "2026-12-15T02:16:01.890Z"
+    },
+    {
+      "id": "200032",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200032.json",
+      "sha256": "53519027338258cc68f30f98cf906f5cc2fe14d6f45d41cb68eca3c2c0dabc32",
+      "fetched_at": "2026-12-15T02:16:02.308Z"
+    },
+    {
+      "id": "200033",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200033.json",
+      "sha256": "3409c039e30c9fe65c315149c7ab5c00da7fc3c8b5ca31ce823b8c7908903b0b",
+      "fetched_at": "2026-12-15T02:16:02.731Z"
+    },
+    {
+      "id": "200034",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200034.json",
+      "sha256": "02f59f262a8d96b66bc3111077e0d0db895945bd03e2450a1539ab43607d9aec",
+      "fetched_at": "2026-12-15T02:16:03.156Z"
+    },
+    {
+      "id": "200041",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200041.json",
+      "sha256": "2d9b08dd28462e736e5eb37c7a01612728c7547b3d5fb78c4523316bb5800221",
+      "fetched_at": "2026-12-15T02:16:03.571Z"
+    },
+    {
+      "id": "200051",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200051.json",
+      "sha256": "25f604a90125cbba9eb1fd04af296220c86dc64932fea9e36f003524af5ad237",
+      "fetched_at": "2026-12-15T02:16:03.999Z"
+    },
+    {
+      "id": "200052",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200052.json",
+      "sha256": "0769fd32cb3b6dba6b744bb483f42877f4ac335e104852472f4c257d6b040039",
+      "fetched_at": "2026-12-15T02:16:04.413Z"
+    },
+    {
+      "id": "200053",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200053.json",
+      "sha256": "31ef2fe810cd972b80d935ad28192e1ae565665580b0c97843f65306d282aea9",
+      "fetched_at": "2026-12-15T02:16:04.823Z"
+    },
+    {
+      "id": "200061",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200061.json",
+      "sha256": "8bf63908f6c561d1881cdcd38b3c8563be0a8d1b0eee4a1bac0ea50cf5b9b075",
+      "fetched_at": "2026-12-15T02:16:05.237Z"
+    },
+    {
+      "id": "200071",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200071.json",
+      "sha256": "e55cba8f771311c38441c0742e98c299ed16ad9d9ff5a696a363363d21dd62c7",
+      "fetched_at": "2026-12-15T02:16:05.650Z"
+    },
+    {
+      "id": "200072",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200072.json",
+      "sha256": "3539c49ba4a35616fc463a0216f4f6acd7ae144977d13e553fe2d6233f18c652",
+      "fetched_at": "2026-12-15T02:16:06.055Z"
+    },
+    {
+      "id": "200073",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200073.json",
+      "sha256": "c2b72377a4888f87861ed52cc00523d1cea1e64d8fee10b310f73f1be30c4103",
+      "fetched_at": "2026-12-15T02:16:06.494Z"
+    },
+    {
+      "id": "200081",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200081.json",
+      "sha256": "489848daf47d6396f7fcce111361a268b072fd3a1c83b3fb005f6acfd6184d25",
+      "fetched_at": "2026-12-15T02:16:06.910Z"
+    },
+    {
+      "id": "200091",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200091.json",
+      "sha256": "578ddb3a84cf3d6c8418cab77086fb19ed5995de740709688644f7928f955288",
+      "fetched_at": "2026-12-15T02:16:07.337Z"
+    },
+    {
+      "id": "200092",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200092.json",
+      "sha256": "7012c7499db05d158482d7dd7bbd50ca8a6e3343270ec4bab0143f3588eb6eb2",
+      "fetched_at": "2026-12-15T02:16:07.766Z"
+    },
+    {
+      "id": "200093",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200093.json",
+      "sha256": "efa506c558eeba95b0d9a2993f3fc2aa3d1a70af3ec49cdd524ae3b812ae074f",
+      "fetched_at": "2026-12-15T02:16:08.173Z"
+    },
+    {
+      "id": "200101",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200101.json",
+      "sha256": "a04c0d932ec9827e58634e2783d0bad9417fb4f7e9b229711ab474b1483eeb92",
+      "fetched_at": "2026-12-15T02:16:08.599Z"
+    },
+    {
+      "id": "200121",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200121.json",
+      "sha256": "427a5ccc4f29d47fa3979b8fa2619ddf5e0eab55ac725517558366c430cb7ac2",
+      "fetched_at": "2026-12-15T02:16:09.019Z"
+    },
+    {
+      "id": "200131",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200131.json",
+      "sha256": "6a10e45699aa8d81c4fcf8f3785ed044d042a699efbbd041771fead9e1ce4129",
+      "fetched_at": "2026-12-15T02:16:09.436Z"
+    },
+    {
+      "id": "200141",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200141.json",
+      "sha256": "9b0864837a08b88f0d064182ae4ab42209cdac1d31ef6f6c9c6c2f6b6fd1ac2a",
+      "fetched_at": "2026-12-15T02:16:09.875Z"
+    },
+    {
+      "id": "200151",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200151.json",
+      "sha256": "629aaf3a4d327fa82a82d6bc7fadac4b1e02b588ca333797c552f7afd56bcfe8",
+      "fetched_at": "2026-12-15T02:16:10.290Z"
+    },
+    {
+      "id": "200171",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200171.json",
+      "sha256": "5a415104cc35937031acb27435b5549bb06d8ac9069cf81f3058ab522d1e2a1e",
+      "fetched_at": "2026-12-15T02:16:10.718Z"
+    },
+    {
+      "id": "200172",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200172.json",
+      "sha256": "a56812c025de7e6d38137dc09319ca328c8959bc8bd9e19392b6422fa261c2b8",
+      "fetched_at": "2026-12-15T02:16:11.159Z"
+    },
+    {
+      "id": "200231",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200231.json",
+      "sha256": "af148dac14a1e54796400f51a5404252004417d1c77a7e0770c7064c38ebd70f",
+      "fetched_at": "2026-12-15T02:16:11.649Z"
+    },
+    {
+      "id": "200241",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200241.json",
+      "sha256": "4e5f606beb655c76a2a2d76b0d7f1f8e1f92f6cad0996719f6e852f076c2a8e4",
+      "fetched_at": "2026-12-15T02:16:12.060Z"
+    },
+    {
+      "id": "200251",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/200251.json",
+      "sha256": "b340879009d4f50bf36987668cbe132be57d717a32ce6f2307efc3ecd13fce3c",
+      "fetched_at": "2026-12-15T02:16:12.468Z"
+    },
+    {
+      "id": "300001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300001.json",
+      "sha256": "084f8d0ebdc567d2206c912bb0e19128e809b1639130fcc7de6a4c68bf37ec08",
+      "fetched_at": "2026-12-15T02:16:12.911Z"
+    },
+    {
+      "id": "300002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300002.json",
+      "sha256": "b4162cebcdd52018a3c45db20a8b09b8834684dea47fe8ef27801b3021117d50",
+      "fetched_at": "2026-12-15T02:16:13.336Z"
+    },
+    {
+      "id": "300003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300003.json",
+      "sha256": "1774693f99f94ec7219153fdc50a8f4dd929273ade96f7abf282e5f25a7a3a3b",
+      "fetched_at": "2026-12-15T02:16:13.739Z"
+    },
+    {
+      "id": "300004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300004.json",
+      "sha256": "91292f1c0a743d478b70e20101ecef941561dd864d5d65a11fe4c72f83f10d08",
+      "fetched_at": "2026-12-15T02:16:14.166Z"
+    },
+    {
+      "id": "300005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300005.json",
+      "sha256": "9f53930ed0e17202745d4870419b3877d8a91c5635e39750b904ef49712541e9",
+      "fetched_at": "2026-12-15T02:16:14.583Z"
+    },
+    {
+      "id": "300011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300011.json",
+      "sha256": "000a02e97a82306098f3c0550664b436a18c1f4e79c6aefb397373c4cad1f6e8",
+      "fetched_at": "2026-12-15T02:16:15.009Z"
+    },
+    {
+      "id": "300012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300012.json",
+      "sha256": "3e5a856aaf526e22fb917bd30ed5ac337bab671fea80a194d93088e231a5e928",
+      "fetched_at": "2026-12-15T02:16:15.423Z"
+    },
+    {
+      "id": "300013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300013.json",
+      "sha256": "8a4b942858f576c7f428a0b626c6580910310bdc13ede76ef233ce6e47efd5ae",
+      "fetched_at": "2026-12-15T02:16:15.839Z"
+    },
+    {
+      "id": "300014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300014.json",
+      "sha256": "7f4a6784bf894831e361a9401c5aa85e9291db7b3edaa988ef260c648ffbc239",
+      "fetched_at": "2026-12-15T02:16:16.268Z"
+    },
+    {
+      "id": "300015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300015.json",
+      "sha256": "538d9c41e03555149360eebde91f1343479ace7664879111b1c7593e296c177e",
+      "fetched_at": "2026-12-15T02:16:16.721Z"
+    },
+    {
+      "id": "300021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300021.json",
+      "sha256": "3d0e24937a4882f9a2b60e58b87d7ed33fb3a461d0d55f1327a6f17dd349cb74",
+      "fetched_at": "2026-12-15T02:16:17.157Z"
+    },
+    {
+      "id": "300022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300022.json",
+      "sha256": "4c1ab33060c3b4be98c3a24a44bb224ae34a8b72a337313a1cc61aeff4fca9c6",
+      "fetched_at": "2026-12-15T02:16:17.577Z"
+    },
+    {
+      "id": "300041",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300041.json",
+      "sha256": "084e91700717dcaeffa23ef9b81de18368de01968e2e403a0a93ff483fac9647",
+      "fetched_at": "2026-12-15T02:16:17.993Z"
+    },
+    {
+      "id": "300042",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300042.json",
+      "sha256": "6b9353bd406786e7b545b512b09f0edce83a4f7cce23507d557716c4f6186e9e",
+      "fetched_at": "2026-12-15T02:16:18.394Z"
+    },
+    {
+      "id": "300051",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300051.json",
+      "sha256": "a2b49f657e0aefbe495778a54374d9cf167766d28e00d44d60b9703f626cbf20",
+      "fetched_at": "2026-12-15T02:16:18.803Z"
+    },
+    {
+      "id": "300052",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300052.json",
+      "sha256": "b56982b0848020312dc3ed869cd9180f49d15a478b529304c2d25f2b527e72e0",
+      "fetched_at": "2026-12-15T02:16:19.210Z"
+    },
+    {
+      "id": "300061",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300061.json",
+      "sha256": "3d032479feb46ccbd6c4f843aced58872d3fa6fb3d1fa50a2750028f064c29db",
+      "fetched_at": "2026-12-15T02:16:19.628Z"
+    },
+    {
+      "id": "300062",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300062.json",
+      "sha256": "582b8c983cb07f858589a0e8e362e5908ab197b863cd4776c9df565d0e45cda9",
+      "fetched_at": "2026-12-15T02:16:20.057Z"
+    },
+    {
+      "id": "300071",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300071.json",
+      "sha256": "57f10e5ef9d1f48cc76729eebb0fb5b65b3917ba72d74ca95ced440acf2a1256",
+      "fetched_at": "2026-12-15T02:16:20.486Z"
+    },
+    {
+      "id": "300072",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300072.json",
+      "sha256": "23a98c0f6fda0def3a4c52999a171f779287bb5d9f0b62689cb127f2e5550435",
+      "fetched_at": "2026-12-15T02:16:20.905Z"
+    },
+    {
+      "id": "300081",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300081.json",
+      "sha256": "abd1144848eaf5a4f180aa4071d1da03713f6168dee1b33dd84184dbeb9c1465",
+      "fetched_at": "2026-12-15T02:16:21.330Z"
+    },
+    {
+      "id": "300082",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300082.json",
+      "sha256": "8fdbc6200cb0a47b7377aa86d5e19284d6ef353b2427d955cc722782befe0033",
+      "fetched_at": "2026-12-15T02:16:21.754Z"
+    },
+    {
+      "id": "300083",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300083.json",
+      "sha256": "0ec042f4c01a8d5376d784cf3879cb3472d41196b4b332ae636e6b838c1a37ff",
+      "fetched_at": "2026-12-15T02:16:22.179Z"
+    },
+    {
+      "id": "300121",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300121.json",
+      "sha256": "90addb097c150dc60e8840cccb4c65de781ca563230b324817436aa55f5ab4f9",
+      "fetched_at": "2026-12-15T02:16:22.614Z"
+    },
+    {
+      "id": "300191",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300191.json",
+      "sha256": "44738f2271d25358f40f5b6ddb37e1f70296980b012d3f314582786109b72668",
+      "fetched_at": "2026-12-15T02:16:23.031Z"
+    },
+    {
+      "id": "300211",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300211.json",
+      "sha256": "1744f6025e9c542f64d55e5c6b3dc5538b306cf6330a4dc195291f47a2850505",
+      "fetched_at": "2026-12-15T02:16:23.456Z"
+    },
+    {
+      "id": "300301",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300301.json",
+      "sha256": "2321989bbca345e613ea01c8312765a8f404ffa8bf147b006465a084932b0e62",
+      "fetched_at": "2026-12-15T02:16:23.865Z"
+    },
+    {
+      "id": "300371",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300371.json",
+      "sha256": "ece2e6933267989e7085eecd7a504b0613c0e388e2cb9e66dc7ad871e23d466f",
+      "fetched_at": "2026-12-15T02:16:24.300Z"
+    },
+    {
+      "id": "300372",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300372.json",
+      "sha256": "cd355004617d454b48ff672485da16c5312cda477458b7915765dbc9750b3c8e",
+      "fetched_at": "2026-12-15T02:16:24.702Z"
+    },
+    {
+      "id": "300391",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300391.json",
+      "sha256": "ec1462ce82631aa118fdaf2bc4c6bc0a1c504e2bf8612a1f3cb14e406fabe749",
+      "fetched_at": "2026-12-15T02:16:25.117Z"
+    },
+    {
+      "id": "300401",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300401.json",
+      "sha256": "7c8243fd1c0617eca4de3f1f2ce2867630f5719f682e62d964a2060d50c7df12",
+      "fetched_at": "2026-12-15T02:16:25.539Z"
+    },
+    {
+      "id": "300402",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/300402.json",
+      "sha256": "8ac3741f71b7944c0d8e108b5931e9edccea118f5b314d7ed7d592c6a160c043",
+      "fetched_at": "2026-12-15T02:16:25.952Z"
+    },
+    {
+      "id": "930146",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930146.json",
+      "sha256": "05beae5b7dcabf1f4760142f7f56854d8b29cb88bfdd8b29eb13ca9fa12c68d9",
+      "fetched_at": "2026-12-15T02:16:26.370Z"
+    },
+    {
+      "id": "930147",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930147.json",
+      "sha256": "8baa3a8194ef6f73d677c18f52ad05e131d919953bdaaf1cbe8bb488ea51d766",
+      "fetched_at": "2026-12-15T02:16:26.784Z"
+    },
+    {
+      "id": "930148",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930148.json",
+      "sha256": "8e542a0e3f439bfba3075b5f01fd9846f01b5010ecc72f1e7ec7df55408484ed",
+      "fetched_at": "2026-12-15T02:16:27.205Z"
+    },
+    {
+      "id": "930149",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930149.json",
+      "sha256": "22bb09f4950fc83b03c7be71203d97695aec9eebbda9ebad656e22f4d5328367",
+      "fetched_at": "2026-12-15T02:16:27.633Z"
+    },
+    {
+      "id": "930150",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930150.json",
+      "sha256": "80df4ce37ce5a7e32a4ec15dd3ebe0d4beffc64f2f03df3e2732778868a0cdfc",
+      "fetched_at": "2026-12-15T02:16:28.056Z"
+    },
+    {
+      "id": "930151",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930151.json",
+      "sha256": "8a9b8d69eb26178b0fd50aab190dc8e6a907ad16b56addb923efecbb782a54ce",
+      "fetched_at": "2026-12-15T02:16:28.481Z"
+    },
+    {
+      "id": "930152",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930152.json",
+      "sha256": "5843eab3ed38416199ab4c2a76b9ef418ae956e76bf053d60fbd2536587c06b5",
+      "fetched_at": "2026-12-15T02:16:28.891Z"
+    },
+    {
+      "id": "930153",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930153.json",
+      "sha256": "3b8b24eeefcd1ac48af4385ad70f13f4f9284803c77e50a11bf13a3f5f063e29",
+      "fetched_at": "2026-12-15T02:16:29.306Z"
+    },
+    {
+      "id": "930154",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930154.json",
+      "sha256": "30d7a4e0f71c9a2a51d667671a02b8f2e46a6a79d1e367cc5cef59932dca7ebf",
+      "fetched_at": "2026-12-15T02:16:29.724Z"
+    },
+    {
+      "id": "930155",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930155.json",
+      "sha256": "9ad613ee7bd9702949f37b52771b1c917e1fadd5ebb30b9996de9e36c72e366f",
+      "fetched_at": "2026-12-15T02:16:30.143Z"
+    },
+    {
+      "id": "930156",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930156.json",
+      "sha256": "3daa9669079ecb2167a05ebc4be19f9d9673ea315e5c256e7ae69264732b31cb",
+      "fetched_at": "2026-12-15T02:16:30.567Z"
+    },
+    {
+      "id": "930157",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930157.json",
+      "sha256": "6df348fbc83e52dedfc8a12efec7ff2a6f5d56c17f6e6d4b9fd11164dc511e9d",
+      "fetched_at": "2026-12-15T02:16:30.982Z"
+    },
+    {
+      "id": "930158",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930158.json",
+      "sha256": "1adcba1eb1d0ff448c85dac50a2b4bbdec31aa389361e337eec23f28622c8c4d",
+      "fetched_at": "2026-12-15T02:16:31.398Z"
+    },
+    {
+      "id": "930159",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930159.json",
+      "sha256": "d67da5ca2cfdbde3c637bb4f17f997b9d8e89aac32cb89375a3c3e7a9dac9550",
+      "fetched_at": "2026-12-15T02:16:31.803Z"
+    },
+    {
+      "id": "930160",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930160.json",
+      "sha256": "67fad1de15052dd3356ede0be826be9955e00867f77a1595e6a7d1f13bb16a51",
+      "fetched_at": "2026-12-15T02:16:32.221Z"
+    },
+    {
+      "id": "930161",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930161.json",
+      "sha256": "739dbe0ffe1a7055cfbebb6c0bc2f83ccc2323b700272d5b2d851c9d743804fd",
+      "fetched_at": "2026-12-15T02:16:32.639Z"
+    },
+    {
+      "id": "930162",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930162.json",
+      "sha256": "ead1de1f43856cbcab5460c7f243c49be35389ce9177e336ec76ecfa6b7369a7",
+      "fetched_at": "2026-12-15T02:16:33.057Z"
+    },
+    {
+      "id": "930163",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930163.json",
+      "sha256": "534144441ebce4bb828c69d79ddfccdf64ec6f0e3cb72518c43a978bedb6242a",
+      "fetched_at": "2026-12-15T02:16:33.474Z"
+    },
+    {
+      "id": "930164",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930164.json",
+      "sha256": "03342f75383b1e772d35a9140cf413a94e7ed6af43b03203082a29d6f320535f",
+      "fetched_at": "2026-12-15T02:16:33.894Z"
+    },
+    {
+      "id": "930165",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930165.json",
+      "sha256": "94ac9def38647d2f06b4adaee774d02f0a2be9c606f4055770417675f847623d",
+      "fetched_at": "2026-12-15T02:16:34.301Z"
+    },
+    {
+      "id": "930166",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930166.json",
+      "sha256": "736b9c5f0120be80078d29808ee9ed6ea1d06aa70fd8a2105f38db48ba8aea6a",
+      "fetched_at": "2026-12-15T02:16:34.713Z"
+    },
+    {
+      "id": "930167",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930167.json",
+      "sha256": "8ce1815e77b187d43576677df754ba2b10c5debeaf7c0ee0422819fd847b7e41",
+      "fetched_at": "2026-12-15T02:16:35.132Z"
+    },
+    {
+      "id": "930168",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930168.json",
+      "sha256": "482892306553f19568c0f7d1bdc0edd1cfdb9652a4ed7fea9d140a1d1fa7a694",
+      "fetched_at": "2026-12-15T02:16:35.552Z"
+    },
+    {
+      "id": "930169",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930169.json",
+      "sha256": "64f2bb3a33a8759a0bdd7830de2448953f161114b76195eb105b3bdd06078f63",
+      "fetched_at": "2026-12-15T02:16:35.972Z"
+    },
+    {
+      "id": "930170",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930170.json",
+      "sha256": "74ed8fa6c4ff164cde5b9d98ca8038d6e8c0056c1ba8e38b4cba33adf655edc9",
+      "fetched_at": "2026-12-15T02:16:36.388Z"
+    },
+    {
+      "id": "930171",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930171.json",
+      "sha256": "ae05d5d2e8d20ce889df32a3348ee53e9f4d68b546ba628782241fea1e828398",
+      "fetched_at": "2026-12-15T02:16:36.803Z"
+    },
+    {
+      "id": "930172",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930172.json",
+      "sha256": "06f4a4999677dfb9b9e2439007f460bba7e43df6b75ced1308f978ba2570e6b9",
+      "fetched_at": "2026-12-15T02:16:37.229Z"
+    },
+    {
+      "id": "930173",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930173.json",
+      "sha256": "953ff22fc5d68da46d3ef7d9a2053c33e8ea2a97ab390334b47db728151d6ca6",
+      "fetched_at": "2026-12-15T02:16:37.649Z"
+    },
+    {
+      "id": "930174",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930174.json",
+      "sha256": "331094c0d7510443809caf8894ec5fb72533c11d74bb0fcf4cb0b885ead28849",
+      "fetched_at": "2026-12-15T02:16:38.087Z"
+    },
+    {
+      "id": "930175",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930175.json",
+      "sha256": "0e86dacfe214d0780169dcf8b26d735c0aa8991bd1bd9f054a07cff0c7396abc",
+      "fetched_at": "2026-12-15T02:16:38.514Z"
+    },
+    {
+      "id": "930176",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930176.json",
+      "sha256": "3701abb05794008cc8db1a9a35022c5c1061e33e343436a8ef1e4a9b66da98d3",
+      "fetched_at": "2026-12-15T02:16:38.945Z"
+    },
+    {
+      "id": "930177",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930177.json",
+      "sha256": "c32593557f880f62418a1ebc8a2569ca0b625b216659e57f78b8ede7fb416bc0",
+      "fetched_at": "2026-12-15T02:16:39.349Z"
+    },
+    {
+      "id": "930178",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/930178.json",
+      "sha256": "91fa877ca77f0065d12c80e48a4d948c54d8a035eda1f8c59b3b85b779d17e36",
+      "fetched_at": "2026-12-15T02:16:39.757Z"
+    },
+    {
+      "id": "940001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/940001.json",
+      "sha256": "83572d78043c038086310ea7e39f0d525fbe0442d714b869a5ff261ad31b93dc",
+      "fetched_at": "2026-12-15T02:16:40.195Z"
+    },
+    {
+      "id": "940002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/940002.json",
+      "sha256": "4ba64273dae5a40c603cdf49c3eb92a84e32c140bf3886acf30b556748ddd960",
+      "fetched_at": "2026-12-15T02:16:40.613Z"
+    },
+    {
+      "id": "940003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/940003.json",
+      "sha256": "a4a6cc4e9d6e68ecb74451b3ef4f2ce4fe4b1eb0720489fcd7bea0a9f5642970",
+      "fetched_at": "2026-12-15T02:16:41.034Z"
+    },
+    {
+      "id": "940004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/940004.json",
+      "sha256": "bde9fcda0e784354705b6432f1e8289485ffc1d293c9c1451fcde1cfe7e6beac",
+      "fetched_at": "2026-12-15T02:16:41.441Z"
+    },
+    {
+      "id": "990167",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/990167.json",
+      "sha256": "8cec623091b159c5cebcb6a971b69203689334d1b688b3e707086367d73938ab",
+      "fetched_at": "2026-12-15T02:16:41.850Z"
+    },
+    {
+      "id": "990174",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/monster/990174.json",
+      "sha256": "13d99d09652da38bc7c39d6c646d91bc27f89a2fb93a5320692fbadf226bb526",
+      "fetched_at": "2026-12-15T02:16:42.260Z"
+    }
+  ],
+  "failures": []
+}

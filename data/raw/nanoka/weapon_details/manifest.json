@@ -1,0 +1,664 @@
+{
+  "source_page": "https://zzz.nanoka.cc/weapon",
+  "build": "3.5.2+21242081",
+  "game_version": "3.5.2",
+  "snapshot_dir": "3.5.2",
+  "collected_at": "2026-12-15T02:27:01.233Z",
+  "entries": [
+    {
+      "id": "12001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12001.json",
+      "sha256": "1f11c71eea7dfe440b30a8303d2d5789902d78b84805a443bc1830ce4095c214",
+      "fetched_at": "2026-12-13T05:21:12.264Z"
+    },
+    {
+      "id": "12002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12002.json",
+      "sha256": "00fc1bd40af0b65898eb078502cbb91c1d666b43ac4926c653190e913e860077",
+      "fetched_at": "2026-12-13T05:21:13.637Z"
+    },
+    {
+      "id": "12003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12003.json",
+      "sha256": "fe7e616beac9a5f2d68cf6d77efc25d8ca4893279122ba0941c662c9721ae338",
+      "fetched_at": "2026-12-13T05:21:15.032Z"
+    },
+    {
+      "id": "12004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12004.json",
+      "sha256": "a9caee41fc16eccda7f93d27250f867e79727e47def77ae73259e1ed97b7de00",
+      "fetched_at": "2026-12-13T05:21:16.400Z"
+    },
+    {
+      "id": "12005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12005.json",
+      "sha256": "a19d9fbccdb77ba3ff82785e47bfa9903a152c4723423849f68c6b00f335647c",
+      "fetched_at": "2026-12-13T05:21:17.759Z"
+    },
+    {
+      "id": "12006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12006.json",
+      "sha256": "d7aba26586873559044565c4472ab4147b36c87317ec271002742dd0fa475819",
+      "fetched_at": "2026-12-13T05:21:19.122Z"
+    },
+    {
+      "id": "12007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12007.json",
+      "sha256": "d44ef1a34db72491a5b660257a7995543a4534f18d56425ef407ddfe6f370cc4",
+      "fetched_at": "2026-12-13T05:21:20.503Z"
+    },
+    {
+      "id": "12008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12008.json",
+      "sha256": "219d2c3c544ed28dea2ed825c8c03d4e42ea781cae09077a6d537e2e349e2fe6",
+      "fetched_at": "2026-12-13T05:21:21.862Z"
+    },
+    {
+      "id": "12009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12009.json",
+      "sha256": "7d6e0b64c2b042ab9798198ed0b0cd1c09ff3cdf15aaf73d8957dd58618d04a3",
+      "fetched_at": "2026-12-13T05:21:23.237Z"
+    },
+    {
+      "id": "12010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12010.json",
+      "sha256": "a8afee081438aa985ca31b5e91f7c63b850d42e5b7c4549f8a25040711891e47",
+      "fetched_at": "2026-12-13T05:21:24.599Z"
+    },
+    {
+      "id": "12011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12011.json",
+      "sha256": "7f2ec276ef95bd44400132a9c44a56b2a0c070465f938c2c9e0d920755c3644e",
+      "fetched_at": "2026-12-13T05:21:25.985Z"
+    },
+    {
+      "id": "12012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12012.json",
+      "sha256": "ef91ac6769534194a4ce347104b08590194f6d0d91dd1c726cc502737eb9d8a0",
+      "fetched_at": "2026-12-13T05:21:27.344Z"
+    },
+    {
+      "id": "12013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12013.json",
+      "sha256": "bb47bbc37d292f6dca37887cdbc0e4894ccb64dd38a025cbff70278ecda9d486",
+      "fetched_at": "2026-12-13T05:21:28.728Z"
+    },
+    {
+      "id": "12014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12014.json",
+      "sha256": "4e4d1472303a521298f609b681a0bf9f239e0d2d586afb78660168d3ee500d32",
+      "fetched_at": "2026-12-13T05:21:30.090Z"
+    },
+    {
+      "id": "12015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12015.json",
+      "sha256": "3e328eaa2933897f32c88ac5a49c6d199ff54cbdc62d31b0dfa4eeea376f8b10",
+      "fetched_at": "2026-12-13T05:21:31.450Z"
+    },
+    {
+      "id": "12016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/12016.json",
+      "sha256": "7fe0107d32691a602464ea56f1245d94f3085ce782703b1ef680f890e09e7acf",
+      "fetched_at": "2026-12-13T05:21:32.820Z"
+    },
+    {
+      "id": "13001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13001.json",
+      "sha256": "914b7e5202409fa37648c9343980b8c78d203cd1e144cbc0760e30416d56525b",
+      "fetched_at": "2026-12-13T05:21:34.033Z"
+    },
+    {
+      "id": "13002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13002.json",
+      "sha256": "36a8204f6fdd54ce6bd4dd18b8610bf39171652a836f5b856eab938d18630a19",
+      "fetched_at": "2026-12-13T05:21:35.398Z"
+    },
+    {
+      "id": "13003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13003.json",
+      "sha256": "7e5bb996eed09448af116f55e59e52f6d1be44182ed715d502bb74a5cd49330f",
+      "fetched_at": "2026-12-13T05:21:36.853Z"
+    },
+    {
+      "id": "13004",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13004.json",
+      "sha256": "ecb3dbc152920d9accaea8fb1997f222940b923e73a31aba08f457c31a92d792",
+      "fetched_at": "2026-12-13T05:21:38.223Z"
+    },
+    {
+      "id": "13005",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13005.json",
+      "sha256": "1f1ec7265b2083911342e037390dce5bce3139e74dc386c91ef6be1a134b3417",
+      "fetched_at": "2026-12-13T05:21:39.592Z"
+    },
+    {
+      "id": "13006",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13006.json",
+      "sha256": "6e9bfcbc320a1523feb6ba4a9113048820a22c419159ad92c54345af8eb13bf5",
+      "fetched_at": "2026-12-13T05:21:40.979Z"
+    },
+    {
+      "id": "13007",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13007.json",
+      "sha256": "3adeb17f5ce533672a14ded4f9fa9fad87e2b558349875cdb38bdc247a9b7c0e",
+      "fetched_at": "2026-12-13T05:21:42.346Z"
+    },
+    {
+      "id": "13008",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13008.json",
+      "sha256": "54832e48f6858013b4ece7bbba7825d6abf8e912ef54d71867897e1cb743f5f9",
+      "fetched_at": "2026-12-13T05:21:43.723Z"
+    },
+    {
+      "id": "13009",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13009.json",
+      "sha256": "e8fcf3eb6ab1b36a8d0bf6375ff68ab4faaf5c590fbbedc4c5a2ed8bffb13e86",
+      "fetched_at": "2026-12-13T05:21:45.095Z"
+    },
+    {
+      "id": "13010",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13010.json",
+      "sha256": "3d4c27b557be809871e0b5bb3b5139a4f5ec5df9197c888591b15d9933c425f5",
+      "fetched_at": "2026-12-13T05:21:46.481Z"
+    },
+    {
+      "id": "13011",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13011.json",
+      "sha256": "16cdb86cae16bd49a28ccd68ae90cce5fe9edd202d25a3f081f55ea1487f78cc",
+      "fetched_at": "2026-12-13T05:21:47.853Z"
+    },
+    {
+      "id": "13012",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13012.json",
+      "sha256": "c441be6438388ef74632104ac82346192d73de30a82caf35bcaa2af470ab9ac6",
+      "fetched_at": "2026-12-13T05:21:49.224Z"
+    },
+    {
+      "id": "13013",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13013.json",
+      "sha256": "344c8806b1b642087459339d74fb4cae488415a6d6a0f1c1c2c9a04bd6793ede",
+      "fetched_at": "2026-12-13T05:21:50.625Z"
+    },
+    {
+      "id": "13014",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13014.json",
+      "sha256": "f04c9f992fa9cf78662a2845b44716d8a5934eb5358acbecbe96dc7b2aa7be8e",
+      "fetched_at": "2026-12-13T05:21:51.989Z"
+    },
+    {
+      "id": "13015",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13015.json",
+      "sha256": "6e1b9ea6d8cfd11690856e1f7b05a306c40d66e0406626474732405a90deaa6b",
+      "fetched_at": "2026-12-13T05:21:53.398Z"
+    },
+    {
+      "id": "13016",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13016.json",
+      "sha256": "10b215ada0399e97e07e7b4f9441a22c3402fa9041f0b239295a71e178538ee9",
+      "fetched_at": "2026-12-13T05:21:54.775Z"
+    },
+    {
+      "id": "13017",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13017.json",
+      "sha256": "5f8f6df8d793b35c8f649b35bdb0dfe32b62c4846ec553b238d8a6fd287fab77",
+      "fetched_at": "2026-12-13T05:21:56.172Z"
+    },
+    {
+      "id": "13018",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13018.json",
+      "sha256": "d89309926e4aff385949f8f38a94a55ca1f175ff07a07928d6cac593cfb66ef0",
+      "fetched_at": "2026-12-13T05:21:57.550Z"
+    },
+    {
+      "id": "13019",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13019.json",
+      "sha256": "412dc6d88b0d9caff3843f8e6d6eeabd0d51a4b58a74bab4d5d789a57019c33d",
+      "fetched_at": "2026-12-13T05:21:58.914Z"
+    },
+    {
+      "id": "13020",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13020.json",
+      "sha256": "2a727f26ed7afdd6158ece37bebf4f2c11dba19b954a8ba27480fd1167b897ea",
+      "fetched_at": "2026-12-13T05:22:00.323Z"
+    },
+    {
+      "id": "13021",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13021.json",
+      "sha256": "12697e51b88d285f6541f760f3f2ff4115df49efa392a7240ae142b7ca5a013f",
+      "fetched_at": "2026-12-13T05:22:01.712Z"
+    },
+    {
+      "id": "13022",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13022.json",
+      "sha256": "4a6008619673d1c814b715d36d8bc375276712c5c7fe0c54feb76c9e66ad3045",
+      "fetched_at": "2026-12-13T05:22:03.074Z"
+    },
+    {
+      "id": "13024",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13024.json",
+      "sha256": "0c3ede7a4736683f846cc621134c5760d406290352f3877ebded214e7f786907",
+      "fetched_at": "2026-12-13T05:22:04.455Z"
+    },
+    {
+      "id": "13101",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13101.json",
+      "sha256": "38c6e11d199ace54a5bf12afff0936f6d790c2c5d8da9845b2a21c6cc14012a8",
+      "fetched_at": "2026-12-13T05:22:05.848Z"
+    },
+    {
+      "id": "13103",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13103.json",
+      "sha256": "c3eb475f7e550650f30997f198e0bf5b5f085a1ea359b6365cb521464e73cdae",
+      "fetched_at": "2026-12-13T05:22:07.213Z"
+    },
+    {
+      "id": "13106",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13106.json",
+      "sha256": "e348f5e4b453f9e22cf8114ca1cbe0fd72a65cc2e2acc4bf0e60a4e4c3292a99",
+      "fetched_at": "2026-12-13T05:22:08.575Z"
+    },
+    {
+      "id": "13108",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13108.json",
+      "sha256": "7cf30ae0114d7e3e8d2fb552c3822d7e6d427b8c3adfa7748307d2a9c48ebc7c",
+      "fetched_at": "2026-12-13T05:22:09.965Z"
+    },
+    {
+      "id": "13111",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13111.json",
+      "sha256": "d17ead411e3b84c4c43d569bd7c05bc34b3ce4bdd16095db177e191c867c0d5f",
+      "fetched_at": "2026-12-13T05:22:11.335Z"
+    },
+    {
+      "id": "13112",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13112.json",
+      "sha256": "b5e9ebce2a6f730fe17620d74ab609eabceb38fdda6f13e0466c2a33effd79e1",
+      "fetched_at": "2026-12-13T05:22:12.727Z"
+    },
+    {
+      "id": "13113",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13113.json",
+      "sha256": "a199ffc1560b00ca634191bd4a84e6cf70f2a0f8ab633e71de4912365b21613f",
+      "fetched_at": "2026-12-13T05:22:14.116Z"
+    },
+    {
+      "id": "13115",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13115.json",
+      "sha256": "6f2419a15df0acdf7f01d2784e6a20bb635d1d10a27c43a13a0937b8af4c58a9",
+      "fetched_at": "2026-12-13T05:22:15.497Z"
+    },
+    {
+      "id": "13127",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13127.json",
+      "sha256": "e8bb2f29e9dfef0ff88d63e2d86290738d499b6b0365e847e980802381531dd5",
+      "fetched_at": "2026-12-13T05:22:16.891Z"
+    },
+    {
+      "id": "13128",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13128.json",
+      "sha256": "349f3cdf31c22bdacbdb3a44e88fae6a01bc2d50fce798e409cd26131a30eed8",
+      "fetched_at": "2026-12-13T05:22:18.302Z"
+    },
+    {
+      "id": "13135",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13135.json",
+      "sha256": "0e3b5d82aa60b937ccfe1a3b19c0614739c7936fe67dcdaa87762b5a92e9f73f",
+      "fetched_at": "2026-12-13T05:22:19.677Z"
+    },
+    {
+      "id": "13142",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13142.json",
+      "sha256": "15f1241f503d92a49b8640885aa244d7b39c8e3f077c288c8fd6e7836d538916",
+      "fetched_at": "2026-12-13T05:22:21.089Z"
+    },
+    {
+      "id": "13144",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/13144.json",
+      "sha256": "4b97926baadfc594949a9bed41d250019921fc51e142172ad80193dc40878ecf",
+      "fetched_at": "2026-12-13T05:22:22.448Z"
+    },
+    {
+      "id": "14001",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14001.json",
+      "sha256": "1cb6f73779859d23c520a1af4916506a03bf23a5b1015aeec1f2a328920c8641",
+      "fetched_at": "2026-12-13T05:22:23.814Z"
+    },
+    {
+      "id": "14002",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14002.json",
+      "sha256": "32ef6c52b6132d97b60fff19cc4fe1c0cc474d9cdbd8571da521d10b1ae30068",
+      "fetched_at": "2026-12-13T05:22:25.180Z"
+    },
+    {
+      "id": "14003",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14003.json",
+      "sha256": "153856341d8a5a6b524f073a10a5c48c9354b24a6d5e4aef435c1d5fcfd79f8b",
+      "fetched_at": "2026-12-13T05:22:26.548Z"
+    },
+    {
+      "id": "14102",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14102.json",
+      "sha256": "cbc7c12ea5968fd27883e2f6afe2beef5d303b645b9e88da5e865dca1c092bad",
+      "fetched_at": "2026-12-13T05:22:27.930Z"
+    },
+    {
+      "id": "14104",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14104.json",
+      "sha256": "3c8d7d11563a75a21e0182db5c48e902e19d1e85eb3903d2f9a3f7574f474d52",
+      "fetched_at": "2026-12-13T05:22:29.301Z"
+    },
+    {
+      "id": "14105",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14105.json",
+      "sha256": "dccfe74694f224d600f21224b1a1f93bb7be10ca8f46ca01c361b8f5b660eb04",
+      "fetched_at": "2026-12-13T05:22:30.672Z"
+    },
+    {
+      "id": "14107",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14107.json",
+      "sha256": "64dce13224e1fbcf07890835ca6766f8a5379c0e881cfc98bd95a6c4f6bfa40d",
+      "fetched_at": "2026-12-13T05:22:32.038Z"
+    },
+    {
+      "id": "14109",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14109.json",
+      "sha256": "5ab891b0f5221d7255dbe7251d0f853b0cca9eaafd9e0699507e3fd1e70de062",
+      "fetched_at": "2026-12-13T05:22:33.411Z"
+    },
+    {
+      "id": "14110",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14110.json",
+      "sha256": "e2ffd87e2b7c120bc33545f54251522b3f2d4011e65c6f39ee9b1db07c76c7d3",
+      "fetched_at": "2026-12-13T05:22:34.782Z"
+    },
+    {
+      "id": "14114",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14114.json",
+      "sha256": "3b077b5e2fc1bcc3b469f99a7bf481d4c6d4f142c01b1eb545a5f56eae434770",
+      "fetched_at": "2026-12-13T05:22:36.179Z"
+    },
+    {
+      "id": "14116",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14116.json",
+      "sha256": "8f15a37a3dfb1d06072865cc8eca62e3466b53e19932e51e864ba7c464f10038",
+      "fetched_at": "2026-12-13T05:22:37.556Z"
+    },
+    {
+      "id": "14117",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14117.json",
+      "sha256": "58f524c245501a3dd4e3592c4eb2ecf76a19f07dd67e64a9236ace76f76fdc1c",
+      "fetched_at": "2026-12-13T05:22:38.918Z"
+    },
+    {
+      "id": "14118",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14118.json",
+      "sha256": "01e8faf45486e3941724d407f7386f4f0664c5c4ea40671b6ccc3a4299330a08",
+      "fetched_at": "2026-12-13T05:22:40.299Z"
+    },
+    {
+      "id": "14119",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14119.json",
+      "sha256": "32aeb2f0d3d7756bc02bb2dbccc28812dfcd4177ca41cbec2c7b29bc132f3cf8",
+      "fetched_at": "2026-12-13T05:22:41.676Z"
+    },
+    {
+      "id": "14120",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14120.json",
+      "sha256": "709bb6d721368b52c246da763bdf9685ae1eac7735e8c581344c1f5fc4efd4e4",
+      "fetched_at": "2026-12-13T05:22:43.048Z"
+    },
+    {
+      "id": "14121",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14121.json",
+      "sha256": "6ab249a023b1d915c8451032038b14ada493ce003861ded821bacb7441af23ec",
+      "fetched_at": "2026-12-13T05:22:44.436Z"
+    },
+    {
+      "id": "14122",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14122.json",
+      "sha256": "d8e933d4f1dc2c5bac55236a901af11f19e646c227f647d773e8312ab19e47d6",
+      "fetched_at": "2026-12-13T05:22:45.804Z"
+    },
+    {
+      "id": "14124",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14124.json",
+      "sha256": "f0b7da207aeda538547252ba84be051559577e0b59546f54641ca2a1276a4f3d",
+      "fetched_at": "2026-12-13T05:22:47.159Z"
+    },
+    {
+      "id": "14125",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14125.json",
+      "sha256": "eadbc38dd5a01c1e580940e3641b305a5562999c123456c91569367a80aa91ff",
+      "fetched_at": "2026-12-13T05:22:48.512Z"
+    },
+    {
+      "id": "14126",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14126.json",
+      "sha256": "130afe51164e24abdb5fb54b3a4db436216ccf812ec519643a6cb069a1e8f97d",
+      "fetched_at": "2026-12-13T05:22:49.904Z"
+    },
+    {
+      "id": "14129",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14129.json",
+      "sha256": "3d74306bb61ada9a4ae4c46c673cce2c4443ca8c3ab76d3e85291b93651473d9",
+      "fetched_at": "2026-12-13T05:22:51.284Z"
+    },
+    {
+      "id": "14130",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14130.json",
+      "sha256": "47bedd65ada9eb28cc6e6f002eb188a995e661419bf8f8bc0441421754aecd6b",
+      "fetched_at": "2026-12-13T05:22:52.640Z"
+    },
+    {
+      "id": "14131",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14131.json",
+      "sha256": "27a0f29e4cfa78a78a5cd5837b185a28d28f920a75c8399e27158578de18a403",
+      "fetched_at": "2026-12-13T05:22:53.995Z"
+    },
+    {
+      "id": "14132",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14132.json",
+      "sha256": "b509d8f4e426328bcb7e90b3cc8edc8fbfaa654d8c4e61c6f4c7f6a7afcc6b4c",
+      "fetched_at": "2026-12-13T05:22:55.377Z"
+    },
+    {
+      "id": "14133",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14133.json",
+      "sha256": "58addee6849082ef193580f0e5852dc29673f3713149f1fa37bbc3d7103001e9",
+      "fetched_at": "2026-12-13T05:22:56.744Z"
+    },
+    {
+      "id": "14134",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14134.json",
+      "sha256": "52e5a4993fa618b8743edb92129d75f6671fda56cf5f39d98fb00c5109098365",
+      "fetched_at": "2026-12-13T05:22:58.114Z"
+    },
+    {
+      "id": "14136",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14136.json",
+      "sha256": "4c2e9c534dbbc7a042a071f0d3fc3a924b01dc03324428c00b74934d177ab522",
+      "fetched_at": "2026-12-13T05:22:59.506Z"
+    },
+    {
+      "id": "14137",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14137.json",
+      "sha256": "3db3002fd578f656b969f2d41803f3b39ae421c1b71082594b2d6eeba1151026",
+      "fetched_at": "2026-12-13T05:23:00.862Z"
+    },
+    {
+      "id": "14138",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14138.json",
+      "sha256": "26dd5821f0f0b09b06a7dd2255de3706d4e69818d891d91543ede910ce0421fe",
+      "fetched_at": "2026-12-13T05:23:02.219Z"
+    },
+    {
+      "id": "14139",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14139.json",
+      "sha256": "d759cc98c15d54f6a999afda620f516560c5c26f09102e198b6c99f65967a82f",
+      "fetched_at": "2026-12-13T05:23:03.605Z"
+    },
+    {
+      "id": "14140",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14140.json",
+      "sha256": "d4a1ca14b992b3b22f981e47c5a7effec8049fd41abd7b1560dba149a0dc2702",
+      "fetched_at": "2026-12-13T05:23:04.979Z"
+    },
+    {
+      "id": "14141",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14141.json",
+      "sha256": "bef00acc500e770b0332715279f8a7dfca97b13a5aa9c16a7d8222535f3c5e88",
+      "fetched_at": "2026-12-13T05:23:06.345Z"
+    },
+    {
+      "id": "14143",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14143.json",
+      "sha256": "ef5f16e489b93dae92653f42e10fe0c348a0b396288b6b8156949b5b78f25ae8",
+      "fetched_at": "2026-12-13T05:23:07.704Z"
+    },
+    {
+      "id": "14145",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14145.json",
+      "sha256": "27d24b1082a93bd3dc5956ecc9c3add5b642c376873a07569148bb6d6fab75b7",
+      "fetched_at": "2026-12-13T05:23:09.061Z"
+    },
+    {
+      "id": "14146",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14146.json",
+      "sha256": "8ab3c44a6cd6a8cd62cf6a00c4e75986b6c93c3f80d0e13966b67b8e8e2c4b1c",
+      "fetched_at": "2026-12-13T05:23:10.415Z"
+    },
+    {
+      "id": "14147",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14147.json",
+      "sha256": "859b51f9a02fd1f7d1992e3dac8995277629c0cea4b177e38affed5f8e2b02d0",
+      "fetched_at": "2026-12-13T05:23:11.774Z"
+    },
+    {
+      "id": "14148",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14148.json",
+      "sha256": "a26ebfb8e60d445020206e0c68ef30a63cd64550cf1d2f5989995c4b71829659",
+      "fetched_at": "2026-12-13T05:23:13.142Z"
+    },
+    {
+      "id": "14149",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14149.json",
+      "sha256": "dba325cc611ced2f705b5e330402bffe1c9c8c68d08d1bb763a28047756a6984",
+      "fetched_at": "2026-12-13T05:23:14.501Z"
+    },
+    {
+      "id": "14150",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14150.json",
+      "sha256": "866f7a0f4a9ea0c2b2de1b488c674ec43925e4eebf6f99a84d0f46ddbfee6503",
+      "fetched_at": "2026-12-13T05:23:15.877Z"
+    },
+    {
+      "id": "14151",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14151.json",
+      "sha256": "c24b93bebffa475f342570aa0cc3005aaf373708a5476e4882d4cc9b51851d12",
+      "fetched_at": "2026-12-13T05:23:17.240Z"
+    },
+    {
+      "id": "14152",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14152.json",
+      "sha256": "0e46ee26ff70c627512b879141b28150cb69eab19cdbdaa9d9d99373f4a9da96",
+      "fetched_at": "2026-12-13T05:23:18.616Z"
+    },
+    {
+      "id": "14153",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14153.json",
+      "sha256": "befaefd135dd0317815c70cc869817fbf4c9be06243177240a9364638bd4728f",
+      "fetched_at": "2026-12-13T05:23:19.997Z"
+    },
+    {
+      "id": "14154",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14154.json",
+      "sha256": "2a416735e0fc2939e0b1243c2ce666563d9e4e147fb9e8b4899a667a8cc72b1d",
+      "fetched_at": "2026-12-13T05:23:21.379Z"
+    },
+    {
+      "id": "14155",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14155.json",
+      "sha256": "9b4cf2c62c01f950c4800d301a0c66fc1021c5bdf7deecd84677547d0802507c",
+      "fetched_at": "2026-12-13T05:23:22.784Z"
+    },
+    {
+      "id": "14156",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14156.json",
+      "sha256": "23110cc8a7c4e15ca7014299accc99f47ab2ed3dc1c45a3016c0e220aeb0fef7",
+      "fetched_at": "2026-12-13T05:23:24.181Z"
+    },
+    {
+      "id": "14157",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14157.json",
+      "sha256": "9e6a72f28946ec3fd3ebe0d6213ca13f86195f34230290fe5b30c58dd56c7f3c",
+      "fetched_at": "2026-12-13T05:23:25.566Z"
+    },
+    {
+      "id": "14158",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14158.json",
+      "sha256": "95dd96ae0a84addb656d62f1f2da4770bc66d8ab87ca0090c549ca07c3715a00",
+      "fetched_at": "2026-12-13T05:23:26.949Z"
+    },
+    {
+      "id": "14159",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14159.json",
+      "sha256": "e78772993f1453e198ea0c9fdc310d4d6ec030bbabc9945b4a4db9035ddb1234",
+      "fetched_at": "2026-12-13T05:23:28.304Z"
+    },
+    {
+      "id": "14160",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14160.json",
+      "sha256": "89c6091b1c03605cbb6eddf08ea88e2e2c1763d0d07134df4dc690a3cb3e6803",
+      "fetched_at": "2026-12-13T05:23:29.663Z"
+    },
+    {
+      "id": "14161",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14161.json",
+      "sha256": "e902cf35ea5677a3a88412eabf0393afbc42fe7ec6dba4ae775b8e37d0599aff",
+      "fetched_at": "2026-12-13T05:23:31.017Z"
+    },
+    {
+      "id": "14162",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14162.json",
+      "sha256": "1ae76ec1de410f92b358b5bf9fa43656314bef2b33a0171bec3ffc195b2db204",
+      "fetched_at": "2026-12-13T05:23:32.376Z"
+    },
+    {
+      "id": "14163",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14163.json",
+      "sha256": "f1b1338dd6e6d3fa71e4d8da8d900b5063437fdc124fb7d57a04f1c0300235e1",
+      "fetched_at": "2026-12-13T05:23:33.733Z"
+    },
+    {
+      "id": "14164",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14164.json",
+      "sha256": "688fd55d54ddd2d88ea22ccbdea2ed970239fa5c3832c391245ec0bad26278e6",
+      "fetched_at": "2026-12-13T05:23:35.114Z"
+    },
+    {
+      "id": "14165",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14165.json",
+      "sha256": "ca0424c3dd5b52528e3acbe83e4d3744682784cc5385061e4c2a2fbedbc22468",
+      "fetched_at": "2026-12-13T05:23:36.484Z"
+    },
+    {
+      "id": "14166",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14166.json",
+      "sha256": "3d2d648302d727066614dc7258dd51bc2e509918c203b455e46254228e949f22",
+      "fetched_at": "2026-12-13T05:23:37.913Z"
+    },
+    {
+      "id": "14167",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14167.json",
+      "sha256": "de8153ef25b26fcdd937ee46116ec12a147ae5bc8bf595526a83d710ce84d58a",
+      "fetched_at": "2026-12-13T05:23:39.268Z"
+    },
+    {
+      "id": "14169",
+      "url": "https://static.nanoka.cc/zzz/3.5.2+21242081/en/weapon/14169.json",
+      "sha256": "fc587f3979bc845a3372b0e880af219010e282326a4504e49ec322708988a6de",
+      "fetched_at": "2026-12-13T05:23:40.624Z"
+    }
+  ],
+  "failures": []
+}

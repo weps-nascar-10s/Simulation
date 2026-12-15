@@ -1,0 +1,305 @@
+{
+  "id": "example-party-1",
+  "name": "Example Party (Nekomata / Anby / Nicole)",
+  "characters": [
+    {
+      "characterId": "zzz:character:1021",
+      "level": 60,
+      "ascension": 5,
+      "coreLevel": 6,
+      "skillLevels": {
+        "basic": 12,
+        "dodge": 10,
+        "special": 10,
+        "chain": 10,
+        "assist": 8
+      },
+      "engineId": "zzz:engine:14102",
+      "engineLevel": 60,
+      "engineRefinement": 1,
+      "discs": [
+        {
+          "slot": 1,
+          "setId": "zzz:discset:31000",
+          "rarity": 4,
+          "level": 15,
+          "mainStat": null,
+          "subStats": [
+            {
+              "stat": "atk",
+              "value": 0.18
+            },
+            {
+              "stat": "critRate",
+              "value": 0.12
+            },
+            {
+              "stat": "critDmg",
+              "value": 0.48
+            },
+            {
+              "stat": "penFlat",
+              "value": 36
+            }
+          ],
+          "statOrigin": "user_input"
+        },
+        {
+          "slot": 2,
+          "setId": "zzz:discset:31000",
+          "rarity": 4,
+          "level": 15,
+          "mainStat": {
+            "stat": "atk",
+            "value": 316
+          },
+          "subStats": [],
+          "statOrigin": "user_input"
+        },
+        {
+          "slot": 3,
+          "setId": "zzz:discset:31000",
+          "rarity": 4,
+          "level": 15,
+          "mainStat": null,
+          "subStats": [],
+          "statOrigin": "user_input"
+        },
+        {
+          "slot": 4,
+          "setId": "zzz:discset:31000",
+          "rarity": 4,
+          "level": 15,
+          "mainStat": {
+            "stat": "critRate",
+            "value": 0.24
+          },
+          "subStats": [],
+          "statOrigin": "user_input"
+        },
+        {
+          "slot": 5,
+          "setId": null,
+          "rarity": 4,
+          "level": 15,
+          "mainStat": {
+            "stat": "atk",
+            "value": 0.3
+          },
+          "subStats": [],
+          "statOrigin": "user_input"
+        },
+        {
+          "slot": 6,
+          "setId": null,
+          "rarity": 4,
+          "level": 15,
+          "mainStat": {
+            "stat": "atk",
+            "value": 0.3
+          },
+          "subStats": [],
+          "statOrigin": "user_input"
+        }
+      ],
+      "manualEffects": [
+        {
+          "effect_id": "example.atkFlat",
+          "display_name": "Example atkFlat",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "atk",
+          "magnitude": 1818.3,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.atkPercent",
+          "display_name": "Example atkPercent",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "atk",
+          "magnitude": 0.3,
+          "operation": "percent",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.critRate",
+          "display_name": "Example critRate",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "critRate",
+          "magnitude": 0.126,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.critDmg",
+          "display_name": "Example critDmg",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "critDmg",
+          "magnitude": 1.954,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.dmgBonus",
+          "display_name": "Example dmgBonus",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "dmgBonus",
+          "magnitude": 1.78,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.resPen",
+          "display_name": "Example resPen",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "resPen",
+          "magnitude": 0.35,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.defIgnore",
+          "display_name": "Example defIgnore",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "defIgnore",
+          "magnitude": 0.41,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        },
+        {
+          "effect_id": "example.stunDmgBonus",
+          "display_name": "Example stunDmgBonus",
+          "source_type": "manual",
+          "source_id": "example_party",
+          "effect_type": "buff",
+          "target_stat": "stunDmgBonus",
+          "magnitude": 0.6,
+          "operation": "flat",
+          "target": "self",
+          "trigger": "always",
+          "condition": null,
+          "duration_sec": null,
+          "max_stacks": 1,
+          "stack_rule": "none",
+          "refresh_rule": "none",
+          "priority": 1,
+          "source_reference": "example preset for the assault calculator",
+          "verification_status": "estimated"
+        }
+      ]
+    },
+    {
+      "characterId": "zzz:character:1011",
+      "level": 60,
+      "ascension": 5,
+      "coreLevel": 6,
+      "skillLevels": {
+        "basic": 10,
+        "dodge": 10,
+        "special": 10,
+        "chain": 10,
+        "assist": 10
+      },
+      "engineId": null,
+      "engineLevel": 60,
+      "engineRefinement": 1,
+      "discs": [],
+      "manualEffects": []
+    },
+    {
+      "characterId": "zzz:character:1031",
+      "level": 60,
+      "ascension": 5,
+      "coreLevel": 6,
+      "skillLevels": {
+        "basic": 10,
+        "dodge": 10,
+        "special": 10,
+        "chain": 10,
+        "assist": 10
+      },
+      "engineId": null,
+      "engineLevel": 60,
+      "engineRefinement": 1,
+      "discs": [],
+      "manualEffects": []
+    }
+  ]
+}

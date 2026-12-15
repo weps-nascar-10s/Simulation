@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-15T03:38:41.965Z",
+  "issues": [
+    {
+      "severity": "info",
+      "code": "nanoka_placeholder_character",
+      "message": "Skipped unreleased/test character entry 1671 (Avatar_Female_Size03_Secilia)",
+      "entity": "zzz:character:1671"
+    },
+    {
+      "severity": "info",
+      "code": "nanoka_placeholder_character",
+      "message": "Skipped unreleased/test character entry 1691 (Avatar_Female_Size01_Hugie)",
+      "entity": "zzz:character:1691"
+    },
+    {
+      "severity": "info",
+      "code": "engine_passives",
+      "message": "Engine passives: 37 with auto effects, 72 text only (conditional or unsupported), 0 missing text"
+    },
+    {
+      "severity": "warning",
+      "code": "enemy_stats_incomplete",
+      "message": "Monster card 40019 is missing stats or level curves",
+      "entity": "zzz:enemy:40019"
+    },
+    {
+      "severity": "info",
+      "code": "enemy_cards_without_stats",
+      "message": "42 monster cards have no monster_info data and were skipped"
+    },
+    {
+      "severity": "info",
+      "code": "enemy_variant_fallback",
+      "message": "29 monster cards use their first listed variant because their primary monster id is not in monster_info"
+    },
+    {
+      "severity": "info",
+      "code": "enemy_data",
+      "message": "Enemies: 283 cards with base stats, level curves and resistances"
+    }
+  ]
+}

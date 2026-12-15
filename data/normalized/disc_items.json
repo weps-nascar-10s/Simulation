@@ -1,0 +1,4034 @@
+[
+ {
+  "id": "zzz:discitem:31021",
+  "gameId": 31021,
+  "setId": "zzz:discset:31000",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31022",
+  "gameId": 31022,
+  "setId": "zzz:discset:31000",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31023",
+  "gameId": 31023,
+  "setId": "zzz:discset:31000",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31024",
+  "gameId": 31024,
+  "setId": "zzz:discset:31000",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31025",
+  "gameId": 31025,
+  "setId": "zzz:discset:31000",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31026",
+  "gameId": 31026,
+  "setId": "zzz:discset:31000",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31031",
+  "gameId": 31031,
+  "setId": "zzz:discset:31000",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31032",
+  "gameId": 31032,
+  "setId": "zzz:discset:31000",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31033",
+  "gameId": 31033,
+  "setId": "zzz:discset:31000",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31034",
+  "gameId": 31034,
+  "setId": "zzz:discset:31000",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31035",
+  "gameId": 31035,
+  "setId": "zzz:discset:31000",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31036",
+  "gameId": 31036,
+  "setId": "zzz:discset:31000",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31041",
+  "gameId": 31041,
+  "setId": "zzz:discset:31000",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31042",
+  "gameId": 31042,
+  "setId": "zzz:discset:31000",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31043",
+  "gameId": 31043,
+  "setId": "zzz:discset:31000",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31044",
+  "gameId": 31044,
+  "setId": "zzz:discset:31000",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31045",
+  "gameId": 31045,
+  "setId": "zzz:discset:31000",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31046",
+  "gameId": 31046,
+  "setId": "zzz:discset:31000",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31121",
+  "gameId": 31121,
+  "setId": "zzz:discset:31100",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31122",
+  "gameId": 31122,
+  "setId": "zzz:discset:31100",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31123",
+  "gameId": 31123,
+  "setId": "zzz:discset:31100",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31124",
+  "gameId": 31124,
+  "setId": "zzz:discset:31100",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31125",
+  "gameId": 31125,
+  "setId": "zzz:discset:31100",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31126",
+  "gameId": 31126,
+  "setId": "zzz:discset:31100",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31131",
+  "gameId": 31131,
+  "setId": "zzz:discset:31100",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31132",
+  "gameId": 31132,
+  "setId": "zzz:discset:31100",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31133",
+  "gameId": 31133,
+  "setId": "zzz:discset:31100",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31134",
+  "gameId": 31134,
+  "setId": "zzz:discset:31100",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31135",
+  "gameId": 31135,
+  "setId": "zzz:discset:31100",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31136",
+  "gameId": 31136,
+  "setId": "zzz:discset:31100",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31141",
+  "gameId": 31141,
+  "setId": "zzz:discset:31100",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31142",
+  "gameId": 31142,
+  "setId": "zzz:discset:31100",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31143",
+  "gameId": 31143,
+  "setId": "zzz:discset:31100",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31144",
+  "gameId": 31144,
+  "setId": "zzz:discset:31100",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31145",
+  "gameId": 31145,
+  "setId": "zzz:discset:31100",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31146",
+  "gameId": 31146,
+  "setId": "zzz:discset:31100",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31221",
+  "gameId": 31221,
+  "setId": "zzz:discset:31200",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31222",
+  "gameId": 31222,
+  "setId": "zzz:discset:31200",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31223",
+  "gameId": 31223,
+  "setId": "zzz:discset:31200",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31224",
+  "gameId": 31224,
+  "setId": "zzz:discset:31200",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31225",
+  "gameId": 31225,
+  "setId": "zzz:discset:31200",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31226",
+  "gameId": 31226,
+  "setId": "zzz:discset:31200",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31231",
+  "gameId": 31231,
+  "setId": "zzz:discset:31200",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31232",
+  "gameId": 31232,
+  "setId": "zzz:discset:31200",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31233",
+  "gameId": 31233,
+  "setId": "zzz:discset:31200",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31234",
+  "gameId": 31234,
+  "setId": "zzz:discset:31200",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31235",
+  "gameId": 31235,
+  "setId": "zzz:discset:31200",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31236",
+  "gameId": 31236,
+  "setId": "zzz:discset:31200",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31241",
+  "gameId": 31241,
+  "setId": "zzz:discset:31200",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31242",
+  "gameId": 31242,
+  "setId": "zzz:discset:31200",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31243",
+  "gameId": 31243,
+  "setId": "zzz:discset:31200",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31244",
+  "gameId": 31244,
+  "setId": "zzz:discset:31200",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31245",
+  "gameId": 31245,
+  "setId": "zzz:discset:31200",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31246",
+  "gameId": 31246,
+  "setId": "zzz:discset:31200",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31321",
+  "gameId": 31321,
+  "setId": "zzz:discset:31300",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31322",
+  "gameId": 31322,
+  "setId": "zzz:discset:31300",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31323",
+  "gameId": 31323,
+  "setId": "zzz:discset:31300",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31324",
+  "gameId": 31324,
+  "setId": "zzz:discset:31300",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31325",
+  "gameId": 31325,
+  "setId": "zzz:discset:31300",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31326",
+  "gameId": 31326,
+  "setId": "zzz:discset:31300",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31331",
+  "gameId": 31331,
+  "setId": "zzz:discset:31300",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31332",
+  "gameId": 31332,
+  "setId": "zzz:discset:31300",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31333",
+  "gameId": 31333,
+  "setId": "zzz:discset:31300",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31334",
+  "gameId": 31334,
+  "setId": "zzz:discset:31300",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31335",
+  "gameId": 31335,
+  "setId": "zzz:discset:31300",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31336",
+  "gameId": 31336,
+  "setId": "zzz:discset:31300",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31341",
+  "gameId": 31341,
+  "setId": "zzz:discset:31300",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31342",
+  "gameId": 31342,
+  "setId": "zzz:discset:31300",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31343",
+  "gameId": 31343,
+  "setId": "zzz:discset:31300",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31344",
+  "gameId": 31344,
+  "setId": "zzz:discset:31300",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31345",
+  "gameId": 31345,
+  "setId": "zzz:discset:31300",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31346",
+  "gameId": 31346,
+  "setId": "zzz:discset:31300",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31421",
+  "gameId": 31421,
+  "setId": "zzz:discset:31400",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31422",
+  "gameId": 31422,
+  "setId": "zzz:discset:31400",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31423",
+  "gameId": 31423,
+  "setId": "zzz:discset:31400",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31424",
+  "gameId": 31424,
+  "setId": "zzz:discset:31400",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31425",
+  "gameId": 31425,
+  "setId": "zzz:discset:31400",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31426",
+  "gameId": 31426,
+  "setId": "zzz:discset:31400",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31431",
+  "gameId": 31431,
+  "setId": "zzz:discset:31400",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31432",
+  "gameId": 31432,
+  "setId": "zzz:discset:31400",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31433",
+  "gameId": 31433,
+  "setId": "zzz:discset:31400",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31434",
+  "gameId": 31434,
+  "setId": "zzz:discset:31400",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31435",
+  "gameId": 31435,
+  "setId": "zzz:discset:31400",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31436",
+  "gameId": 31436,
+  "setId": "zzz:discset:31400",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31441",
+  "gameId": 31441,
+  "setId": "zzz:discset:31400",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31442",
+  "gameId": 31442,
+  "setId": "zzz:discset:31400",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31443",
+  "gameId": 31443,
+  "setId": "zzz:discset:31400",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31444",
+  "gameId": 31444,
+  "setId": "zzz:discset:31400",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31445",
+  "gameId": 31445,
+  "setId": "zzz:discset:31400",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31446",
+  "gameId": 31446,
+  "setId": "zzz:discset:31400",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31521",
+  "gameId": 31521,
+  "setId": "zzz:discset:31500",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31522",
+  "gameId": 31522,
+  "setId": "zzz:discset:31500",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31523",
+  "gameId": 31523,
+  "setId": "zzz:discset:31500",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31524",
+  "gameId": 31524,
+  "setId": "zzz:discset:31500",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31525",
+  "gameId": 31525,
+  "setId": "zzz:discset:31500",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31526",
+  "gameId": 31526,
+  "setId": "zzz:discset:31500",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31531",
+  "gameId": 31531,
+  "setId": "zzz:discset:31500",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31532",
+  "gameId": 31532,
+  "setId": "zzz:discset:31500",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31533",
+  "gameId": 31533,
+  "setId": "zzz:discset:31500",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31534",
+  "gameId": 31534,
+  "setId": "zzz:discset:31500",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31535",
+  "gameId": 31535,
+  "setId": "zzz:discset:31500",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31536",
+  "gameId": 31536,
+  "setId": "zzz:discset:31500",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31541",
+  "gameId": 31541,
+  "setId": "zzz:discset:31500",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31542",
+  "gameId": 31542,
+  "setId": "zzz:discset:31500",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31543",
+  "gameId": 31543,
+  "setId": "zzz:discset:31500",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31544",
+  "gameId": 31544,
+  "setId": "zzz:discset:31500",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31545",
+  "gameId": 31545,
+  "setId": "zzz:discset:31500",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31546",
+  "gameId": 31546,
+  "setId": "zzz:discset:31500",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31621",
+  "gameId": 31621,
+  "setId": "zzz:discset:31600",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31622",
+  "gameId": 31622,
+  "setId": "zzz:discset:31600",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31623",
+  "gameId": 31623,
+  "setId": "zzz:discset:31600",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31624",
+  "gameId": 31624,
+  "setId": "zzz:discset:31600",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31625",
+  "gameId": 31625,
+  "setId": "zzz:discset:31600",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31626",
+  "gameId": 31626,
+  "setId": "zzz:discset:31600",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31631",
+  "gameId": 31631,
+  "setId": "zzz:discset:31600",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31632",
+  "gameId": 31632,
+  "setId": "zzz:discset:31600",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31633",
+  "gameId": 31633,
+  "setId": "zzz:discset:31600",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31634",
+  "gameId": 31634,
+  "setId": "zzz:discset:31600",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31635",
+  "gameId": 31635,
+  "setId": "zzz:discset:31600",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31636",
+  "gameId": 31636,
+  "setId": "zzz:discset:31600",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31641",
+  "gameId": 31641,
+  "setId": "zzz:discset:31600",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31642",
+  "gameId": 31642,
+  "setId": "zzz:discset:31600",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31643",
+  "gameId": 31643,
+  "setId": "zzz:discset:31600",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31644",
+  "gameId": 31644,
+  "setId": "zzz:discset:31600",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31645",
+  "gameId": 31645,
+  "setId": "zzz:discset:31600",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31646",
+  "gameId": 31646,
+  "setId": "zzz:discset:31600",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31821",
+  "gameId": 31821,
+  "setId": "zzz:discset:31800",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31822",
+  "gameId": 31822,
+  "setId": "zzz:discset:31800",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31823",
+  "gameId": 31823,
+  "setId": "zzz:discset:31800",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31824",
+  "gameId": 31824,
+  "setId": "zzz:discset:31800",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31825",
+  "gameId": 31825,
+  "setId": "zzz:discset:31800",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31826",
+  "gameId": 31826,
+  "setId": "zzz:discset:31800",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31831",
+  "gameId": 31831,
+  "setId": "zzz:discset:31800",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31832",
+  "gameId": 31832,
+  "setId": "zzz:discset:31800",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31833",
+  "gameId": 31833,
+  "setId": "zzz:discset:31800",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31834",
+  "gameId": 31834,
+  "setId": "zzz:discset:31800",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31835",
+  "gameId": 31835,
+  "setId": "zzz:discset:31800",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31836",
+  "gameId": 31836,
+  "setId": "zzz:discset:31800",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31841",
+  "gameId": 31841,
+  "setId": "zzz:discset:31800",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31842",
+  "gameId": 31842,
+  "setId": "zzz:discset:31800",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31843",
+  "gameId": 31843,
+  "setId": "zzz:discset:31800",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31844",
+  "gameId": 31844,
+  "setId": "zzz:discset:31800",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31845",
+  "gameId": 31845,
+  "setId": "zzz:discset:31800",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31846",
+  "gameId": 31846,
+  "setId": "zzz:discset:31800",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31921",
+  "gameId": 31921,
+  "setId": "zzz:discset:31900",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31922",
+  "gameId": 31922,
+  "setId": "zzz:discset:31900",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31923",
+  "gameId": 31923,
+  "setId": "zzz:discset:31900",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31924",
+  "gameId": 31924,
+  "setId": "zzz:discset:31900",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31925",
+  "gameId": 31925,
+  "setId": "zzz:discset:31900",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31926",
+  "gameId": 31926,
+  "setId": "zzz:discset:31900",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:31931",
+  "gameId": 31931,
+  "setId": "zzz:discset:31900",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31932",
+  "gameId": 31932,
+  "setId": "zzz:discset:31900",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31933",
+  "gameId": 31933,
+  "setId": "zzz:discset:31900",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31934",
+  "gameId": 31934,
+  "setId": "zzz:discset:31900",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31935",
+  "gameId": 31935,
+  "setId": "zzz:discset:31900",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31936",
+  "gameId": 31936,
+  "setId": "zzz:discset:31900",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:31941",
+  "gameId": 31941,
+  "setId": "zzz:discset:31900",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31942",
+  "gameId": 31942,
+  "setId": "zzz:discset:31900",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31943",
+  "gameId": 31943,
+  "setId": "zzz:discset:31900",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31944",
+  "gameId": 31944,
+  "setId": "zzz:discset:31900",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31945",
+  "gameId": 31945,
+  "setId": "zzz:discset:31900",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:31946",
+  "gameId": 31946,
+  "setId": "zzz:discset:31900",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32221",
+  "gameId": 32221,
+  "setId": "zzz:discset:32200",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32222",
+  "gameId": 32222,
+  "setId": "zzz:discset:32200",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32223",
+  "gameId": 32223,
+  "setId": "zzz:discset:32200",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32224",
+  "gameId": 32224,
+  "setId": "zzz:discset:32200",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32225",
+  "gameId": 32225,
+  "setId": "zzz:discset:32200",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32226",
+  "gameId": 32226,
+  "setId": "zzz:discset:32200",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32231",
+  "gameId": 32231,
+  "setId": "zzz:discset:32200",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32232",
+  "gameId": 32232,
+  "setId": "zzz:discset:32200",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32233",
+  "gameId": 32233,
+  "setId": "zzz:discset:32200",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32234",
+  "gameId": 32234,
+  "setId": "zzz:discset:32200",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32235",
+  "gameId": 32235,
+  "setId": "zzz:discset:32200",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32236",
+  "gameId": 32236,
+  "setId": "zzz:discset:32200",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32241",
+  "gameId": 32241,
+  "setId": "zzz:discset:32200",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32242",
+  "gameId": 32242,
+  "setId": "zzz:discset:32200",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32243",
+  "gameId": 32243,
+  "setId": "zzz:discset:32200",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32244",
+  "gameId": 32244,
+  "setId": "zzz:discset:32200",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32245",
+  "gameId": 32245,
+  "setId": "zzz:discset:32200",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32246",
+  "gameId": 32246,
+  "setId": "zzz:discset:32200",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32321",
+  "gameId": 32321,
+  "setId": "zzz:discset:32300",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32322",
+  "gameId": 32322,
+  "setId": "zzz:discset:32300",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32323",
+  "gameId": 32323,
+  "setId": "zzz:discset:32300",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32324",
+  "gameId": 32324,
+  "setId": "zzz:discset:32300",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32325",
+  "gameId": 32325,
+  "setId": "zzz:discset:32300",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32326",
+  "gameId": 32326,
+  "setId": "zzz:discset:32300",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32331",
+  "gameId": 32331,
+  "setId": "zzz:discset:32300",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32332",
+  "gameId": 32332,
+  "setId": "zzz:discset:32300",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32333",
+  "gameId": 32333,
+  "setId": "zzz:discset:32300",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32334",
+  "gameId": 32334,
+  "setId": "zzz:discset:32300",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32335",
+  "gameId": 32335,
+  "setId": "zzz:discset:32300",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32336",
+  "gameId": 32336,
+  "setId": "zzz:discset:32300",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32341",
+  "gameId": 32341,
+  "setId": "zzz:discset:32300",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32342",
+  "gameId": 32342,
+  "setId": "zzz:discset:32300",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32343",
+  "gameId": 32343,
+  "setId": "zzz:discset:32300",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32344",
+  "gameId": 32344,
+  "setId": "zzz:discset:32300",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32345",
+  "gameId": 32345,
+  "setId": "zzz:discset:32300",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32346",
+  "gameId": 32346,
+  "setId": "zzz:discset:32300",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32421",
+  "gameId": 32421,
+  "setId": "zzz:discset:32400",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32422",
+  "gameId": 32422,
+  "setId": "zzz:discset:32400",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32423",
+  "gameId": 32423,
+  "setId": "zzz:discset:32400",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32424",
+  "gameId": 32424,
+  "setId": "zzz:discset:32400",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32425",
+  "gameId": 32425,
+  "setId": "zzz:discset:32400",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32426",
+  "gameId": 32426,
+  "setId": "zzz:discset:32400",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32431",
+  "gameId": 32431,
+  "setId": "zzz:discset:32400",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32432",
+  "gameId": 32432,
+  "setId": "zzz:discset:32400",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32433",
+  "gameId": 32433,
+  "setId": "zzz:discset:32400",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32434",
+  "gameId": 32434,
+  "setId": "zzz:discset:32400",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32435",
+  "gameId": 32435,
+  "setId": "zzz:discset:32400",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32436",
+  "gameId": 32436,
+  "setId": "zzz:discset:32400",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32441",
+  "gameId": 32441,
+  "setId": "zzz:discset:32400",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32442",
+  "gameId": 32442,
+  "setId": "zzz:discset:32400",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32443",
+  "gameId": 32443,
+  "setId": "zzz:discset:32400",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32444",
+  "gameId": 32444,
+  "setId": "zzz:discset:32400",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32445",
+  "gameId": 32445,
+  "setId": "zzz:discset:32400",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32446",
+  "gameId": 32446,
+  "setId": "zzz:discset:32400",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32521",
+  "gameId": 32521,
+  "setId": "zzz:discset:32500",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32522",
+  "gameId": 32522,
+  "setId": "zzz:discset:32500",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32523",
+  "gameId": 32523,
+  "setId": "zzz:discset:32500",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32524",
+  "gameId": 32524,
+  "setId": "zzz:discset:32500",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32525",
+  "gameId": 32525,
+  "setId": "zzz:discset:32500",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32526",
+  "gameId": 32526,
+  "setId": "zzz:discset:32500",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32531",
+  "gameId": 32531,
+  "setId": "zzz:discset:32500",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32532",
+  "gameId": 32532,
+  "setId": "zzz:discset:32500",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32533",
+  "gameId": 32533,
+  "setId": "zzz:discset:32500",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32534",
+  "gameId": 32534,
+  "setId": "zzz:discset:32500",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32535",
+  "gameId": 32535,
+  "setId": "zzz:discset:32500",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32536",
+  "gameId": 32536,
+  "setId": "zzz:discset:32500",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32541",
+  "gameId": 32541,
+  "setId": "zzz:discset:32500",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32542",
+  "gameId": 32542,
+  "setId": "zzz:discset:32500",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32543",
+  "gameId": 32543,
+  "setId": "zzz:discset:32500",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32544",
+  "gameId": 32544,
+  "setId": "zzz:discset:32500",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32545",
+  "gameId": 32545,
+  "setId": "zzz:discset:32500",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32546",
+  "gameId": 32546,
+  "setId": "zzz:discset:32500",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32621",
+  "gameId": 32621,
+  "setId": "zzz:discset:32600",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32622",
+  "gameId": 32622,
+  "setId": "zzz:discset:32600",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32623",
+  "gameId": 32623,
+  "setId": "zzz:discset:32600",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32624",
+  "gameId": 32624,
+  "setId": "zzz:discset:32600",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32625",
+  "gameId": 32625,
+  "setId": "zzz:discset:32600",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32626",
+  "gameId": 32626,
+  "setId": "zzz:discset:32600",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32631",
+  "gameId": 32631,
+  "setId": "zzz:discset:32600",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32632",
+  "gameId": 32632,
+  "setId": "zzz:discset:32600",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32633",
+  "gameId": 32633,
+  "setId": "zzz:discset:32600",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32634",
+  "gameId": 32634,
+  "setId": "zzz:discset:32600",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32635",
+  "gameId": 32635,
+  "setId": "zzz:discset:32600",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32636",
+  "gameId": 32636,
+  "setId": "zzz:discset:32600",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32641",
+  "gameId": 32641,
+  "setId": "zzz:discset:32600",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32642",
+  "gameId": 32642,
+  "setId": "zzz:discset:32600",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32643",
+  "gameId": 32643,
+  "setId": "zzz:discset:32600",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32644",
+  "gameId": 32644,
+  "setId": "zzz:discset:32600",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32645",
+  "gameId": 32645,
+  "setId": "zzz:discset:32600",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32646",
+  "gameId": 32646,
+  "setId": "zzz:discset:32600",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32721",
+  "gameId": 32721,
+  "setId": "zzz:discset:32700",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32722",
+  "gameId": 32722,
+  "setId": "zzz:discset:32700",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32723",
+  "gameId": 32723,
+  "setId": "zzz:discset:32700",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32724",
+  "gameId": 32724,
+  "setId": "zzz:discset:32700",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32725",
+  "gameId": 32725,
+  "setId": "zzz:discset:32700",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32726",
+  "gameId": 32726,
+  "setId": "zzz:discset:32700",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32731",
+  "gameId": 32731,
+  "setId": "zzz:discset:32700",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32732",
+  "gameId": 32732,
+  "setId": "zzz:discset:32700",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32733",
+  "gameId": 32733,
+  "setId": "zzz:discset:32700",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32734",
+  "gameId": 32734,
+  "setId": "zzz:discset:32700",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32735",
+  "gameId": 32735,
+  "setId": "zzz:discset:32700",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32736",
+  "gameId": 32736,
+  "setId": "zzz:discset:32700",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32741",
+  "gameId": 32741,
+  "setId": "zzz:discset:32700",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32742",
+  "gameId": 32742,
+  "setId": "zzz:discset:32700",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32743",
+  "gameId": 32743,
+  "setId": "zzz:discset:32700",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32744",
+  "gameId": 32744,
+  "setId": "zzz:discset:32700",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32745",
+  "gameId": 32745,
+  "setId": "zzz:discset:32700",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32746",
+  "gameId": 32746,
+  "setId": "zzz:discset:32700",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32821",
+  "gameId": 32821,
+  "setId": "zzz:discset:32800",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32822",
+  "gameId": 32822,
+  "setId": "zzz:discset:32800",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32823",
+  "gameId": 32823,
+  "setId": "zzz:discset:32800",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32824",
+  "gameId": 32824,
+  "setId": "zzz:discset:32800",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32825",
+  "gameId": 32825,
+  "setId": "zzz:discset:32800",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32826",
+  "gameId": 32826,
+  "setId": "zzz:discset:32800",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32831",
+  "gameId": 32831,
+  "setId": "zzz:discset:32800",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32832",
+  "gameId": 32832,
+  "setId": "zzz:discset:32800",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32833",
+  "gameId": 32833,
+  "setId": "zzz:discset:32800",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32834",
+  "gameId": 32834,
+  "setId": "zzz:discset:32800",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32835",
+  "gameId": 32835,
+  "setId": "zzz:discset:32800",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32836",
+  "gameId": 32836,
+  "setId": "zzz:discset:32800",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32841",
+  "gameId": 32841,
+  "setId": "zzz:discset:32800",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32842",
+  "gameId": 32842,
+  "setId": "zzz:discset:32800",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32843",
+  "gameId": 32843,
+  "setId": "zzz:discset:32800",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32844",
+  "gameId": 32844,
+  "setId": "zzz:discset:32800",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32845",
+  "gameId": 32845,
+  "setId": "zzz:discset:32800",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32846",
+  "gameId": 32846,
+  "setId": "zzz:discset:32800",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32921",
+  "gameId": 32921,
+  "setId": "zzz:discset:32900",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32922",
+  "gameId": 32922,
+  "setId": "zzz:discset:32900",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32923",
+  "gameId": 32923,
+  "setId": "zzz:discset:32900",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32924",
+  "gameId": 32924,
+  "setId": "zzz:discset:32900",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32925",
+  "gameId": 32925,
+  "setId": "zzz:discset:32900",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32926",
+  "gameId": 32926,
+  "setId": "zzz:discset:32900",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:32931",
+  "gameId": 32931,
+  "setId": "zzz:discset:32900",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32932",
+  "gameId": 32932,
+  "setId": "zzz:discset:32900",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32933",
+  "gameId": 32933,
+  "setId": "zzz:discset:32900",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32934",
+  "gameId": 32934,
+  "setId": "zzz:discset:32900",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32935",
+  "gameId": 32935,
+  "setId": "zzz:discset:32900",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32936",
+  "gameId": 32936,
+  "setId": "zzz:discset:32900",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:32941",
+  "gameId": 32941,
+  "setId": "zzz:discset:32900",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32942",
+  "gameId": 32942,
+  "setId": "zzz:discset:32900",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32943",
+  "gameId": 32943,
+  "setId": "zzz:discset:32900",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32944",
+  "gameId": 32944,
+  "setId": "zzz:discset:32900",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32945",
+  "gameId": 32945,
+  "setId": "zzz:discset:32900",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:32946",
+  "gameId": 32946,
+  "setId": "zzz:discset:32900",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33021",
+  "gameId": 33021,
+  "setId": "zzz:discset:33000",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33022",
+  "gameId": 33022,
+  "setId": "zzz:discset:33000",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33023",
+  "gameId": 33023,
+  "setId": "zzz:discset:33000",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33024",
+  "gameId": 33024,
+  "setId": "zzz:discset:33000",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33025",
+  "gameId": 33025,
+  "setId": "zzz:discset:33000",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33026",
+  "gameId": 33026,
+  "setId": "zzz:discset:33000",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33031",
+  "gameId": 33031,
+  "setId": "zzz:discset:33000",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33032",
+  "gameId": 33032,
+  "setId": "zzz:discset:33000",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33033",
+  "gameId": 33033,
+  "setId": "zzz:discset:33000",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33034",
+  "gameId": 33034,
+  "setId": "zzz:discset:33000",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33035",
+  "gameId": 33035,
+  "setId": "zzz:discset:33000",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33036",
+  "gameId": 33036,
+  "setId": "zzz:discset:33000",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33041",
+  "gameId": 33041,
+  "setId": "zzz:discset:33000",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33042",
+  "gameId": 33042,
+  "setId": "zzz:discset:33000",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33043",
+  "gameId": 33043,
+  "setId": "zzz:discset:33000",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33044",
+  "gameId": 33044,
+  "setId": "zzz:discset:33000",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33045",
+  "gameId": 33045,
+  "setId": "zzz:discset:33000",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33046",
+  "gameId": 33046,
+  "setId": "zzz:discset:33000",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33121",
+  "gameId": 33121,
+  "setId": "zzz:discset:33100",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33122",
+  "gameId": 33122,
+  "setId": "zzz:discset:33100",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33123",
+  "gameId": 33123,
+  "setId": "zzz:discset:33100",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33124",
+  "gameId": 33124,
+  "setId": "zzz:discset:33100",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33125",
+  "gameId": 33125,
+  "setId": "zzz:discset:33100",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33126",
+  "gameId": 33126,
+  "setId": "zzz:discset:33100",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33131",
+  "gameId": 33131,
+  "setId": "zzz:discset:33100",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33132",
+  "gameId": 33132,
+  "setId": "zzz:discset:33100",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33133",
+  "gameId": 33133,
+  "setId": "zzz:discset:33100",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33134",
+  "gameId": 33134,
+  "setId": "zzz:discset:33100",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33135",
+  "gameId": 33135,
+  "setId": "zzz:discset:33100",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33136",
+  "gameId": 33136,
+  "setId": "zzz:discset:33100",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33141",
+  "gameId": 33141,
+  "setId": "zzz:discset:33100",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33142",
+  "gameId": 33142,
+  "setId": "zzz:discset:33100",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33143",
+  "gameId": 33143,
+  "setId": "zzz:discset:33100",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33144",
+  "gameId": 33144,
+  "setId": "zzz:discset:33100",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33145",
+  "gameId": 33145,
+  "setId": "zzz:discset:33100",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33146",
+  "gameId": 33146,
+  "setId": "zzz:discset:33100",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33221",
+  "gameId": 33221,
+  "setId": "zzz:discset:33200",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33222",
+  "gameId": 33222,
+  "setId": "zzz:discset:33200",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33223",
+  "gameId": 33223,
+  "setId": "zzz:discset:33200",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33224",
+  "gameId": 33224,
+  "setId": "zzz:discset:33200",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33225",
+  "gameId": 33225,
+  "setId": "zzz:discset:33200",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33226",
+  "gameId": 33226,
+  "setId": "zzz:discset:33200",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33231",
+  "gameId": 33231,
+  "setId": "zzz:discset:33200",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33232",
+  "gameId": 33232,
+  "setId": "zzz:discset:33200",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33233",
+  "gameId": 33233,
+  "setId": "zzz:discset:33200",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33234",
+  "gameId": 33234,
+  "setId": "zzz:discset:33200",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33235",
+  "gameId": 33235,
+  "setId": "zzz:discset:33200",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33236",
+  "gameId": 33236,
+  "setId": "zzz:discset:33200",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33241",
+  "gameId": 33241,
+  "setId": "zzz:discset:33200",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33242",
+  "gameId": 33242,
+  "setId": "zzz:discset:33200",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33243",
+  "gameId": 33243,
+  "setId": "zzz:discset:33200",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33244",
+  "gameId": 33244,
+  "setId": "zzz:discset:33200",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33245",
+  "gameId": 33245,
+  "setId": "zzz:discset:33200",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33246",
+  "gameId": 33246,
+  "setId": "zzz:discset:33200",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33321",
+  "gameId": 33321,
+  "setId": "zzz:discset:33300",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33322",
+  "gameId": 33322,
+  "setId": "zzz:discset:33300",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33323",
+  "gameId": 33323,
+  "setId": "zzz:discset:33300",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33324",
+  "gameId": 33324,
+  "setId": "zzz:discset:33300",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33325",
+  "gameId": 33325,
+  "setId": "zzz:discset:33300",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33326",
+  "gameId": 33326,
+  "setId": "zzz:discset:33300",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33331",
+  "gameId": 33331,
+  "setId": "zzz:discset:33300",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33332",
+  "gameId": 33332,
+  "setId": "zzz:discset:33300",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33333",
+  "gameId": 33333,
+  "setId": "zzz:discset:33300",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33334",
+  "gameId": 33334,
+  "setId": "zzz:discset:33300",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33335",
+  "gameId": 33335,
+  "setId": "zzz:discset:33300",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33336",
+  "gameId": 33336,
+  "setId": "zzz:discset:33300",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33341",
+  "gameId": 33341,
+  "setId": "zzz:discset:33300",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33342",
+  "gameId": 33342,
+  "setId": "zzz:discset:33300",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33343",
+  "gameId": 33343,
+  "setId": "zzz:discset:33300",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33344",
+  "gameId": 33344,
+  "setId": "zzz:discset:33300",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33345",
+  "gameId": 33345,
+  "setId": "zzz:discset:33300",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33346",
+  "gameId": 33346,
+  "setId": "zzz:discset:33300",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33421",
+  "gameId": 33421,
+  "setId": "zzz:discset:33400",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33422",
+  "gameId": 33422,
+  "setId": "zzz:discset:33400",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33423",
+  "gameId": 33423,
+  "setId": "zzz:discset:33400",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33424",
+  "gameId": 33424,
+  "setId": "zzz:discset:33400",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33425",
+  "gameId": 33425,
+  "setId": "zzz:discset:33400",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33426",
+  "gameId": 33426,
+  "setId": "zzz:discset:33400",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33431",
+  "gameId": 33431,
+  "setId": "zzz:discset:33400",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33432",
+  "gameId": 33432,
+  "setId": "zzz:discset:33400",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33433",
+  "gameId": 33433,
+  "setId": "zzz:discset:33400",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33434",
+  "gameId": 33434,
+  "setId": "zzz:discset:33400",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33435",
+  "gameId": 33435,
+  "setId": "zzz:discset:33400",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33436",
+  "gameId": 33436,
+  "setId": "zzz:discset:33400",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33441",
+  "gameId": 33441,
+  "setId": "zzz:discset:33400",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33442",
+  "gameId": 33442,
+  "setId": "zzz:discset:33400",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33443",
+  "gameId": 33443,
+  "setId": "zzz:discset:33400",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33444",
+  "gameId": 33444,
+  "setId": "zzz:discset:33400",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33445",
+  "gameId": 33445,
+  "setId": "zzz:discset:33400",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33446",
+  "gameId": 33446,
+  "setId": "zzz:discset:33400",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33521",
+  "gameId": 33521,
+  "setId": "zzz:discset:33500",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33522",
+  "gameId": 33522,
+  "setId": "zzz:discset:33500",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33523",
+  "gameId": 33523,
+  "setId": "zzz:discset:33500",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33524",
+  "gameId": 33524,
+  "setId": "zzz:discset:33500",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33525",
+  "gameId": 33525,
+  "setId": "zzz:discset:33500",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33526",
+  "gameId": 33526,
+  "setId": "zzz:discset:33500",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33531",
+  "gameId": 33531,
+  "setId": "zzz:discset:33500",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33532",
+  "gameId": 33532,
+  "setId": "zzz:discset:33500",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33533",
+  "gameId": 33533,
+  "setId": "zzz:discset:33500",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33534",
+  "gameId": 33534,
+  "setId": "zzz:discset:33500",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33535",
+  "gameId": 33535,
+  "setId": "zzz:discset:33500",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33536",
+  "gameId": 33536,
+  "setId": "zzz:discset:33500",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33541",
+  "gameId": 33541,
+  "setId": "zzz:discset:33500",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33542",
+  "gameId": 33542,
+  "setId": "zzz:discset:33500",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33543",
+  "gameId": 33543,
+  "setId": "zzz:discset:33500",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33544",
+  "gameId": 33544,
+  "setId": "zzz:discset:33500",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33545",
+  "gameId": 33545,
+  "setId": "zzz:discset:33500",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33546",
+  "gameId": 33546,
+  "setId": "zzz:discset:33500",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33621",
+  "gameId": 33621,
+  "setId": "zzz:discset:33600",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33622",
+  "gameId": 33622,
+  "setId": "zzz:discset:33600",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33623",
+  "gameId": 33623,
+  "setId": "zzz:discset:33600",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33624",
+  "gameId": 33624,
+  "setId": "zzz:discset:33600",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33625",
+  "gameId": 33625,
+  "setId": "zzz:discset:33600",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33626",
+  "gameId": 33626,
+  "setId": "zzz:discset:33600",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33631",
+  "gameId": 33631,
+  "setId": "zzz:discset:33600",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33632",
+  "gameId": 33632,
+  "setId": "zzz:discset:33600",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33633",
+  "gameId": 33633,
+  "setId": "zzz:discset:33600",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33634",
+  "gameId": 33634,
+  "setId": "zzz:discset:33600",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33635",
+  "gameId": 33635,
+  "setId": "zzz:discset:33600",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33636",
+  "gameId": 33636,
+  "setId": "zzz:discset:33600",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33641",
+  "gameId": 33641,
+  "setId": "zzz:discset:33600",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33642",
+  "gameId": 33642,
+  "setId": "zzz:discset:33600",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33643",
+  "gameId": 33643,
+  "setId": "zzz:discset:33600",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33644",
+  "gameId": 33644,
+  "setId": "zzz:discset:33600",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33645",
+  "gameId": 33645,
+  "setId": "zzz:discset:33600",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33646",
+  "gameId": 33646,
+  "setId": "zzz:discset:33600",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33721",
+  "gameId": 33721,
+  "setId": "zzz:discset:33700",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33722",
+  "gameId": 33722,
+  "setId": "zzz:discset:33700",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33723",
+  "gameId": 33723,
+  "setId": "zzz:discset:33700",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33724",
+  "gameId": 33724,
+  "setId": "zzz:discset:33700",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33725",
+  "gameId": 33725,
+  "setId": "zzz:discset:33700",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33726",
+  "gameId": 33726,
+  "setId": "zzz:discset:33700",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33731",
+  "gameId": 33731,
+  "setId": "zzz:discset:33700",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33732",
+  "gameId": 33732,
+  "setId": "zzz:discset:33700",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33733",
+  "gameId": 33733,
+  "setId": "zzz:discset:33700",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33734",
+  "gameId": 33734,
+  "setId": "zzz:discset:33700",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33735",
+  "gameId": 33735,
+  "setId": "zzz:discset:33700",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33736",
+  "gameId": 33736,
+  "setId": "zzz:discset:33700",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33741",
+  "gameId": 33741,
+  "setId": "zzz:discset:33700",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33742",
+  "gameId": 33742,
+  "setId": "zzz:discset:33700",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33743",
+  "gameId": 33743,
+  "setId": "zzz:discset:33700",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33744",
+  "gameId": 33744,
+  "setId": "zzz:discset:33700",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33745",
+  "gameId": 33745,
+  "setId": "zzz:discset:33700",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33746",
+  "gameId": 33746,
+  "setId": "zzz:discset:33700",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33821",
+  "gameId": 33821,
+  "setId": "zzz:discset:33800",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33822",
+  "gameId": 33822,
+  "setId": "zzz:discset:33800",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33823",
+  "gameId": 33823,
+  "setId": "zzz:discset:33800",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33824",
+  "gameId": 33824,
+  "setId": "zzz:discset:33800",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33825",
+  "gameId": 33825,
+  "setId": "zzz:discset:33800",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33826",
+  "gameId": 33826,
+  "setId": "zzz:discset:33800",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33831",
+  "gameId": 33831,
+  "setId": "zzz:discset:33800",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33832",
+  "gameId": 33832,
+  "setId": "zzz:discset:33800",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33833",
+  "gameId": 33833,
+  "setId": "zzz:discset:33800",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33834",
+  "gameId": 33834,
+  "setId": "zzz:discset:33800",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33835",
+  "gameId": 33835,
+  "setId": "zzz:discset:33800",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33836",
+  "gameId": 33836,
+  "setId": "zzz:discset:33800",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33841",
+  "gameId": 33841,
+  "setId": "zzz:discset:33800",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33842",
+  "gameId": 33842,
+  "setId": "zzz:discset:33800",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33843",
+  "gameId": 33843,
+  "setId": "zzz:discset:33800",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33844",
+  "gameId": 33844,
+  "setId": "zzz:discset:33800",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33845",
+  "gameId": 33845,
+  "setId": "zzz:discset:33800",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33846",
+  "gameId": 33846,
+  "setId": "zzz:discset:33800",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33921",
+  "gameId": 33921,
+  "setId": "zzz:discset:33900",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33922",
+  "gameId": 33922,
+  "setId": "zzz:discset:33900",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33923",
+  "gameId": 33923,
+  "setId": "zzz:discset:33900",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33924",
+  "gameId": 33924,
+  "setId": "zzz:discset:33900",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33925",
+  "gameId": 33925,
+  "setId": "zzz:discset:33900",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33926",
+  "gameId": 33926,
+  "setId": "zzz:discset:33900",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:33931",
+  "gameId": 33931,
+  "setId": "zzz:discset:33900",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33932",
+  "gameId": 33932,
+  "setId": "zzz:discset:33900",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33933",
+  "gameId": 33933,
+  "setId": "zzz:discset:33900",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33934",
+  "gameId": 33934,
+  "setId": "zzz:discset:33900",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33935",
+  "gameId": 33935,
+  "setId": "zzz:discset:33900",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33936",
+  "gameId": 33936,
+  "setId": "zzz:discset:33900",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:33941",
+  "gameId": 33941,
+  "setId": "zzz:discset:33900",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33942",
+  "gameId": 33942,
+  "setId": "zzz:discset:33900",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33943",
+  "gameId": 33943,
+  "setId": "zzz:discset:33900",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33944",
+  "gameId": 33944,
+  "setId": "zzz:discset:33900",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33945",
+  "gameId": 33945,
+  "setId": "zzz:discset:33900",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:33946",
+  "gameId": 33946,
+  "setId": "zzz:discset:33900",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34021",
+  "gameId": 34021,
+  "setId": "zzz:discset:34000",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34022",
+  "gameId": 34022,
+  "setId": "zzz:discset:34000",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34023",
+  "gameId": 34023,
+  "setId": "zzz:discset:34000",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34024",
+  "gameId": 34024,
+  "setId": "zzz:discset:34000",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34025",
+  "gameId": 34025,
+  "setId": "zzz:discset:34000",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34026",
+  "gameId": 34026,
+  "setId": "zzz:discset:34000",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34031",
+  "gameId": 34031,
+  "setId": "zzz:discset:34000",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34032",
+  "gameId": 34032,
+  "setId": "zzz:discset:34000",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34033",
+  "gameId": 34033,
+  "setId": "zzz:discset:34000",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34034",
+  "gameId": 34034,
+  "setId": "zzz:discset:34000",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34035",
+  "gameId": 34035,
+  "setId": "zzz:discset:34000",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34036",
+  "gameId": 34036,
+  "setId": "zzz:discset:34000",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34041",
+  "gameId": 34041,
+  "setId": "zzz:discset:34000",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34042",
+  "gameId": 34042,
+  "setId": "zzz:discset:34000",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34043",
+  "gameId": 34043,
+  "setId": "zzz:discset:34000",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34044",
+  "gameId": 34044,
+  "setId": "zzz:discset:34000",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34045",
+  "gameId": 34045,
+  "setId": "zzz:discset:34000",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34046",
+  "gameId": 34046,
+  "setId": "zzz:discset:34000",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34121",
+  "gameId": 34121,
+  "setId": "zzz:discset:34100",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34122",
+  "gameId": 34122,
+  "setId": "zzz:discset:34100",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34123",
+  "gameId": 34123,
+  "setId": "zzz:discset:34100",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34124",
+  "gameId": 34124,
+  "setId": "zzz:discset:34100",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34125",
+  "gameId": 34125,
+  "setId": "zzz:discset:34100",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34126",
+  "gameId": 34126,
+  "setId": "zzz:discset:34100",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34131",
+  "gameId": 34131,
+  "setId": "zzz:discset:34100",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34132",
+  "gameId": 34132,
+  "setId": "zzz:discset:34100",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34133",
+  "gameId": 34133,
+  "setId": "zzz:discset:34100",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34134",
+  "gameId": 34134,
+  "setId": "zzz:discset:34100",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34135",
+  "gameId": 34135,
+  "setId": "zzz:discset:34100",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34136",
+  "gameId": 34136,
+  "setId": "zzz:discset:34100",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34141",
+  "gameId": 34141,
+  "setId": "zzz:discset:34100",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34142",
+  "gameId": 34142,
+  "setId": "zzz:discset:34100",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34143",
+  "gameId": 34143,
+  "setId": "zzz:discset:34100",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34144",
+  "gameId": 34144,
+  "setId": "zzz:discset:34100",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34145",
+  "gameId": 34145,
+  "setId": "zzz:discset:34100",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34146",
+  "gameId": 34146,
+  "setId": "zzz:discset:34100",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34221",
+  "gameId": 34221,
+  "setId": "zzz:discset:34200",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34222",
+  "gameId": 34222,
+  "setId": "zzz:discset:34200",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34223",
+  "gameId": 34223,
+  "setId": "zzz:discset:34200",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34224",
+  "gameId": 34224,
+  "setId": "zzz:discset:34200",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34225",
+  "gameId": 34225,
+  "setId": "zzz:discset:34200",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34226",
+  "gameId": 34226,
+  "setId": "zzz:discset:34200",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34231",
+  "gameId": 34231,
+  "setId": "zzz:discset:34200",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34232",
+  "gameId": 34232,
+  "setId": "zzz:discset:34200",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34233",
+  "gameId": 34233,
+  "setId": "zzz:discset:34200",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34234",
+  "gameId": 34234,
+  "setId": "zzz:discset:34200",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34235",
+  "gameId": 34235,
+  "setId": "zzz:discset:34200",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34236",
+  "gameId": 34236,
+  "setId": "zzz:discset:34200",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34241",
+  "gameId": 34241,
+  "setId": "zzz:discset:34200",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34242",
+  "gameId": 34242,
+  "setId": "zzz:discset:34200",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34243",
+  "gameId": 34243,
+  "setId": "zzz:discset:34200",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34244",
+  "gameId": 34244,
+  "setId": "zzz:discset:34200",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34245",
+  "gameId": 34245,
+  "setId": "zzz:discset:34200",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34246",
+  "gameId": 34246,
+  "setId": "zzz:discset:34200",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34321",
+  "gameId": 34321,
+  "setId": "zzz:discset:34300",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34322",
+  "gameId": 34322,
+  "setId": "zzz:discset:34300",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34323",
+  "gameId": 34323,
+  "setId": "zzz:discset:34300",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34324",
+  "gameId": 34324,
+  "setId": "zzz:discset:34300",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34325",
+  "gameId": 34325,
+  "setId": "zzz:discset:34300",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34326",
+  "gameId": 34326,
+  "setId": "zzz:discset:34300",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34331",
+  "gameId": 34331,
+  "setId": "zzz:discset:34300",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34332",
+  "gameId": 34332,
+  "setId": "zzz:discset:34300",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34333",
+  "gameId": 34333,
+  "setId": "zzz:discset:34300",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34334",
+  "gameId": 34334,
+  "setId": "zzz:discset:34300",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34335",
+  "gameId": 34335,
+  "setId": "zzz:discset:34300",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34336",
+  "gameId": 34336,
+  "setId": "zzz:discset:34300",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34341",
+  "gameId": 34341,
+  "setId": "zzz:discset:34300",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34342",
+  "gameId": 34342,
+  "setId": "zzz:discset:34300",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34343",
+  "gameId": 34343,
+  "setId": "zzz:discset:34300",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34344",
+  "gameId": 34344,
+  "setId": "zzz:discset:34300",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34345",
+  "gameId": 34345,
+  "setId": "zzz:discset:34300",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34346",
+  "gameId": 34346,
+  "setId": "zzz:discset:34300",
+  "slot": 6,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34421",
+  "gameId": 34421,
+  "setId": "zzz:discset:34400",
+  "slot": 1,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34422",
+  "gameId": 34422,
+  "setId": "zzz:discset:34400",
+  "slot": 2,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34423",
+  "gameId": 34423,
+  "setId": "zzz:discset:34400",
+  "slot": 3,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34424",
+  "gameId": 34424,
+  "setId": "zzz:discset:34400",
+  "slot": 4,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34425",
+  "gameId": 34425,
+  "setId": "zzz:discset:34400",
+  "slot": 5,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34426",
+  "gameId": 34426,
+  "setId": "zzz:discset:34400",
+  "slot": 6,
+  "rarity": 2
+ },
+ {
+  "id": "zzz:discitem:34431",
+  "gameId": 34431,
+  "setId": "zzz:discset:34400",
+  "slot": 1,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34432",
+  "gameId": 34432,
+  "setId": "zzz:discset:34400",
+  "slot": 2,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34433",
+  "gameId": 34433,
+  "setId": "zzz:discset:34400",
+  "slot": 3,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34434",
+  "gameId": 34434,
+  "setId": "zzz:discset:34400",
+  "slot": 4,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34435",
+  "gameId": 34435,
+  "setId": "zzz:discset:34400",
+  "slot": 5,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34436",
+  "gameId": 34436,
+  "setId": "zzz:discset:34400",
+  "slot": 6,
+  "rarity": 3
+ },
+ {
+  "id": "zzz:discitem:34441",
+  "gameId": 34441,
+  "setId": "zzz:discset:34400",
+  "slot": 1,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34442",
+  "gameId": 34442,
+  "setId": "zzz:discset:34400",
+  "slot": 2,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34443",
+  "gameId": 34443,
+  "setId": "zzz:discset:34400",
+  "slot": 3,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34444",
+  "gameId": 34444,
+  "setId": "zzz:discset:34400",
+  "slot": 4,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34445",
+  "gameId": 34445,
+  "setId": "zzz:discset:34400",
+  "slot": 5,
+  "rarity": 4
+ },
+ {
+  "id": "zzz:discitem:34446",
+  "gameId": 34446,
+  "setId": "zzz:discset:34400",
+  "slot": 6,
+  "rarity": 4
+ }
+]

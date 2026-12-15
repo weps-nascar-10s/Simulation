@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-15T04:04:20.268Z",
+  "dataset_version": "0.3.0+3.5.1",
+  "game_version": "3.5.1",
+  "counts": {
+    "characters": 65,
+    "engines": 109,
+    "discSets": 32,
+    "discItems": 576,
+    "enemies": 283,
+    "skills": 1865,
+    "skillMoves": 793,
+    "skillHits": 1215,
+    "coreLevels": 455,
+    "enginePassives": 109,
+    "engineAutoEffects": 37,
+    "assaultSeasons": 53,
+    "assaultScoreBars": 29
+  },
+  "assault": {
+    "seasons": 53,
+    "scoreBars": 29
+  },
+  "skills": {
+    "moves": 793,
+    "hits": 1215
+  },
+  "issue_counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 3
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "code": "no_effect_data",
+      "message": "No structured effect records are populated yet"
+    },
+    {
+      "severity": "info",
+      "code": "skill_moves",
+      "message": "Skill moves: 793 damage moves across 65 characters"
+    },
+    {
+      "severity": "info",
+      "code": "assault_empty_future_seasons",
+      "message": "Seasons without boss HP in the source: 54, 55, 56, 57, 58, 59, 60"
+    }
+  ]
+}
