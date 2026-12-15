@@ -49,6 +49,10 @@ export interface CharacterSkillMove {
   growthPercent: number;
   /** Highest supported skill level: 12 base + 4 from Mindscape Cinema. */
   maxLevel: number;
+  /** ZSim measured animation length in ticks (60 ticks ~= 1 second), when available. */
+  durationTicks?: number | null;
+  /** ZSim measured animation length in seconds, when available. */
+  durationSec?: number | null;
 }
 
 export interface CharacterCoreLevel {

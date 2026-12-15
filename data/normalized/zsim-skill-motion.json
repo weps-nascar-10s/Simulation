@@ -1,0 +1,5586 @@
+[
+  {
+    "gameId": 1241,
+    "skillTag": "1241_NA_1",
+    "damageRatio": 0.431,
+    "ticks": 29,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_NA_2",
+    "damageRatio": 1.264,
+    "ticks": 59,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_NA_3",
+    "damageRatio": 1.373,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_NA_4",
+    "damageRatio": 1.51,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_NA_5",
+    "damageRatio": 1.622,
+    "ticks": 55,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1",
+    "damageRatio": 0.537,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1_α",
+    "damageRatio": 0.537,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1_β",
+    "damageRatio": 0.537,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_2",
+    "damageRatio": 0.537,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_3",
+    "damageRatio": 0.5363,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_4",
+    "damageRatio": 0.5363,
+    "ticks": 15,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_5",
+    "damageRatio": 0.5363,
+    "ticks": 43,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1_A",
+    "damageRatio": 1.359,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1_A_α",
+    "damageRatio": 1.359,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_1_A_β",
+    "damageRatio": 1.359,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_2_A",
+    "damageRatio": 1.359,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_3_A",
+    "damageRatio": 1.359,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_4_A",
+    "damageRatio": 1.359,
+    "ticks": 15,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SNA_5_A",
+    "damageRatio": 1.359,
+    "ticks": 43,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E",
+    "damageRatio": 0.184,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E_A",
+    "damageRatio": 0.184,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E_B",
+    "damageRatio": 0.184,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E_C",
+    "damageRatio": 0.184,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E_EX",
+    "damageRatio": 5.874,
+    "ticks": 86,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_E_EX_A",
+    "damageRatio": 5.874,
+    "ticks": 91,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_QTE",
+    "damageRatio": 5.875,
+    "ticks": 91,
+    "swapCancelTicks": 55,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_QTE_PRE",
+    "damageRatio": 4.077,
+    "ticks": 55,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_RA_F",
+    "damageRatio": 0.551,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_RA_B",
+    "damageRatio": 0.551,
+    "ticks": 53,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_RA_S",
+    "damageRatio": 0.551,
+    "ticks": 31,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SRA_F",
+    "damageRatio": 0.537,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SRA_B",
+    "damageRatio": 0.537,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SRA_S",
+    "damageRatio": 0.537,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1241,
+    "skillTag": "1241_SRA_S_ET",
+    "damageRatio": 1.359,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_NA_1",
+    "damageRatio": 0.312,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_NA_2",
+    "damageRatio": 0.337,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_NA_3",
+    "damageRatio": 1.136,
+    "ticks": 54,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_NA_4",
+    "damageRatio": 2.391,
+    "ticks": 94,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_SNA_4",
+    "damageRatio": 3.286,
+    "ticks": 70,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_E",
+    "damageRatio": 0.934,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_E_EX",
+    "damageRatio": 5.83,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_E_EX_A",
+    "damageRatio": 5.83,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_E_A",
+    "damageRatio": 0.934,
+    "ticks": 48,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_QTE",
+    "damageRatio": 5.424,
+    "ticks": 97,
+    "swapCancelTicks": 97,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_RA",
+    "damageRatio": 0.567,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_CA",
+    "damageRatio": 1.802,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1011,
+    "skillTag": "1011_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_NA_1",
+    "damageRatio": 0.292,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_1",
+    "damageRatio": 0.371,
+    "ticks": 29,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_NA_2",
+    "damageRatio": 0.349,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_2",
+    "damageRatio": 0.564,
+    "ticks": 17,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_NA_3",
+    "damageRatio": 0.584,
+    "ticks": 31,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_3",
+    "damageRatio": 0.995,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_NA_4",
+    "damageRatio": 1.52,
+    "ticks": 67,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_4",
+    "damageRatio": 2.109,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_NA_5",
+    "damageRatio": 1.807,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_5_NFC",
+    "damageRatio": 2.776,
+    "ticks": 77,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_SNA_5_FC",
+    "damageRatio": 3.557,
+    "ticks": 109,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_E",
+    "damageRatio": 5.343,
+    "ticks": 63,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_E_A",
+    "damageRatio": 7.895,
+    "ticks": 87,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_E_EX",
+    "damageRatio": 0.473,
+    "ticks": 103,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_E_EX_A",
+    "damageRatio": 0.473,
+    "ticks": 163,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_RA",
+    "damageRatio": 0.473,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_QTE",
+    "damageRatio": 6.378,
+    "ticks": 127,
+    "swapCancelTicks": 127,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1141,
+    "skillTag": "1141_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_NA_1",
+    "damageRatio": 0.636,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_NA_2",
+    "damageRatio": 0.792,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_NA_3",
+    "damageRatio": 1.261,
+    "ticks": 57,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_NA_4",
+    "damageRatio": 3.174,
+    "ticks": 108,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_SNA_1",
+    "damageRatio": 1.608,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_SNA_2",
+    "damageRatio": 4.049,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_SNA_1_A",
+    "damageRatio": 1.608,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_SNA_2_A",
+    "damageRatio": 5.013,
+    "ticks": 98,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_E_1",
+    "damageRatio": 0.519,
+    "ticks": 59,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_E_2",
+    "damageRatio": 0.778,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_E_EX_1",
+    "damageRatio": 1.523,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_E_EX_2",
+    "damageRatio": 6.06,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_E_EX_A",
+    "damageRatio": 6.666,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_RA",
+    "damageRatio": 0.561,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_CA",
+    "damageRatio": 3.439,
+    "ticks": 83,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_QTE",
+    "damageRatio": 6.36,
+    "ticks": 119,
+    "swapCancelTicks": 119,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1101,
+    "skillTag": "1101_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_NA_1",
+    "damageRatio": 0.488,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_NA_2",
+    "damageRatio": 1.111,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_NA_3_FC",
+    "damageRatio": 2.973,
+    "ticks": 104,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_SNA_1",
+    "damageRatio": 0.996,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_SNA_2",
+    "damageRatio": 1.84,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_SNA_3_FC",
+    "damageRatio": 4.962,
+    "ticks": 113,
+    "swapCancelTicks": 0,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_RA_NFC",
+    "damageRatio": 1.276,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_RA_FC",
+    "damageRatio": 1.582,
+    "ticks": 121,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_E",
+    "damageRatio": 0.505,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_E_EX",
+    "damageRatio": 3.772,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_E_EX_A",
+    "damageRatio": 5.533,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_RA",
+    "damageRatio": 0.77,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_RA_A",
+    "damageRatio": 1.457,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_CA",
+    "damageRatio": 1.526,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_QTE",
+    "damageRatio": 7.946,
+    "ticks": 211,
+    "swapCancelTicks": 211,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1191,
+    "skillTag": "1191_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_NA_1",
+    "damageRatio": 0.344,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_SNA_1",
+    "damageRatio": 0.551,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_NA_2",
+    "damageRatio": 0.412,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_SNA_2",
+    "damageRatio": 0.572,
+    "ticks": 22,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_NA_3",
+    "damageRatio": 1.028,
+    "ticks": 48,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_SNA_3",
+    "damageRatio": 1.32,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_NA_4",
+    "damageRatio": 2.134,
+    "ticks": 77,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_SNA_4",
+    "damageRatio": 3.407,
+    "ticks": 87,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_E",
+    "damageRatio": 0.526,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_E_EX",
+    "damageRatio": 6.75,
+    "ticks": 102,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_RA",
+    "damageRatio": 0.683,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_SRA",
+    "damageRatio": 0.788,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_CA",
+    "damageRatio": 2.62,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_QTE",
+    "damageRatio": 6.325,
+    "ticks": 131,
+    "swapCancelTicks": 131,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1041,
+    "skillTag": "1041_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_NA_1",
+    "damageRatio": 0.662,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_NA_2",
+    "damageRatio": 2.163,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_NA_3",
+    "damageRatio": 2.931,
+    "ticks": 120,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_SNA_1",
+    "damageRatio": 0.766,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_SNA_2",
+    "damageRatio": 2.285,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_SNA_3",
+    "damageRatio": 5.114,
+    "ticks": 138,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_1",
+    "damageRatio": 0.284,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_2",
+    "damageRatio": 1.001,
+    "ticks": 58,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_A",
+    "damageRatio": 2.501,
+    "ticks": 160,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_C",
+    "damageRatio": 2.45,
+    "ticks": 148,
+    "swapCancelTicks": 0,
+    "hitTimes": "11"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_EX_1",
+    "damageRatio": 1.312,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_EX_2",
+    "damageRatio": 1.312,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_E_EX_3",
+    "damageRatio": 1.001,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_RA",
+    "damageRatio": 0.767,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_SRA",
+    "damageRatio": 1.315,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_CA",
+    "damageRatio": 2.473,
+    "ticks": 48,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_QTE",
+    "damageRatio": 7.458,
+    "ticks": 256,
+    "swapCancelTicks": 256,
+    "hitTimes": "18"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1131,
+    "skillTag": "1131_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_NA_1",
+    "damageRatio": 0.82,
+    "ticks": 51,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_NA_2",
+    "damageRatio": 0.766,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_NA_3",
+    "damageRatio": 1.792,
+    "ticks": 75,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_NA_4",
+    "damageRatio": 2.334,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_NA_5",
+    "damageRatio": 4.212,
+    "ticks": 103,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_E_FC",
+    "damageRatio": 0.25,
+    "ticks": 139,
+    "swapCancelTicks": 0,
+    "hitTimes": "12"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_E_EX_FC",
+    "damageRatio": 3.451,
+    "ticks": 262,
+    "swapCancelTicks": 0,
+    "hitTimes": "42"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_RA",
+    "damageRatio": 0.967,
+    "ticks": 86,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_CA",
+    "damageRatio": 1.356,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_QTE",
+    "damageRatio": 6.873,
+    "ticks": 155,
+    "swapCancelTicks": 155,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1061,
+    "skillTag": "1061_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_NA_1",
+    "damageRatio": 0.552,
+    "ticks": 23,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_NA_2",
+    "damageRatio": 0.626,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_NA_3",
+    "damageRatio": 0.727,
+    "ticks": 29,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_NA_4",
+    "damageRatio": 1.702,
+    "ticks": 55,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_NA_5",
+    "damageRatio": 1.236,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_SNA",
+    "damageRatio": 0.718,
+    "ticks": 36,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_E",
+    "damageRatio": 0.473,
+    "ticks": 75,
+    "swapCancelTicks": 116,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_E_EX",
+    "damageRatio": 5.397,
+    "ticks": 116,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_RA",
+    "damageRatio": 0.351,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_CA",
+    "damageRatio": 2.279,
+    "ticks": 74,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_QTE",
+    "damageRatio": 5.362,
+    "ticks": 111,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1021,
+    "skillTag": "1021_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_NA_1",
+    "damageRatio": 0.659,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_NA_2",
+    "damageRatio": 1.89,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_NA_3",
+    "damageRatio": 3.483,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_1",
+    "damageRatio": 0.417,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_2",
+    "damageRatio": 2.334,
+    "ticks": 51,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_EX_1",
+    "damageRatio": 4.385,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_EX_2",
+    "damageRatio": 4.385,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_EX_A_1",
+    "damageRatio": 5.005,
+    "ticks": 77,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_E_EX_A_2",
+    "damageRatio": 5.512,
+    "ticks": 117,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_RA",
+    "damageRatio": 1.384,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_CA",
+    "damageRatio": 2.257,
+    "ticks": 59,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_QTE",
+    "damageRatio": 6.273,
+    "ticks": 128,
+    "swapCancelTicks": 128,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1121,
+    "skillTag": "1121_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_NA_1",
+    "damageRatio": 0.44,
+    "ticks": 38,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_NA_2",
+    "damageRatio": 1.114,
+    "ticks": 39,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_NA_3",
+    "damageRatio": 1.171,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_NA_4",
+    "damageRatio": 1.839,
+    "ticks": 136,
+    "swapCancelTicks": 0,
+    "hitTimes": "24"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_SNA_1",
+    "damageRatio": 3.151,
+    "ticks": 136,
+    "swapCancelTicks": 0,
+    "hitTimes": "20"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_E",
+    "damageRatio": 0.613,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_E_EX",
+    "damageRatio": 5.46,
+    "ticks": 81,
+    "swapCancelTicks": 0,
+    "hitTimes": "15"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_QTE",
+    "damageRatio": 10.13,
+    "ticks": 93,
+    "swapCancelTicks": 93,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_RA",
+    "damageRatio": 1.05,
+    "ticks": 65,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1211,
+    "skillTag": "1211_CA",
+    "damageRatio": 2.276,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_NA_1",
+    "damageRatio": 0.551,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_NA_2",
+    "damageRatio": 0.597,
+    "ticks": 24,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_NA_3",
+    "damageRatio": 1.248,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_NA_4",
+    "damageRatio": 1.863,
+    "ticks": 59,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_SNA_1",
+    "damageRatio": 0.403,
+    "ticks": 23,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_E",
+    "damageRatio": 0.421,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_E_EX",
+    "damageRatio": 1.669,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_R+E",
+    "damageRatio": 0.421,
+    "ticks": 14,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_Q",
+    "damageRatio": 14.788,
+    "ticks": 83,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_RA",
+    "damageRatio": 0.333,
+    "ticks": 18,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1181,
+    "skillTag": "1181_CA",
+    "damageRatio": 1.642,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_NA_1",
+    "damageRatio": 0.678,
+    "ticks": 43,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_NA_2",
+    "damageRatio": 0.923,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_NA_3",
+    "damageRatio": 1.098,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_NA_4",
+    "damageRatio": 2.291,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_NA_1_A",
+    "damageRatio": 0.678,
+    "ticks": 43,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_SNA_1",
+    "damageRatio": 2.409,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_SNA_2_FC",
+    "damageRatio": 4.692,
+    "ticks": 100,
+    "swapCancelTicks": 0,
+    "hitTimes": "28"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_SNA_3_NFC",
+    "damageRatio": 4.569,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_SNA_3_FC",
+    "damageRatio": 4.569,
+    "ticks": 120,
+    "swapCancelTicks": 0,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_RA",
+    "damageRatio": 1.951,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_SRA",
+    "damageRatio": 2.409,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_CA_1",
+    "damageRatio": 1.356,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_CA_2",
+    "damageRatio": 1.356,
+    "ticks": 86,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_SCA",
+    "damageRatio": 4.654,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "20"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_QTE",
+    "damageRatio": 6.407,
+    "ticks": 138,
+    "swapCancelTicks": 138,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_E",
+    "damageRatio": 0.442,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_E_EX",
+    "damageRatio": 1.951,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1111,
+    "skillTag": "1111_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_NA_1",
+    "damageRatio": 0.68,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_NA_2",
+    "damageRatio": 0.076,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_NA_3",
+    "damageRatio": 0.618,
+    "ticks": 53,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_NA_4",
+    "damageRatio": 0.127,
+    "ticks": 11,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_NA_5",
+    "damageRatio": 0.495,
+    "ticks": 26,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_E_1",
+    "damageRatio": 0.242,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_E_2",
+    "damageRatio": 0.517,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_E_3",
+    "damageRatio": 0.501,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_E_EX",
+    "damageRatio": 5.438,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_QTE",
+    "damageRatio": 7.352,
+    "ticks": 128,
+    "swapCancelTicks": 128,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_QTE_PRE",
+    "damageRatio": 7.352,
+    "ticks": 67,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_RA_F",
+    "damageRatio": 0.39,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_RA_B",
+    "damageRatio": 0.63,
+    "ticks": 26,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1081,
+    "skillTag": "1081_CA",
+    "damageRatio": 2.214,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Light_parry_Aid",
+    "damageRatio": 0.934,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Heavy_parry_Aid",
+    "damageRatio": 0.934,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Chain_parry_Aid",
+    "damageRatio": 0.934,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Light_parry_Aid",
+    "damageRatio": 0.312,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Heavy_parry_Aid",
+    "damageRatio": 0.312,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_Chain_parry_Aid",
+    "damageRatio": 0.312,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_NA_1",
+    "damageRatio": 0.59,
+    "ticks": 39,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_NA_2",
+    "damageRatio": 0.788,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_NA_3",
+    "damageRatio": 1.501,
+    "ticks": 81,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_NA_4",
+    "damageRatio": 3.206,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_E",
+    "damageRatio": 0.934,
+    "ticks": 83,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_E_FC",
+    "damageRatio": 2.35,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_E_EX",
+    "damageRatio": 6.129,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_E_EX_A",
+    "damageRatio": 0.9355,
+    "ticks": 63,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_RA",
+    "damageRatio": 0.901,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_CA",
+    "damageRatio": 2.69,
+    "ticks": 101,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1281,
+    "skillTag": "1281_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_1",
+    "damageRatio": 0.472,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_1_A",
+    "damageRatio": 1.103,
+    "ticks": 58,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_2",
+    "damageRatio": 1.221,
+    "ticks": 51,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_Switch",
+    "damageRatio": 0,
+    "ticks": 9,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_3_NFC",
+    "damageRatio": 0.176,
+    "ticks": 16,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_3_FC",
+    "damageRatio": 2.816,
+    "ticks": 260,
+    "swapCancelTicks": 0,
+    "hitTimes": "64"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_NA_4",
+    "damageRatio": 2.344,
+    "ticks": 128,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_SNA",
+    "damageRatio": 0.856,
+    "ticks": 48,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_SNA_1",
+    "damageRatio": 0.8974,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_SNA_2",
+    "damageRatio": 3.944,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_E",
+    "damageRatio": 0.624,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_E_EX_NFC",
+    "damageRatio": 0.495,
+    "ticks": 98,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_E_EX_FC",
+    "damageRatio": 0.495,
+    "ticks": 110,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_RA",
+    "damageRatio": 0.495,
+    "ticks": 23,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_CA",
+    "damageRatio": 2.84,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_QTE",
+    "damageRatio": 6.479,
+    "ticks": 120,
+    "swapCancelTicks": 120,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_Q",
+    "damageRatio": 16.707,
+    "ticks": 90,
+    "swapCancelTicks": 90,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1251,
+    "skillTag": "1251_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_1",
+    "damageRatio": 0.361,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_2",
+    "damageRatio": 0.623,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_3",
+    "damageRatio": 0.835,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_4",
+    "damageRatio": 1.634,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_5",
+    "damageRatio": 0.988,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_NA_6",
+    "damageRatio": 2.913,
+    "ticks": 86,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_SNA_1",
+    "damageRatio": 3.008,
+    "ticks": 150,
+    "swapCancelTicks": 0,
+    "hitTimes": "17"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_SNA_2",
+    "damageRatio": 1.613,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_E",
+    "damageRatio": 0.578,
+    "ticks": 74,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_E_EX",
+    "damageRatio": 5.747,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_RA_1",
+    "damageRatio": 0.715,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_RA_2",
+    "damageRatio": 0.715,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_RA",
+    "damageRatio": 1.045,
+    "ticks": 54,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_CA_1",
+    "damageRatio": 3.412,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_CA_2",
+    "damageRatio": 3.412,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_CA",
+    "damageRatio": 3.87,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_QTE",
+    "damageRatio": 6.326,
+    "ticks": 62,
+    "swapCancelTicks": 62,
+    "hitTimes": "15"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_Q",
+    "damageRatio": 14.706,
+    "ticks": 90,
+    "swapCancelTicks": 90,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1261,
+    "skillTag": "1261_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1271,
+    "skillTag": "1271_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1271,
+    "skillTag": "1271_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1271,
+    "skillTag": "1271_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_1",
+    "damageRatio": 0.472,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_2",
+    "damageRatio": 0.409,
+    "ticks": 15,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_3",
+    "damageRatio": 1.483,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_Switch",
+    "damageRatio": 1.184,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_4",
+    "damageRatio": 0.788,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_5",
+    "damageRatio": 1.986,
+    "ticks": 77,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_NA_6",
+    "damageRatio": 3.999,
+    "ticks": 132,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_SNA",
+    "damageRatio": 1.263,
+    "ticks": 57,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_E",
+    "damageRatio": 0.533,
+    "ticks": 31,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_E_B",
+    "damageRatio": 0.588,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_E_EX",
+    "damageRatio": 3.872,
+    "ticks": 75,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_E_EX_B",
+    "damageRatio": 4.257,
+    "ticks": 75,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_RA",
+    "damageRatio": 0.623,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_CA",
+    "damageRatio": 1.935,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_QTE",
+    "damageRatio": 6.388,
+    "ticks": 66,
+    "swapCancelTicks": 66,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_Q",
+    "damageRatio": 20.123,
+    "ticks": 90,
+    "swapCancelTicks": 90,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1071,
+    "skillTag": "1071_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_NA_1",
+    "damageRatio": 0.448,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_NA_2",
+    "damageRatio": 0.435,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_NA_3",
+    "damageRatio": 0.717,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_NA_4",
+    "damageRatio": 0.666,
+    "ticks": 38,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_NA_5",
+    "damageRatio": 0.963,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_SNA_1",
+    "damageRatio": 1.254,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_SNA_2",
+    "damageRatio": 2.328,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E",
+    "damageRatio": 0.578,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E_FC",
+    "damageRatio": 0.624,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E_EX_1",
+    "damageRatio": 5.438,
+    "ticks": 120,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E_EX_2",
+    "damageRatio": 0.967,
+    "ticks": 54,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E_EX_A_1",
+    "damageRatio": 9.581,
+    "ticks": 120,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_E_EX_A_2",
+    "damageRatio": 2.871,
+    "ticks": 86,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_RA",
+    "damageRatio": 0.679,
+    "ticks": 39,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_CA",
+    "damageRatio": 2.197,
+    "ticks": 58,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_QTE",
+    "damageRatio": 6.809,
+    "ticks": 106,
+    "swapCancelTicks": 106,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_Q",
+    "damageRatio": 20.122,
+    "ticks": 90,
+    "swapCancelTicks": 90,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1171,
+    "skillTag": "1171_Assault_Aid",
+    "damageRatio": 3.276,
+    "ticks": 134,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_NA_1",
+    "damageRatio": 0.566,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_NA_2",
+    "damageRatio": 0.997,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_NA_3",
+    "damageRatio": 1.131,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_NA_4",
+    "damageRatio": 1.266,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_NA_5",
+    "damageRatio": 2.369,
+    "ticks": 98,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_SNA_1",
+    "damageRatio": 1.131,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_SNA_2",
+    "damageRatio": 1.292,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_SNA_3",
+    "damageRatio": 0.728,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_SNA_4",
+    "damageRatio": 1.077,
+    "ticks": 34,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_SNA_5",
+    "damageRatio": 2.718,
+    "ticks": 104,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_E",
+    "damageRatio": 1.174,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_E_A",
+    "damageRatio": 1.174,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 0,
+    "skillTag": "0_E_EX",
+    "damageRatio": 1.638,
+    "ticks": 118,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_E_EX_1",
+    "damageRatio": 1.638,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_E_EX_2",
+    "damageRatio": 3.778,
+    "ticks": 78,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_RA",
+    "damageRatio": 0.504,
+    "ticks": 55,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_CA",
+    "damageRatio": 2.316,
+    "ticks": 51,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_QTE",
+    "damageRatio": 5.931,
+    "ticks": 66,
+    "swapCancelTicks": 66,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_Q",
+    "damageRatio": 15.118,
+    "ticks": 90,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_BH_Aid",
+    "damageRatio": 0.936,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1221,
+    "skillTag": "1221_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_1",
+    "damageRatio": 0.392,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_2",
+    "damageRatio": 0.48,
+    "ticks": 29,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_3",
+    "damageRatio": 0.553,
+    "ticks": 25,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_SNA_1",
+    "damageRatio": 0.869,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_SNA_2",
+    "damageRatio": 0.477,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_SNA_3",
+    "damageRatio": 0.581,
+    "ticks": 58,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_SNA_4",
+    "damageRatio": 0.328,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_SNA_5",
+    "damageRatio": 0.89,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_4",
+    "damageRatio": 0.789,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_SH",
+    "damageRatio": 1.636,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_CoH",
+    "damageRatio": 1.229,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "18"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_EndH",
+    "damageRatio": 1.046,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_EnEndH_EX",
+    "damageRatio": 4.354,
+    "ticks": 52,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_SH_EX",
+    "damageRatio": 1.772,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_CoH_EX",
+    "damageRatio": 3.643,
+    "ticks": 136,
+    "swapCancelTicks": 0,
+    "hitTimes": "24"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_NA_5_EndH_EX",
+    "damageRatio": 1.197,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_E",
+    "damageRatio": 0.363,
+    "ticks": 38,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_E_EX_1",
+    "damageRatio": 4.863,
+    "ticks": 52,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_E_EX_2",
+    "damageRatio": 2.927,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_RA",
+    "damageRatio": 0.899,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_CA",
+    "damageRatio": 1.863,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_QTE",
+    "damageRatio": 7.121,
+    "ticks": 67,
+    "swapCancelTicks": 67,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_Q",
+    "damageRatio": 15.08,
+    "ticks": 4,
+    "swapCancelTicks": 4,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_BH_Aid",
+    "damageRatio": 0.697,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1161,
+    "skillTag": "1161_Assault_Aid",
+    "damageRatio": 2.198,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_NA_1",
+    "damageRatio": 0.269,
+    "ticks": 24,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_NA_2",
+    "damageRatio": 0.296,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_NA_3",
+    "damageRatio": 0.628,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_NA_4",
+    "damageRatio": 0.965,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_NA_5",
+    "damageRatio": 1.29,
+    "ticks": 58,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_E",
+    "damageRatio": 0.358,
+    "ticks": 45,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_E_EX_A_1",
+    "damageRatio": 1.574,
+    "ticks": 31,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_E_EX_B_1",
+    "damageRatio": 2.36,
+    "ticks": 36,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_E_EX_A_2",
+    "damageRatio": 1.933,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_E_EX_B_2",
+    "damageRatio": 2.899,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_RA",
+    "damageRatio": 0.258,
+    "ticks": 13,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_CA",
+    "damageRatio": 2.459,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_QTE_A",
+    "damageRatio": 1.884,
+    "ticks": 38,
+    "swapCancelTicks": 38,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_QTE_B",
+    "damageRatio": 1.884,
+    "ticks": 38,
+    "swapCancelTicks": 38,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_QTE_C",
+    "damageRatio": 2.512,
+    "ticks": 38,
+    "swapCancelTicks": 38,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_Q",
+    "damageRatio": 23.88,
+    "ticks": 205,
+    "swapCancelTicks": 205,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_BH_Aid",
+    "damageRatio": 1.045,
+    "ticks": 64,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_Assault_Aid",
+    "damageRatio": 3.378,
+    "ticks": 81,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_SNA_1",
+    "damageRatio": 4.547,
+    "ticks": 61,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_SNA_2",
+    "damageRatio": 8.581,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1091,
+    "skillTag": "1091_SNA_3",
+    "damageRatio": 21.411,
+    "ticks": 209,
+    "swapCancelTicks": 0,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1201,
+    "skillTag": "1201_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1201,
+    "skillTag": "1201_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1201,
+    "skillTag": "1201_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_NA_1",
+    "damageRatio": 0.566,
+    "ticks": 39,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_NA_2",
+    "damageRatio": 0.778,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_NA_3",
+    "damageRatio": 2.115,
+    "ticks": 81,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_NA_3_ALT",
+    "damageRatio": 1.889,
+    "ticks": 96,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_NA_4",
+    "damageRatio": 2.726,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_E_A",
+    "damageRatio": 0.617,
+    "ticks": 83,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_E_B",
+    "damageRatio": 0.692,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_E_EX_A",
+    "damageRatio": 5.084,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_E_EX_B",
+    "damageRatio": 5.364,
+    "ticks": 91,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_RA",
+    "damageRatio": 0.784,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_CA",
+    "damageRatio": 3.08,
+    "ticks": 101,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_QTE",
+    "damageRatio": 4.924,
+    "ticks": 67,
+    "swapCancelTicks": 67,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_Q",
+    "damageRatio": 17.186,
+    "ticks": 90,
+    "swapCancelTicks": 90,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_BH_Aid",
+    "damageRatio": 1.6,
+    "ticks": 101,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_CoAttack_1",
+    "damageRatio": 0.925,
+    "ticks": 205,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_CoAttack_2",
+    "damageRatio": 1.275,
+    "ticks": 180,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_CoAttack_3",
+    "damageRatio": 1.75,
+    "ticks": 220,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1151,
+    "skillTag": "1151_CoAttack",
+    "damageRatio": 2.5,
+    "ticks": 190,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_E_A",
+    "damageRatio": 0.55,
+    "ticks": 85,
+    "swapCancelTicks": 56,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_E_EX_A",
+    "damageRatio": 0.46,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_E_EX_A_FREE",
+    "damageRatio": 0.46,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_E_EX_B",
+    "damageRatio": 0.24,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_E_EX_C",
+    "damageRatio": 0.72,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_QTE",
+    "damageRatio": 6.718,
+    "ticks": 113,
+    "swapCancelTicks": 113,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1311,
+    "skillTag": "1311_Q",
+    "damageRatio": 19.598,
+    "ticks": 116,
+    "swapCancelTicks": 116,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_NA_1",
+    "damageRatio": 0.512,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_NA_2",
+    "damageRatio": 0.621,
+    "ticks": 229,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_NA_3",
+    "damageRatio": 0.782,
+    "ticks": 36,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_NA_4",
+    "damageRatio": 1.867,
+    "ticks": 76,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_NA_5",
+    "damageRatio": 2.234,
+    "ticks": 74,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_SNA_1",
+    "damageRatio": 2.264,
+    "ticks": 67,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_SNA_2",
+    "damageRatio": 2.452,
+    "ticks": 79,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_E_1",
+    "damageRatio": 0.523,
+    "ticks": 96,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_E_2",
+    "damageRatio": 0.404,
+    "ticks": 149,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_E_A",
+    "damageRatio": 0.34,
+    "ticks": 129,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_E_EX",
+    "damageRatio": 5.412,
+    "ticks": 100,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_E_EX_A",
+    "damageRatio": 0.596,
+    "ticks": 71,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_RA",
+    "damageRatio": 0.605,
+    "ticks": 34,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_CA",
+    "damageRatio": 2.102,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_QTE",
+    "damageRatio": 8.293,
+    "ticks": 137,
+    "swapCancelTicks": 0,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_Q",
+    "damageRatio": 19.885,
+    "ticks": 132,
+    "swapCancelTicks": 0,
+    "hitTimes": "15"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_BH_Aid",
+    "damageRatio": 0.771,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1321,
+    "skillTag": "1321_Assault_Aid",
+    "damageRatio": 2.916,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_1",
+    "damageRatio": 0.389,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_1_A",
+    "damageRatio": 0.271,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_2",
+    "damageRatio": 0.389,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_2_A",
+    "damageRatio": 0.494,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_3",
+    "damageRatio": 0.353,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_NA_3_A",
+    "damageRatio": 0.361,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_1",
+    "damageRatio": 0.353,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_1_A",
+    "damageRatio": 0.658,
+    "ticks": 46,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_2",
+    "damageRatio": 1.243,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_2_A",
+    "damageRatio": 1.804,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_3",
+    "damageRatio": 1.243,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_SNA_3_A",
+    "damageRatio": 3.29,
+    "ticks": 105,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_E_A",
+    "damageRatio": 0.263,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_E_B",
+    "damageRatio": 0.263,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_E_EX_FC",
+    "damageRatio": 2.15,
+    "ticks": 179,
+    "swapCancelTicks": 179,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_E_EX_A_1",
+    "damageRatio": 1.075,
+    "ticks": 35,
+    "swapCancelTicks": 35,
+    "hitTimes": "12"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_E_EX_A_2",
+    "damageRatio": 1.075,
+    "ticks": 35,
+    "swapCancelTicks": 35,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1031,
+    "skillTag": "1031_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_NA_1",
+    "damageRatio": 0.327,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_NA_2",
+    "damageRatio": 0.622,
+    "ticks": 34,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_NA_3",
+    "damageRatio": 0.801,
+    "ticks": 37,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_NA_4",
+    "damageRatio": 1.545,
+    "ticks": 11,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_NA_5",
+    "damageRatio": 1.485,
+    "ticks": 74,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_E_A",
+    "damageRatio": 0.43,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_E_EX",
+    "damageRatio": 3.796,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_RA",
+    "damageRatio": 0.825,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_CA",
+    "damageRatio": 2.506,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_QTE",
+    "damageRatio": 5.638,
+    "ticks": 82,
+    "swapCancelTicks": 82,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_Q",
+    "damageRatio": 17.349,
+    "ticks": 147,
+    "swapCancelTicks": 147,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_BH_Aid",
+    "damageRatio": 1.082,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1381,
+    "skillTag": "1381_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_NA_1",
+    "damageRatio": 0.345,
+    "ticks": 26,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_NA_2",
+    "damageRatio": 0.569,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_NA_3",
+    "damageRatio": 1.109,
+    "ticks": 55,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_NA_4",
+    "damageRatio": 2.43,
+    "ticks": 91,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_SNA_1",
+    "damageRatio": 0.476,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_SNA_2",
+    "damageRatio": 2.339,
+    "ticks": 93,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_SNA_3",
+    "damageRatio": 1.312,
+    "ticks": 87,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_CoAttack_A",
+    "damageRatio": 0.479,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_E",
+    "damageRatio": 0.715,
+    "ticks": 82,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_E_EX",
+    "damageRatio": 6.344,
+    "ticks": 143,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_RA",
+    "damageRatio": 0.514,
+    "ticks": 29,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_CA",
+    "damageRatio": 2.197,
+    "ticks": 65,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_QTE",
+    "damageRatio": 5.747,
+    "ticks": 51,
+    "swapCancelTicks": 51,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_Q",
+    "damageRatio": 14.805,
+    "ticks": 37,
+    "swapCancelTicks": 37,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_BH_Aid",
+    "damageRatio": 0.844,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_CoAttack_1",
+    "damageRatio": 0.226,
+    "ticks": 20,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_CoAttack_2",
+    "damageRatio": 0.452,
+    "ticks": 75,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1361,
+    "skillTag": "1361_SNA_0",
+    "damageRatio": 0.341,
+    "ticks": 26,
+    "swapCancelTicks": 0,
+    "hitTimes": "0"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_NA_1",
+    "damageRatio": 0.341,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_NA_2",
+    "damageRatio": 0.242,
+    "ticks": 16,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_NA_3",
+    "damageRatio": 0.769,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_NA_4",
+    "damageRatio": 1.284,
+    "ticks": 67,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_SNA_1",
+    "damageRatio": 0.478,
+    "ticks": 71,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_SNA_2",
+    "damageRatio": 0.802,
+    "ticks": 130,
+    "swapCancelTicks": 0,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_E",
+    "damageRatio": 0.569,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_E_EX",
+    "damageRatio": 5.926,
+    "ticks": 127,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_RA",
+    "damageRatio": 0.496,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_CA",
+    "damageRatio": 2.364,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_QTE",
+    "damageRatio": 6.589,
+    "ticks": 107,
+    "swapCancelTicks": 107,
+    "hitTimes": "12"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_Q",
+    "damageRatio": 16.868,
+    "ticks": 123,
+    "swapCancelTicks": 123,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_BH_Aid",
+    "damageRatio": 0.973,
+    "ticks": 73,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_Assault_Aid",
+    "damageRatio": 3.739,
+    "ticks": 120,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1331,
+    "skillTag": "1331_SNA_0",
+    "damageRatio": 0.431,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "0"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_1",
+    "damageRatio": 0.431,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_2",
+    "damageRatio": 0.741,
+    "ticks": 32,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_3",
+    "damageRatio": 1.696,
+    "ticks": 67,
+    "swapCancelTicks": 0,
+    "hitTimes": "9"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_SNA_1",
+    "damageRatio": 1.491,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_SNA_2_NFC",
+    "damageRatio": 0.586,
+    "ticks": 110,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_SNA_2_FC",
+    "damageRatio": 1.18,
+    "ticks": 130,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_E",
+    "damageRatio": 0.853,
+    "ticks": 92,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_E_EX_1",
+    "damageRatio": 0.187,
+    "ticks": 68,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_E_EX_2",
+    "damageRatio": 3.545,
+    "ticks": 45,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_RA",
+    "damageRatio": 0.935,
+    "ticks": 50,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_CA",
+    "damageRatio": 2.459,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_SCA",
+    "damageRatio": 1.621,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_SCA_FC",
+    "damageRatio": 2.121,
+    "ticks": 130,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_QTE",
+    "damageRatio": 7.011,
+    "ticks": 117,
+    "swapCancelTicks": 117,
+    "hitTimes": "16"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_Q",
+    "damageRatio": 15.271,
+    "ticks": 131,
+    "swapCancelTicks": 131,
+    "hitTimes": "15"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_BH_Aid",
+    "damageRatio": 1.045,
+    "ticks": 58,
+    "swapCancelTicks": 58,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_Assault_Aid",
+    "damageRatio": 2.917,
+    "ticks": 66,
+    "swapCancelTicks": 66,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_1_ALT",
+    "damageRatio": 1.434,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_A",
+    "damageRatio": 0.867,
+    "ticks": 110,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_NA_A_FC",
+    "damageRatio": 1.706,
+    "ticks": 130,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_BH_Aid_A",
+    "damageRatio": 1.247,
+    "ticks": 84,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_BH_Aid_A_FC",
+    "damageRatio": 1.632,
+    "ticks": 95,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_CorePassive_E_EX",
+    "damageRatio": 0.458,
+    "ticks": 1,
+    "swapCancelTicks": 0,
+    "hitTimes": "0"
+  },
+  {
+    "gameId": 1291,
+    "skillTag": "1291_CorePassive_Q",
+    "damageRatio": 0.458,
+    "ticks": 1,
+    "swapCancelTicks": 0,
+    "hitTimes": "0"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_NA_1",
+    "damageRatio": 0.458,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_NA_2",
+    "damageRatio": 0.655,
+    "ticks": 40,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_NA_3",
+    "damageRatio": 0.871,
+    "ticks": 51,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_NA_4",
+    "damageRatio": 1.048,
+    "ticks": 49,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_SNA",
+    "damageRatio": 2.347,
+    "ticks": 159,
+    "swapCancelTicks": 0,
+    "hitTimes": "24"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_NA_5",
+    "damageRatio": 1.137,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_SNA_B_2",
+    "damageRatio": 1.106,
+    "ticks": 57,
+    "swapCancelTicks": 0,
+    "hitTimes": "12"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E",
+    "damageRatio": 0.521,
+    "ticks": 77,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_1_NFC",
+    "damageRatio": 3.003,
+    "ticks": 66,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_1_FC",
+    "damageRatio": 3.003,
+    "ticks": 95,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_1_FCT",
+    "damageRatio": 3.003,
+    "ticks": 45,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_RA",
+    "damageRatio": 0.499,
+    "ticks": 34,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_CA",
+    "damageRatio": 2.196,
+    "ticks": 80,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_QTE",
+    "damageRatio": 5.331,
+    "ticks": 125,
+    "swapCancelTicks": 125,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Q",
+    "damageRatio": 18.534,
+    "ticks": 208,
+    "swapCancelTicks": 208,
+    "hitTimes": "30"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_BH_Aid",
+    "damageRatio": 1.012,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Assault_Aid",
+    "damageRatio": 2.97,
+    "ticks": 99,
+    "swapCancelTicks": 0,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Q_A",
+    "damageRatio": 14.662,
+    "ticks": 114,
+    "swapCancelTicks": 114,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_SNA_B_1",
+    "damageRatio": 3.052,
+    "ticks": 150,
+    "swapCancelTicks": 0,
+    "hitTimes": "22"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_B_2",
+    "damageRatio": 6.718,
+    "ticks": 122,
+    "swapCancelTicks": 0,
+    "hitTimes": "18"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_2",
+    "damageRatio": 3.706,
+    "ticks": 94,
+    "swapCancelTicks": 0,
+    "hitTimes": "15"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_1_Add",
+    "damageRatio": 1.496,
+    "ticks": 8,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_A_3",
+    "damageRatio": 4.264,
+    "ticks": 61,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_B_1",
+    "damageRatio": 2.343,
+    "ticks": 44,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_E_EX_B_3",
+    "damageRatio": 2.343,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1371,
+    "skillTag": "1371_Cinema_2",
+    "damageRatio": 12,
+    "ticks": 144,
+    "swapCancelTicks": 0,
+    "hitTimes": "13"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_NA_1",
+    "damageRatio": 0.425,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_NA_2",
+    "damageRatio": 0.452,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_NA_3",
+    "damageRatio": 0.315,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_NA_4",
+    "damageRatio": 2.184,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_SNA",
+    "damageRatio": 0.924,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_E",
+    "damageRatio": 0.661,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_E_EX",
+    "damageRatio": 5.265,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_CA_1",
+    "damageRatio": 0.368,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_CA_2",
+    "damageRatio": 0.184,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_CA_3",
+    "damageRatio": 0.192,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_RA",
+    "damageRatio": 2.078,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_QTE_A",
+    "damageRatio": 6.681,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_QTE_B",
+    "damageRatio": 3.545,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_Q",
+    "damageRatio": 16.638,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_BH_Aid",
+    "damageRatio": 0.753,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1391,
+    "skillTag": "1391_Assault_Aid",
+    "damageRatio": 4.072,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_NA_1",
+    "damageRatio": 0.497,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_NA_2",
+    "damageRatio": 0.498,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_NA_3",
+    "damageRatio": 1.094,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_NA_4",
+    "damageRatio": 2.113,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_E_A",
+    "damageRatio": 0.625,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_E_B",
+    "damageRatio": 3.841,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_E_EX_1",
+    "damageRatio": 0.973,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_E_EX_2",
+    "damageRatio": 0.973,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_E_EX_3",
+    "damageRatio": 0.973,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_RA",
+    "damageRatio": 0.834,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_CA",
+    "damageRatio": 2.192,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_QTE",
+    "damageRatio": 6.323,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_Q",
+    "damageRatio": 16.279,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_BH_Aid",
+    "damageRatio": 0.917,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1421,
+    "skillTag": "1421_Assault_Aid",
+    "damageRatio": 3.374,
+    "ticks": 60,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_1",
+    "damageRatio": 0.606,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_2",
+    "damageRatio": 0.825,
+    "ticks": 43,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_3",
+    "damageRatio": 0.587,
+    "ticks": 28,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_4",
+    "damageRatio": 1.284,
+    "ticks": 70,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_5",
+    "damageRatio": 1.303,
+    "ticks": 70,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_NA_5_PLUS",
+    "damageRatio": 2.164,
+    "ticks": 118,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_E_EX_1",
+    "damageRatio": 5.32,
+    "ticks": 114,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_E",
+    "damageRatio": 0.624,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_E_EX_2",
+    "damageRatio": 4.6,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_SNA_1",
+    "damageRatio": 1.889,
+    "ticks": 78,
+    "swapCancelTicks": 32,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_SNA_2",
+    "damageRatio": 3.044,
+    "ticks": 121,
+    "swapCancelTicks": 47,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_SNA_3",
+    "damageRatio": 9.657,
+    "ticks": 243,
+    "swapCancelTicks": 54,
+    "hitTimes": "20"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_RA",
+    "damageRatio": 0.734,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_CA",
+    "damageRatio": 2.84,
+    "ticks": 83,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_QTE",
+    "damageRatio": 6.663,
+    "ticks": 113,
+    "swapCancelTicks": 113,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_Q",
+    "damageRatio": 22.62,
+    "ticks": 159,
+    "swapCancelTicks": 159,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_BH_Aid",
+    "damageRatio": 1.633,
+    "ticks": 75,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1401,
+    "skillTag": "1401_Assault_Aid",
+    "damageRatio": 3.327,
+    "ticks": 91,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_NA_1",
+    "damageRatio": 0.377,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_NA_2",
+    "damageRatio": 0.577,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_NA_3",
+    "damageRatio": 0.66,
+    "ticks": 41,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_NA_4",
+    "damageRatio": 0.981,
+    "ticks": 52,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_NA_5",
+    "damageRatio": 1.641,
+    "ticks": 48,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_E",
+    "damageRatio": 0.505,
+    "ticks": 47,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_E_EX_A",
+    "damageRatio": 4.21,
+    "ticks": 109,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_E_EX_B",
+    "damageRatio": 2.414,
+    "ticks": 26,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_RA",
+    "damageRatio": 0.698,
+    "ticks": 56,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_CA",
+    "damageRatio": 2.769,
+    "ticks": 88,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_QTE",
+    "damageRatio": 5.987,
+    "ticks": 65,
+    "swapCancelTicks": 65,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Q",
+    "damageRatio": 14.432,
+    "ticks": 105,
+    "swapCancelTicks": 105,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_BH_Aid",
+    "damageRatio": 1.229,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Assault_Aid",
+    "damageRatio": 2.943,
+    "ticks": 81,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_CoAttack_A",
+    "damageRatio": 1.32,
+    "ticks": 162,
+    "swapCancelTicks": 0,
+    "hitTimes": "7"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_SNA_C",
+    "damageRatio": 0,
+    "ticks": 96,
+    "swapCancelTicks": 0,
+    "hitTimes": "0"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_CoAttack_B",
+    "damageRatio": 1.1,
+    "ticks": 85,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_CoAttack_C",
+    "damageRatio": 1.1,
+    "ticks": 85,
+    "swapCancelTicks": 0,
+    "hitTimes": "8"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Assault_Aid_A",
+    "damageRatio": 4.636,
+    "ticks": 137,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1411,
+    "skillTag": "1411_Assault_Aid_B",
+    "damageRatio": 4.636,
+    "ticks": 137,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_NA_1",
+    "damageRatio": 0.465,
+    "ticks": 27,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_NA_2",
+    "damageRatio": 1.241,
+    "ticks": 33,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_NA_3",
+    "damageRatio": 0.718,
+    "ticks": 69,
+    "swapCancelTicks": 0,
+    "hitTimes": "11"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_NA_4",
+    "damageRatio": 3.586,
+    "ticks": 21,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_E",
+    "damageRatio": 0.477,
+    "ticks": 62,
+    "swapCancelTicks": 0,
+    "hitTimes": "4"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_SNA_1",
+    "damageRatio": 1.666,
+    "ticks": 85,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_SNA_2",
+    "damageRatio": 5.283,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "6"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_SNA_3",
+    "damageRatio": 9.894,
+    "ticks": 118,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_E_EX_1",
+    "damageRatio": 0.6834,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "2"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_RA",
+    "damageRatio": 0.642,
+    "ticks": 42,
+    "swapCancelTicks": 0,
+    "hitTimes": "3"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_CA",
+    "damageRatio": 3.201,
+    "ticks": 78,
+    "swapCancelTicks": 0,
+    "hitTimes": "12"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_QTE",
+    "damageRatio": 7.342,
+    "ticks": 148,
+    "swapCancelTicks": 148,
+    "hitTimes": "14"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_Q",
+    "damageRatio": 32.497,
+    "ticks": 260,
+    "swapCancelTicks": 260,
+    "hitTimes": "27"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_BH_Aid",
+    "damageRatio": 1.54,
+    "ticks": 72,
+    "swapCancelTicks": 0,
+    "hitTimes": "10"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_Light_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_Heavy_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 30,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_Chain_parry_Aid",
+    "damageRatio": 0,
+    "ticks": 10,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_Assault_Aid",
+    "damageRatio": 4.56,
+    "ticks": 122,
+    "swapCancelTicks": 0,
+    "hitTimes": "19"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_E_EX_2",
+    "damageRatio": 0.184,
+    "ticks": 53,
+    "swapCancelTicks": 0,
+    "hitTimes": "5"
+  },
+  {
+    "gameId": 1461,
+    "skillTag": "1461_E_EX_0",
+    "damageRatio": 0,
+    "ticks": 35,
+    "swapCancelTicks": 0,
+    "hitTimes": "1"
+  }
+]

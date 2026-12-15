@@ -48,7 +48,7 @@ export function optimizeAssaultParty(
 ): AssaultOptimizationResult {
   const timeLimit = options.timeLimit ?? 180;
   const skillLevel = options.skillLevel ?? 12;
-  const skillUses = options.skillUses ?? 1;
+  const skillUsesCandidates = options.skillUses ? [options.skillUses] : [1, 2, 3];
   const rotationTimes = options.rotationTimes ?? [5, 8, 10, 12, 15, 18, 20, 24, 30, 40, 60];
   const maxSkills = options.maxSkillsPerCharacter ?? Number.POSITIVE_INFINITY;
 
@@ -66,12 +66,15 @@ export function optimizeAssaultParty(
       .filter((m) => m.basePercent > 0)
       .sort((a, b) => b.basePercent - a.basePercent)
       .slice(0, Number.isFinite(maxSkills) ? maxSkills : undefined);
-    return moves.map((move) => ({
-      characterIndex,
-      characterId: id,
-      move,
-      coefficient: skillCoefficient(move, skillLevel) * skillUses,
-    }));
+    return moves.flatMap((move) =>
+      skillUsesCandidates.map((uses) => ({
+        characterIndex,
+        characterId: id,
+        move,
+        uses,
+        coefficient: skillCoefficient(move, skillLevel) * uses,
+      })),
+    );
   });
 
   // Cartesian product
@@ -95,7 +98,13 @@ export function optimizeAssaultParty(
   };
 
   for (const combo of combinations) {
-    for (const rotationTime of rotationTimes) {
+    const minRotation = Math.max(
+      1,
+      combo.reduce((sum, c) => sum + (c.move.durationSec ?? 5), 0),
+    );
+    const candidateRotations = rotationTimes.filter((value) => value >= minRotation);
+    const rotationsToTry = candidateRotations.length > 0 ? candidateRotations : [minRotation];
+    for (const rotationTime of rotationsToTry) {
       const optionsList: AssaultOptions[] = combo.map((c) => ({
         season: options.season,
         bossIndex: options.bossIndex,
@@ -105,7 +114,7 @@ export function optimizeAssaultParty(
           id: c.move.id,
           name: c.move.name,
           level: skillLevel,
-          uses: skillUses,
+          uses: c.uses,
         },
         rotationTime,
         timeLimit,
@@ -129,7 +138,7 @@ export function optimizeAssaultParty(
               skillMoveId: c.move.id,
               skillName: c.move.name,
               skillLevel,
-              uses: skillUses,
+              uses: c.uses,
               coefficient: c.coefficient,
             })),
             evaluated: best.evaluated,

@@ -266,8 +266,23 @@ function loadWeaponDetails(issues: ValidationIssue[]): Map<number, LoadedWeaponD
 }
 
 /** Parse damage multipliers from the Nanoka skill parameter table. */
-function buildSkillMoves(detail: NanokaDetail, gameId: number): CharacterSkillMove[] {
+function loadZsimMotion(): Array<{ gameId: number; damageRatio: number; ticks: number }> {
+  const file = join(ROOT, 'data', 'normalized', 'zsim-skill-motion.json');
+  if (!existsSync(file)) return [];
+  try {
+    return JSON.parse(readFileSync(file, 'utf8')) as Array<{ gameId: number; damageRatio: number; ticks: number }>;
+  } catch {
+    return [];
+  }
+}
+
+function buildSkillMoves(detail: NanokaDetail, gameId: number, motionRows: Array<{ gameId: number; damageRatio: number; ticks: number }>): CharacterSkillMove[] {
   const moves: CharacterSkillMove[] = [];
+  const motionByRatio = new Map(
+    motionRows
+      .filter((row) => row.gameId === gameId)
+      .map((row) => [row.damageRatio.toFixed(6), row.ticks] as const),
+  );
   for (const [slot, block] of Object.entries(detail.skill ?? {})) {
     for (const item of block.description ?? []) {
       // Potential variants are alternate versions of the same move. Keep the base entry.
@@ -296,6 +311,15 @@ function buildSkillMoves(detail: NanokaDetail, gameId: number): CharacterSkillMo
       if (hits.length === 0) continue;
       const basePercent = hits.reduce((sum, hit) => sum + hit.basePercent, 0);
       const growthPercent = hits.reduce((sum, hit) => sum + hit.growthPercent, 0);
+      let durationTicks: number | null = 0;
+      for (const hit of hits) {
+        const ticks = motionByRatio.get((hit.basePercent / 100).toFixed(6));
+        if (ticks === undefined) {
+          durationTicks = null;
+          break;
+        }
+        durationTicks = (durationTicks ?? 0) + ticks;
+      }
       const slug = stripMarkup(item.name)
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
@@ -309,6 +333,8 @@ function buildSkillMoves(detail: NanokaDetail, gameId: number): CharacterSkillMo
         basePercent,
         growthPercent,
         maxLevel: 16,
+        durationTicks,
+        durationSec: durationTicks === null ? null : durationTicks / 60,
       });
     }
   }
@@ -644,7 +670,7 @@ function main(): void {
       }
     }
 
-    const skillMoves = buildSkillMoves(detail, gameId);
+    const skillMoves = buildSkillMoves(detail, gameId, loadZsimMotion());
     const skills: CharacterSkillText[] = [];
     for (const [slot, block] of Object.entries(detail.skill ?? {})) {
       for (const item of block.description ?? []) {

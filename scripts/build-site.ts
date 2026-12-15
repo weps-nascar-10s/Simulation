@@ -29,6 +29,7 @@ function skillMovesOf(record: { skillMoves: CharacterRecord['skillMoves'] }) {
     basePercent: move.basePercent,
     growthPercent: move.growthPercent,
     maxLevel: move.maxLevel,
+    durationSec: move.durationSec ?? null,
   }));
 }
 
