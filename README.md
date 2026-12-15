@@ -24,7 +24,7 @@ GitHub: <https://github.com/weps-nascar-10s/Simulation>
 | 실행 도구 | `scripts/sim.ts` CLI (목록 조회, 적/레벨/정책/시간 선택, JSON 출력), 로컬 웹 UI(`npm run ui`), 공개 정적 사이트 |
 | 강습전 | 시즌별 보스 HP, 29칸 점수표, 피해 공식, 캐릭터 스킬표 계수, CLI/UI 점수 추정기 |
 | 점수 | 전투 모드: 규칙 기반 모델 + 미검증 표시. 강습전: 커뮤니티 점수표 기반 추정 |
-| 테스트 | 73개 통과 (`npm test`) |
+| 테스트 | 75개 통과 (`npm test`) |
 
 검증된 것과 검증되지 않은 것을 코드와 문서에서 분리한다.
 `검증됨`은 외부 공개 수치와 일치함을 의미하고, `모델`은 이 프로젝트의 가정이다.
@@ -33,7 +33,7 @@ GitHub: <https://github.com/weps-nascar-10s/Simulation>
 
 ```bash
 npm install
-npm test                 # 73 tests
+npm test                 # 75 tests
 npm run typecheck
 
 node scripts/collect-enka.ts
