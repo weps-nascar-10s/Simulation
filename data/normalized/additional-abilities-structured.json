@@ -1,0 +1,1109 @@
+[
+  {
+    "gameId": "1011",
+    "name": "Additional Ability: Parallel Connection",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 5,
+      "energy": 7.2,
+      "raw": "When Anby's Dodge Counter hits an enemy, she gains an extra 7.2 Energy. This effect can trigger once every 5s."
+    }
+  },
+  {
+    "gameId": "1021",
+    "name": "Additional Ability: Catwalk",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.35
+      ],
+      "stacks": 2,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "After any character inflicts Assault, increases the DMG of Nekomata's next EX Special Attack by 35%, stacking up to 2 times."
+    }
+  },
+  {
+    "gameId": "1031",
+    "name": "Additional Ability: Hare of Many Burrows",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": 3.5,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Nicole's Core Passive: Mechanical Case applies a debuff to an enemy, all units deal 25% more Ether DMG to the target for 3.5s."
+    }
+  },
+  {
+    "gameId": "1041",
+    "name": "Additional Ability: Fields of Fire",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.1,
+        0.225
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Soldier 11 deals 10% more Fire DMG. When attacking Stunned enemies, this effect is further enhanced by an additional 22.5%."
+    }
+  },
+  {
+    "gameId": "1051",
+    "name": "Additional Ability: Narrative Completion",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.5,
+        0.3,
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 12,
+      "energy": null,
+      "raw": "When Yidhari's HP falls below 50%, CRIT DMG increases by 30% and DMG taken is reduced by 25%.\nWhile Yidhari is within Ether Veil: Wellspring, she gains the following additional effect:\nAfter the level 3 charged attack of Yidhari's Basic Attack: Frostbite Embrace or EX Special Attack: Glacial Crush, an icy tentacle is summoned to attack, dealing extra damage. This effect can trigger once every 12s.\nThe above skill is considered an EX Special Attack, the DMG multiplier increases based on the EX Special Attack's level."
+    }
+  },
+  {
+    "gameId": "1061",
+    "name": "Additional Ability: Cleanup Assistance",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.35
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Corin deals 35% more DMG to Stunned enemies."
+    }
+  },
+  {
+    "gameId": "1071",
+    "name": "Additional Ability: Battle Spirit",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad can activate <color=#FFFFFF>Defensive Assist</color> or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": 30,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Caesar activates Perfect Block, Retaliation, Defensive Assist, or Basic Attack: Dead End, she applies a Debuff effect to enemies within a 7m radius, increasing the damage they take from all squad members by 25% for 30s."
+    }
+  },
+  {
+    "gameId": "1081",
+    "name": "Additional Ability: Team Starlight",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.5
+      ],
+      "stacks": 2,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "After Billy uses a Chain Attack, the DMG of his next Ultimate is increased by 50%, stacking up to 2 times. This effect resets whenever an Ultimate is activated."
+    }
+  },
+  {
+    "gameId": "1091",
+    "name": "Additional Ability: Bask in Frost",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Anomaly</color> character, or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.6,
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Basic Attack: Shimotsuki DMG increases by 60%. When any squad member triggers Disorder, Hoshimi Miyabi obtains 2 points of Fallen Frost and Basic Attack: Shimotsuki during the next Shimotsuki Stance will ignore 30% of the target's Ice DMG RES."
+    }
+  },
+  {
+    "gameId": "1101",
+    "name": "Additional Ability: Belobog Management",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction or is a <color=#FFFFFF>Rupture</color> character:",
+    "effect": {
+      "percents": [
+        0.35
+      ],
+      "stacks": 2,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When the explosion from Koleda's EX Special Attack hits an enemy, it applies a debuff to the target. While the target is Stunned, Chain Attacks deal 35% more DMG to the target. This effect can stack up to 2 times and resets when the Stunned effect ends."
+    }
+  },
+  {
+    "gameId": "1111",
+    "name": "Additional Ability: Teamwork",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.45
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 0.5,
+      "energy": null,
+      "raw": "While Anton is in Burst Mode, for every 4 critical hits, the next attack hitting Shocked enemies triggers an additional bout of Shock DMG at 45% of the original DMG. This effect can trigger once every 0.5s."
+    }
+  },
+  {
+    "gameId": "1121",
+    "name": "Additional Ability: Contractual Agreement",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.16
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "While the Shield from Core Passive: Guardian is in effect, the character's CRIT Rate is increased by 16%."
+    }
+  },
+  {
+    "gameId": "1131",
+    "name": "Additional Ability: Group Set Meal",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": 22,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Soukaku consumes Vortex to activate Fly the Flag, the Ice DMG of all squad members is increased by 20% for 22s."
+    }
+  },
+  {
+    "gameId": "1141",
+    "name": "Additional Ability: Elegant Predator",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.35
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Lycaon hits a Stunned enemy, the target's Stun DMG Multiplier increases by 35%."
+    }
+  },
+  {
+    "gameId": "1151",
+    "name": "Additional Ability: Batter Up!",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction or is a <color=#FFFFFF>Rupture</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "The guard boars inherit Lucy's CRIT Rate and CRIT DMG."
+    }
+  },
+  {
+    "gameId": "1161",
+    "name": "Additional Ability: Fighting Spirit",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.0125,
+        0.0025,
+        0.75
+      ],
+      "stacks": 20,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "While under the Morale Burst state, when the 5th hit of Lighter's Basic Attack hits an enemy, all squad members gain a stack of Elation, stacking up to 20 times and lasting 30s. Repeated triggers reset the duration. For each stack of Elation, an Agent's Ice DMG and Fire DMG increase by 1.25%.\nWhen obtaining Elation, if Lighter's Impact exceeds 170, every additional 10 points of Impact will increase the buff effect provided by each stack of Elation by an extra 0.25%. When any squad member launches a Chain Attack, it will refresh the duration of all squad members' Elation. Elation can increase the Ice DMG and Fire DMG of Agents by a maximum of 75%."
+    }
+  },
+  {
+    "gameId": "1171",
+    "name": "Additional Ability: Fire Kindling",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.65
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Burnice's Basic Attack: Mixed Flame Blend, EX Special Attack: Intense Heat Stirring Method or EX Special Attack: Intense Heat Stirring Method - Double Shot hits an enemy, or when the Afterburn effect is triggered, the move's accumulated Fire Anomaly Buildup increases by 65%. When any squad member applies the Burn effect to an enemy, the duration of that effect is extended by 3s."
+    }
+  },
+  {
+    "gameId": "1181",
+    "name": "Additional Ability: Tech Support Dept.",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.18
+      ],
+      "stacks": 2,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Upon hitting an enemy with an EX Special Attack, the next Shock effect inflicted on the target has increased Shock DMG by 18%. This effect can stack up to 2 times, and each enemy can trigger it once per skill use. Resets when the Shock effect ends."
+    }
+  },
+  {
+    "gameId": "1191",
+    "name": "Additional Ability: Rising Storm",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.03
+      ],
+      "stacks": 10,
+      "durationSec": 10,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Ellen deals Ice DMG, subsequent Ice DMG increases by 3% for 10s. This effect can stack up to 10 times, and repeated triggers reset the duration."
+    }
+  },
+  {
+    "gameId": "1201",
+    "name": "Additional Ability: Overclock",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Anomaly</color> character:",
+    "effect": {
+      "percents": [
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Harumasa's attacks hit Stunned enemies or enemies under Attribute Anomaly, his DMG increases by 40%. When Harumasa's Falling Feather hits Stunned enemies or enemies under Attribute Anomaly, it will apply 2 stacks of Electro Prison to the target."
+    }
+  },
+  {
+    "gameId": "1211",
+    "name": "Additional Ability: Banquet of Perfection",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.1
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Increases the duration of Shock inflicted on enemies by any character by 3s. When Shocked enemies are on the field, all squad members' Electric DMG increases by 10%."
+    }
+  },
+  {
+    "gameId": "1221",
+    "name": "Additional Ability: Gessou",
+    "conditionType": "same_attribute",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.45
+      ],
+      "stacks": null,
+      "durationSec": 8,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "After switching stances, when Yanagi hits an enemy with Basic Attack: Tsukuyomi Kagura, Electric Anomaly Buildup increases by 45% for 8s."
+    }
+  },
+  {
+    "gameId": "1241",
+    "name": "Additional Ability: Tactical Coordination",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": 10,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Zhu Yuan's CRIT Rate is increased by 30% for 10s after using an EX Special Attack, Chain Attack, or Ultimate."
+    }
+  },
+  {
+    "gameId": "1251",
+    "name": "Additional Ability: Three Verses of Farewell at Yang Pass",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Basic Attacks deal 20% increased Daze. If Qingyi's Impact is greater than 120, each point over increases her ATK by 6, up to a maximum of 600."
+    }
+  },
+  {
+    "gameId": "1261",
+    "name": "Additional Ability: Sore Spot",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.2,
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Jane's Physical Anomaly Buildup Rate is increased by 20%. When the enemy is already suffering from an Attribute Anomaly, Jane's Physical Anomaly Buildup towards the target is increased by an additional 15%."
+    }
+  },
+  {
+    "gameId": "1271",
+    "name": "Additional Ability: High Spirit",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Seth's Chain Attack: Final Judgment or Finishing Move during Basic Attack: Lightning Strike - Electrified hits an enemy, the target's Anomaly Buildup RES to all Attributes is reduced by 20%, lasting 20s."
+    }
+  },
+  {
+    "gameId": "1281",
+    "name": "Additional Ability: Synced Acceleration",
+    "conditionType": "same_attribute_or_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character, or shares the same Attribute or Faction:",
+    "effect": {
+      "percents": [
+        0.18
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Piper has 20 or more stacks of Power, all squad members' DMG is increased by 18%."
+    }
+  },
+  {
+    "gameId": "1291",
+    "name": "Additional Ability: Prelude to Finality",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.15,
+        0.35,
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 30,
+      "energy": null,
+      "raw": "Chain Attack: Trick of Fate's DMG increases by 15%, with a further increase of 35% against normal enemies. When Totalize is triggered, the DMG dealt by the skill increases by 40%. EX Special Attack: Soul Hunter - Punishment generates an additional 20 Energy when triggering Totalize on normal enemies. The Energy generation effect can trigger once every 30s."
+    }
+  },
+  {
+    "gameId": "1301",
+    "name": "Additional Ability: Forged in Flames",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Aftershock DMG dealt by Agents with Zeroed In ignores 25% DEF."
+    }
+  },
+  {
+    "gameId": "1311",
+    "name": "Additional Ability: \"Moonlit Frenzy\"",
+    "conditionType": "unknown",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color>, <color=#FFFFFF>Anomaly</color>, or <color=#FFFFFF>Rupture</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Energy is consumed to trigger a Precise Assist or Basic Attack: Finale, Astra Yao will additionally follow up with 1 Tremolo and 3 Tone Clusters."
+    }
+  },
+  {
+    "gameId": "1321",
+    "name": "Additional Ability: Ambush Point",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.3,
+        0.8,
+        1.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Evelyn's Chain Attack and Ultimate DMG increases by 30%. When Evelyn's CRIT Rate is at or over 80%, the DMG multiplier for her Chain Attack: Lunalux - Snare, Ultimate: Lunalux Garrote - Timbre and Ultimate: Lunalux Garrote - Shadow increases to 125% of the original value."
+    }
+  },
+  {
+    "gameId": "1331",
+    "name": "Additional Ability: Prophetic Tears",
+    "conditionType": "same_attribute",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.12
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 0.5,
+      "energy": null,
+      "raw": "Whenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 Guard Feather to launch Basic Attack: Featherbloom on the target. This can trigger once every 0.5s.\nCorruption DMG dealt by all squad members and the Corruption status' Disorder DMG increases by 12%."
+    }
+  },
+  {
+    "gameId": "1341",
+    "name": "Additional Ability: Crystallization",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color>, <color=#FFFFFF>Anomaly</color>, or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.1,
+        0.01,
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Zhao is within any Ether Veil, the whole squad's DMG increases by 10%. If Zhao's initial Max HP exceeds 15,000, every additional 400 initial Max HP increases this DMG bonus by an additional 1%, up to a total maximum increase of 40%. This bonus reaches its maximum when Zhao's initial Max HP reaches 27,000."
+    }
+  },
+  {
+    "gameId": "1351",
+    "name": "Additional Ability: Business Partner",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": 15,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Pulchra hits enemies with Special Attack: Rending Claw - Nightmare Shadow, EX Special Attack: Rending Claw - Flashstep, Assist Follow-Up: Independent Pricing, Chain Attack: Hey, Didn't Expect That, Right?, or Ultimate: Oh, Time to Play?, it applies the Binding Trap effect for 15s. After applying Binding Trap, all units' Aftershock DMG against the target is increased by 30%."
+    }
+  },
+  {
+    "gameId": "1361",
+    "name": "Additional Ability: Silver Lantern's Gaze",
+    "conditionType": "same_attribute",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.4,
+        0.01,
+        0.015,
+        0.75
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Trigger's CRIT Rate exceeds 40%, each 1% CRIT Rate above this threshold increases her Daze dealt by Aftershocks by 1.5%, up to a maximum increase of 75%."
+    }
+  },
+  {
+    "gameId": "1371",
+    "name": "Additional Ability: Auric Ink Undercurrent",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color>, <color=#FFFFFF>Support</color>, or <color=#FFFFFF>Defense</color> character:",
+    "effect": {
+      "percents": [
+        2.25,
+        0.3,
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": 10,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When a fellow squad member uses an Ultimate, Yixuan continuously recovers 2 Adrenaline for 10s. If Yixuan is switched out by a Perfect Assist, she automatically follows up with a lightning strike attack, dealing DMG equal to 225% of her Sheer Force and restoring an additional 5 Adrenaline.\nEX Special Attack: Cloud-Shaper and EX Special Attack: Ashen Ink Becomes Shadows deal 30% increased DMG to Stunned enemies.\nAfter activating her Ultimate, Yixuan enters the Meditation state, increasing her CRIT DMG by 40% for 15s."
+    }
+  },
+  {
+    "gameId": "1381",
+    "name": "Additional Ability: Voltage Surge",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.1,
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Soldier 0 - Anby's CRIT Rate increases by 10%. When Soldier 0 - Anby is the active character, all squad members' Aftershock DMG to enemies with a Silver Star mark increases by 25%."
+    }
+  },
+  {
+    "gameId": "1391",
+    "name": "Additional Ability: Aura of Authority",
+    "conditionType": "unknown",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "The maximum Decibels for all characters in the squad increases by 1,000. When an Attack or Rupture character uses an Ultimate, that character gains 300 Decibels."
+    }
+  },
+  {
+    "gameId": "1401",
+    "name": "Additional Ability: Mystery Hunt",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 180,
+      "energy": null,
+      "raw": "When any squad member triggers Disorder, Alice gains 30 Blade Etiquette.\nIf Alice's Anomaly Mastery exceeds 140, each additional point grants her 1.6 Anomaly Proficiency.\nUpon entering the battlefield, Alice gains 300 Blade Etiquette. This effect can trigger once every 180s in Investigation Zone mode."
+    }
+  },
+  {
+    "gameId": "1411",
+    "name": "Additional Ability: The More the Merrier",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.002,
+        0.2,
+        0.002,
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "If Yuzuha's Anomaly Mastery exceeds 100, every point over increases the Anomaly Buildup Rate of characters with Tanuki Wish by 0.2%, up to a maximum of 20%, and all Attribute Anomaly DMG and Disorder DMG by 0.2%, up to a maximum of 20%. When Yuzuha's Anomaly Mastery is at 200, she grants the full buff effect."
+    }
+  },
+  {
+    "gameId": "1421",
+    "name": "Additional Ability: Iron Stomach",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Rupture</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Pan Yinhu hits an enemy with Special Attack: Touch of Death, the enemy suffers the Depleted Qi effect, increasing DMG from all units against the target by 20%. Each hit of Special Attack: Touch of Death inflicts a 10s Depleted Qi effect. This effect does not stack, but repeated hits on the same enemy will extend the duration."
+    }
+  },
+  {
+    "gameId": "1431",
+    "name": "Additional Ability: Shadowtrace Flight",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Defense</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When a squadmate activates any Ether Veil, gain 3 points of Qingming Sword Force. If already in the Enlightened Mind state, this is instead converted into 3 stacks of Bearer."
+    }
+  },
+  {
+    "gameId": "1441",
+    "name": "Additional Ability: Rekindled Heart",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Stun</color> character:",
+    "effect": {
+      "percents": [
+        1,
+        0.02
+      ],
+      "stacks": 20,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Manato uses his Ultimate, he gains 8 stacks of Remnant Flame, and when using a Chain Attack, he gains 4 stacks of Remnant Flame, lasting 60s, stacking up to 20 times. Repeated triggers reset the duration. While launching Basic Attack: Blazing Wind - Misty Slash or during the consecutive slashes of an Assist Follow-Up, if his HP is below 100% of Max HP, one stack of Remnant Flame is consumed to restore 2% of his Max HP."
+    }
+  },
+  {
+    "gameId": "1451",
+    "name": "Additional Ability: Ballad of the Long Night",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Rupture</color> or <color=#FFFFFF>Stun</color> character:",
+    "effect": {
+      "percents": [
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When applying Darkbreaker, additionally applies a 30% CRIT DMG increase effect."
+    }
+  },
+  {
+    "gameId": "1461",
+    "name": "Additional Ability: Surprise Strike",
+    "conditionType": "unknown",
+    "conditionText": "When another <color=#FFFFFF>Attack</color> Character is in your squad:",
+    "effect": {
+      "percents": [
+        0.3,
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 1,
+      "energy": null,
+      "raw": "When Seed deals DMG as the active character, restore 2 Energy to the Vanguard. This effect can trigger once every 1s.\nSeed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric DMG RES."
+    }
+  },
+  {
+    "gameId": "1471",
+    "name": "Additional Ability: Mountain's Zenith",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Stun</color> character:",
+    "effect": {
+      "percents": [
+        0.05
+      ],
+      "stacks": 3,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "While in the Visage of Wrath state, when Banyue consumes Mountain's Might to unleash an EX Special Attack through a Basic Attack branch or quick input commands, he gains one stack of Vidyaraja. Each stack of Vidyaraja increases his Fire DMG by 5%, stacking up to 3 times and lasting 8s. Repeated triggers reset the duration."
+    }
+  },
+  {
+    "gameId": "1481",
+    "name": "Additional Ability: External Line",
+    "conditionType": "unknown",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:",
+    "effect": {
+      "percents": [
+        0.5,
+        0.4,
+        3.2,
+        4
+      ],
+      "stacks": null,
+      "durationSec": 15,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Dialyn's EX Special Attack CRIT DMG is increased by 50%.\nWhen an EX Special Attack or Ultimate is activated, all squad members gain the Overwhelmingly Positive effect. While Overwhelmingly Positive is active, DMG dealt is increased by 40% for 15s. When Dialyn uses an EX Special Attack or Ultimate while Overwhelmingly Positive is active, if the remaining duration of Overwhelmingly Positive is less than 35s, its duration is extended by 10s.\nWhen a heavy attack from EX Special Attack: Rock, EX Special Attack: Scissors, or EX Special Attack: Paper! hits, additional DMG is dealt based on the previous squad member's Specialty:\nIf the squad member is an Attack Agent, EX Special Attack: Rock, EX Special Attack: Scissors, and EX Special Attack: Paper! deal additional DMG equal to 320% of that Attack Agent's ATK.\nIf the squad member is a Rupture Agent, EX Special Attack: Rock, EX Special Attack: Scissors, and EX Special Attack: Paper! deal additional DMG equal to 400% of that Rupture Agent's Sheer Force."
+    }
+  },
+  {
+    "gameId": "1491",
+    "name": "Additional Ability: Daydreamer's Counterpoint",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": 40,
+      "cooldownSec": 180,
+      "energy": null,
+      "raw": "When characters inside Ether Veil: Delusion Reprise land attacks on enemies, the target's Stun DMG Multiplier increases by 30% for 40s.\nWhen Sunna enters the battlefield, she gains 15 Energy. In Investigation Zone mode, the effect can trigger once every 180s."
+    }
+  },
+  {
+    "gameId": "1501",
+    "name": "Additional Ability: Collaborative Stage",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color>, <color=#FFFFFF>Support</color>, or <color=#FFFFFF>Anomaly</color> character, or shares the same Faction:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 1,
+      "energy": null,
+      "raw": "When Ether Veil is activated, 4 Fandom Power are generated on the field. This can trigger once every 1s.\nWhen any squad member applies Corruption to an enemy, its duration is extended by 3s."
+    }
+  },
+  {
+    "gameId": "1511",
+    "name": "Additional Ability: Angel Captain",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.3,
+        0.3,
+        0.25,
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 15,
+      "energy": null,
+      "raw": "Any squad member's attack against a Stunned enemy has 30% increased Anomaly Buildup. Chain Attacks against a Stunned enemy have an additional 30% increased Anomaly Buildup.\nWhen any squad member Stuns an enemy, Nangong Yu gains 2 stacks of Dance Prowess, up to a maximum of 2 stacks, lasting 15s, repeated triggers reset the duration. With Dance Prowess, when a heavy attack from Nangong Yu's EX Special Attack: The Unbearable Weight of Love, Basic Attack: Adorable Explosive Impact, or Quick Assist: Emergency Save hits an enemy that is both Stunned and affected by an Attribute Anomaly, 1 stack of Dance Prowess is consumed to trigger the special Disorder effect Polarity Disorder against all enemies who meet the conditions. This deals DMG equal to 25% of the original Disorder DMG, and triggers the previous squad member's Quick Assist. Polarity Disorder does not clear the target's Attribute Anomaly. If the skill fails to trigger Polarity Disorder, Dance Prowess will not be consumed. When Nangong Yu has Dance Prowess, the next time she switches to the field, she will immediately perform the first charged hit of Basic Attack: Adorable Explosive Impact, which will always trigger precise charging.\nWhen any squad member Stuns an enemy, Nangong Yu's next EX Special Attack will not consume Energy. This effect lasts 15s and can trigger once every 15s.\nWhen Nangong Yu and Aria are in the same squad, if Aria's Basic Attack: Perfect Pitch heavy attack hits an enemy that is both Stunned and affected by an Attribute Anomaly, and Nangong Yu fully participates in the attack, 1 stack of Dance Prowess will also be consumed to trigger Polarity Disorder on all enemies who meet the conditions.\nWhen the third hit of Nangong Yu's Basic Attack: Adorable Explosive Impact or Ultimate: Meteor Shower hits an enemy, the enemy suffers Misstep. Under this effect, Stun DMG Multiplier increases by 30% and when an enemy becomes Stunned, their Stun duration increases by 3s. Before recovering from Stun, Misstep can only trigger once on the same target. The increased Stun duration cannot stack with similar effects. When an enemy with Misstep recovers from Stun, the Misstep effect ends."
+    }
+  },
+  {
+    "gameId": "1521",
+    "name": "Additional Ability: Festering Venom",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.4,
+        0.1
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "While possessing Venom, increases all squad members' CRIT DMG by 40%, with Cissia gaining an additional 10%. The effect lasts until 30s after Venom is depleted."
+    }
+  },
+  {
+    "gameId": "1531",
+    "name": "Additional Ability: Blazing Starlight",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color>, <color=#FFFFFF>Defense</color>, or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.2
+      ],
+      "stacks": null,
+      "durationSec": 45,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Hitting an enemy with EX Special Attack: Cool Wheelie, the 4th hit of Basic Attack: Knight's Technique, Chain Attack, or Ultimate grants 1 stack of Starlight for 45s, up to a maximum of 2 stacks, Only one stack can be obtained per use of a skill. Each stack increases the DMG of Chain Attacks, Ultimates, EX Special Attacks, and Basic Attack: Full-Throttle Starlight by 20%."
+    }
+  },
+  {
+    "gameId": "1541",
+    "name": "Additional Ability: Vessel of Ice",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.3,
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": 30,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When using an EX Special Attack, Promeia's Ice Anomaly Buildup Rate increases by 30% for 30s. Repeated triggers refresh the duration.\nWhen any squad member applies the Frostbite effect to an enemy, its duration is increased by 3s.\nWhen Promeia's EX Special Attack hits an enemy, it inflicts Presumption of Guilt. When any squad member triggers Abloom on a target with Presumption of Guilt, it ignores 40% of the target's DEF. Presumption of Guilt lasts 30s, and repeated triggers refresh the duration."
+    }
+  },
+  {
+    "gameId": "1551",
+    "name": "Additional Ability: Glorious Legion",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Support</color> character:",
+    "effect": {
+      "percents": [
+        0.4
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Pyrois' CRIT DMG increases by 40%.\nUsing a Chain Attack grants 300 Decibels."
+    }
+  },
+  {
+    "gameId": "1561",
+    "name": "Additional Ability: Tea Party Etiquette",
+    "conditionType": "same_attribute",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.1,
+        6.8,
+        0.07,
+        0.3,
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Velina's Windswept and Vortex DMG increases by 10%. When the heavy attack from an Ultimate hits an enemy suffering a Wind Attribute Anomaly, it triggers an instance of Abloom DMG against the target: resolves one additional instance of Attribute Anomaly DMG, fixed at 680% of Wind Attribute Anomaly DMG.\nFor Core Passive: Breeze in Bloom, the Attribute Anomaly Buildup RES reduction from  is further increased by 7%, while Daze inflicted increases by 30%, and accumulated Attribute Anomaly Buildup increases by 15%."
+    }
+  },
+  {
+    "gameId": "1571",
+    "name": "Additional Ability: Advantage in Numbers",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character, or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.03,
+        0.2
+      ],
+      "stacks": 10,
+      "durationSec": null,
+      "cooldownSec": 0.5,
+      "energy": null,
+      "raw": "When Norma, her creations, or Combat Bangboo hit an enemy, they apply 1 stack of Tech Divide. Each stack of Tech Divide increases the target's Stun DMG Multiplier by 3%, stacking up to 10 times. This effect can stack once every 0.5s.\nEnemies with Tech Divide stacks have their Stun duration increased by 2s upon becoming Stunned. This Stun duration increase cannot stack with similar effects. When an enemy affected by Tech Divide recovers from Stun, the Tech Divide effect ends.\nWhile En-Nah Barrage is active, Norma's ATK increases by 44. This effect scales with character level, increasing by 14 per level, up to a maximum increase of 870.\nWhile En-Nah Barrage is active, DMG dealt by all squad members increases by 20%."
+    }
+  },
+  {
+    "gameId": "1581",
+    "name": "Additional Ability: Invitation to Bloom",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same faction:",
+    "effect": {
+      "percents": [
+        0.06,
+        0.12,
+        0.4,
+        0.06,
+        0.12,
+        0.35,
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When there are 1/2/3 Anomaly characters in the squad, upon entering the battlefield, all squad members gain an ATK increase equal to 6%/12%/40% of Remielle's initial ATK, up to a maximum increase of 1,600 ATK. Remielle's Daze dealt while in the  state increases by 6%/12%/35%.\nWhen applying Lumiflux Buildup to an enemy, Remielle also applies the Prismatic effect: All squad members' attacks against enemies with the Prismatic effect have 15% increased Anomaly Buildup Rate. Prismatic is removed when the enemy no longer has Lumiflux Buildup. After Prismatic is removed, the Anomaly Buildup Rate increase persists for an additional 8s."
+    }
+  },
+  {
+    "gameId": "1591",
+    "name": "Additional Ability: Legion of the Skies",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Stun</color> character:",
+    "effect": {
+      "percents": [
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Sigrid's ATK increases by 120. This effect scales with character level, with each level providing an additional increase of 12, up to a maximum increase of 840.\nDMG increases by 15% when hitting enemies in the Contamination state."
+    }
+  },
+  {
+    "gameId": "1601",
+    "name": "Additional Ability: Mark of a Leader",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color>, <color=#FFFFFF>Defense</color>, or <color=#FFFFFF>Armorer</color> character:",
+    "effect": {
+      "percents": [
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": 45,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Upon entering combat, or when Sunbringer uses any EX Special Attack, Basic Attack: Flagbearer - Gathering Blades, Chain Attack, or Dash Attack: Expedition - Shadowrealm Assault, all Armorer Agents in the squad enter the  state. While in the All Wishes United state,  is increased by 25% for 45s. Entering the All Wishes United state again resets its duration."
+    }
+  },
+  {
+    "gameId": "1611",
+    "name": "Additional Ability: Bloodline Legacy",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Stun</color> or <color=#FFFFFF>Armorer</color> character, or shares the same attribute:",
+    "effect": {
+      "percents": [
+        0.25
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 18,
+      "energy": null,
+      "raw": "When any Agent in the squad triggers Contamination, Claret gains 300 Decibels. This effect can trigger once every 18s.\nWhen Claret or another squad member triggers Maim, all Armorer Agents in the squad enter Remnant Edge. While in the Remnant Edge state, Laceration DMG is increased by 25%, lasting 40s. Triggering Remnant Edge again refreshes its duration."
+    }
+  },
+  {
+    "gameId": "1621",
+    "name": "Additional Ability: Porcelloy Heart",
+    "conditionType": "unknown",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color>, <color=#FFFFFF>Rupture</color>, or <color=#FFFFFF>Armorer</color> character:",
+    "effect": {
+      "percents": [
+        0.08,
+        0.012,
+        0.8,
+        0.3,
+        0.08,
+        0.3
+      ],
+      "stacks": null,
+      "durationSec": 50,
+      "cooldownSec": 180,
+      "energy": null,
+      "raw": "Roxy's DMG increases by 8%. This effect increases with character level, increasing by 1.2% per level, up to 80%.\nWhen any squad member's attack hits an enemy, it increases their Stun DMG Multiplier by 30%. When an enemy becomes Stunned, its Stun duration is extended by 2s. This Stun duration increase does not stack with similar effects. The effect is removed once the Stun ends.\nWhile an enemy is in the Windswept state applied by a squad member, the direct Wind DMG they take and the direct DMG they take of the attribute that triggered Contamination are increased by 8%.\nUpon entering the battlefield, restores 40 Energy. In Investigation Zone Mode, this effect can trigger once every 180s.\nWindswept applied by all squad members lasts 20s longer.\nWhen using an EX Special Attack, Roxy's Anomaly Buildup Rate increases by 30% for 50s. Repeated triggers reset the duration."
+    }
+  },
+  {
+    "gameId": "1631",
+    "name": "Additional Ability: Optimal Setup",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Stun</color> character, or shares the same faction:",
+    "effect": {
+      "percents": [
+        0.01,
+        1
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "For every 1% CRIT Rate Severian has, his ATK increases by 8.5. This effect is capped at 100% CRIT Rate."
+    }
+  },
+  {
+    "gameId": "1641",
+    "name": "Additional Ability: Krampus Ace",
+    "conditionType": "same_faction",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same faction:",
+    "effect": {
+      "percents": [
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "Anomaly DMG against enemies in the  state gains 15% increased CRIT DMG."
+    }
+  },
+  {
+    "gameId": "1651",
+    "name": "Additional Ability: Mercy Is Not Forgiveness",
+    "conditionType": "support",
+    "conditionText": "When another character in your squad is a <color=#FFFFFF>Support</color> or <color=#FFFFFF>Anomaly</color> character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "When Kafka applies Shock to an enemy, the effect's duration increases by 3s. The maximum duration of Electric Attribute Anomalies extended by Basic Attack: Discordant Echo is increased to 13s.\nUpon entering combat or when another squad member applies an Attribute Anomaly to an enemy, if Kafka's initial Energy Regen exceeds 1.2, her Anomaly Mastery increases by 10 for every 0.12 of initial Energy Regen above this threshold, up to a maximum increase of 140. This effect lasts 30s, and repeated triggers reset the duration."
+    }
+  },
+  {
+    "gameId": "1661",
+    "name": "Additional Ability: Rhythmic Resonance",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is an Armorer or Stun character:",
+    "effect": {
+      "percents": [],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": 600,
+      "energy": null,
+      "raw": "Upon entering the battlefield, gain 3,000 Decibels. In Investigation Zone Mode, this effect can trigger once every 600s.\nAll Stun characters in the squad gain 80 ATK. This bonus increases by 12 for each of Robin's levels, up to a maximum increase of 800 ATK."
+    }
+  },
+  {
+    "gameId": "1671",
+    "name": "Additional Ability",
+    "conditionType": "stun",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Stun</color> character, or shares the same Faction:",
+    "effect": {
+      "percents": [
+        0.2,
+        0.5,
+        0.01,
+        0.15
+      ],
+      "stacks": null,
+      "durationSec": 50,
+      "cooldownSec": 180,
+      "energy": null,
+      "raw": "When Cecilia enters combat as the active character, or is switched in as the active character while in-combat, if her Energy is below 80, it is immediately restored to 80. This effect can trigger once every 180s.\nWhen Cecilia's EX Special Attack 02 or EX Special Attack 01 hits an enemy, the target's Stun DMG Multiplier increases by 20% for 50s, and repeated triggers reset the duration.\nWhen Cecilia's initial CRIT Rate exceeds 50%, every 1% above that threshold grants her an additional 2 Anomaly Mastery, up to a maximum increase of {CAL:(1-0.5)*2,100,2}.\nWhen any squad member triggers Cleanse, DMG dealt by all squad members increases by 15% for 50s, and repeated triggers reset the duration."
+    }
+  },
+  {
+    "gameId": "1691",
+    "name": "Additional Ability:",
+    "conditionType": "support_or_stun",
+    "conditionText": "When another character in your squad is an <color=#FFFFFF>Support</color>, <color=#FFFFFF>Stun</color>, or <color=#FFFFFF>Defense</color> Character:",
+    "effect": {
+      "percents": [
+        0.04,
+        0.6
+      ],
+      "stacks": null,
+      "durationSec": null,
+      "cooldownSec": null,
+      "energy": null,
+      "raw": "If Hugie's initial HP is above 12,000, every 500 HP above that amount increases Hugie's CRIT Rate by 4%, up to a maximum increase of 60%."
+    }
+  }
+]
