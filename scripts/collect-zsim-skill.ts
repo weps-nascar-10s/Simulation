@@ -65,7 +65,7 @@ const motion = rows
     swapCancelTicks: Number(row.swap_cancel_ticks || 0),
     hitTimes: row.hit_times,
   }))
-  .filter((row) => Number.isFinite(row.gameId) && Number.isFinite(row.damageRatio) && Number.isFinite(row.ticks) && row.ticks > 0);
+  .filter((row) => Number.isFinite(row.gameId) && Number.isFinite(row.damageRatio) && Number.isFinite(row.ticks) && row.ticks >= 0);
 
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(output, JSON.stringify(motion, null, 2));

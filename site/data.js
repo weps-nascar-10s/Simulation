@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "meta": {
     "datasetVersion": "0.3.0+3.5.1",
     "gameVersion": "3.5.1",
-    "generatedAt": "2026-12-15T07:39:10.397Z"
+    "generatedAt": "2026-12-15T07:52:39.641Z"
   },
   "seasons": [
     {
@@ -1406,7 +1406,7 @@ window.SITE_DATA = {
             "basePercent": 1571.1,
             "growthPercent": 142.9,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           },
           {
             "id": "zzz:skill:1021:1021013:quick-assist-cat-s-paw",
@@ -1415,7 +1415,7 @@ window.SITE_DATA = {
             "basePercent": 94.5,
             "growthPercent": 8.6,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           },
           {
             "id": "zzz:skill:1021:1021017:assist-follow-up-shadow-strike",
@@ -1424,7 +1424,7 @@ window.SITE_DATA = {
             "basePercent": 300.4,
             "growthPercent": 27.4,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           }
         ]
       },
@@ -1515,7 +1515,7 @@ window.SITE_DATA = {
             "basePercent": 1512.6,
             "growthPercent": 137.6,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           },
           {
             "id": "zzz:skill:1011:1011012:quick-assist-thunderfall",
@@ -1524,7 +1524,7 @@ window.SITE_DATA = {
             "basePercent": 61.7,
             "growthPercent": 5.7,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           },
           {
             "id": "zzz:skill:1011:1011016:assist-follow-up-lightning-whirl",
@@ -1533,7 +1533,7 @@ window.SITE_DATA = {
             "basePercent": 335.2,
             "growthPercent": 30.5,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           }
         ]
       },
@@ -1615,7 +1615,7 @@ window.SITE_DATA = {
             "basePercent": 817,
             "growthPercent": 74.4,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 5.966666666666667
           },
           {
             "id": "zzz:skill:1031:1031301:chain-attack-ether-shellacking",
@@ -1633,7 +1633,7 @@ window.SITE_DATA = {
             "basePercent": 1520,
             "growthPercent": 138.2,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           },
           {
             "id": "zzz:skill:1031:1031401:quick-assist-emergency-bombard",
@@ -1651,7 +1651,7 @@ window.SITE_DATA = {
             "basePercent": 377.1,
             "growthPercent": 34.3,
             "maxLevel": 16,
-            "durationSec": null
+            "durationSec": 0
           }
         ]
       }
@@ -1733,7 +1733,7 @@ window.SITE_DATA = {
           "basePercent": 1512.6,
           "growthPercent": 137.6,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1011:1011012:quick-assist-thunderfall",
@@ -1742,7 +1742,7 @@ window.SITE_DATA = {
           "basePercent": 61.7,
           "growthPercent": 5.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1011:1011016:assist-follow-up-lightning-whirl",
@@ -1751,7 +1751,7 @@ window.SITE_DATA = {
           "basePercent": 335.2,
           "growthPercent": 30.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -1830,7 +1830,7 @@ window.SITE_DATA = {
           "basePercent": 1571.1,
           "growthPercent": 142.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1021:1021013:quick-assist-cat-s-paw",
@@ -1839,7 +1839,7 @@ window.SITE_DATA = {
           "basePercent": 94.5,
           "growthPercent": 8.6,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1021:1021017:assist-follow-up-shadow-strike",
@@ -1848,7 +1848,7 @@ window.SITE_DATA = {
           "basePercent": 300.4,
           "growthPercent": 27.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -1918,7 +1918,7 @@ window.SITE_DATA = {
           "basePercent": 817,
           "growthPercent": 74.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 5.966666666666667
         },
         {
           "id": "zzz:skill:1031:1031301:chain-attack-ether-shellacking",
@@ -1936,7 +1936,7 @@ window.SITE_DATA = {
           "basePercent": 1520,
           "growthPercent": 138.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1031:1031401:quick-assist-emergency-bombard",
@@ -1954,7 +1954,7 @@ window.SITE_DATA = {
           "basePercent": 377.1,
           "growthPercent": 34.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2042,7 +2042,7 @@ window.SITE_DATA = {
           "basePercent": 2103,
           "growthPercent": 191.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1041:1041019:quick-assist-covering-fire",
@@ -2051,7 +2051,7 @@ window.SITE_DATA = {
           "basePercent": 120.8,
           "growthPercent": 11,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1041:1041023:assist-follow-up-reignition",
@@ -2060,7 +2060,7 @@ window.SITE_DATA = {
           "basePercent": 383.7,
           "growthPercent": 34.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2227,7 +2227,7 @@ window.SITE_DATA = {
           "basePercent": 129.2,
           "growthPercent": 11.899999999999999,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1061:1061011:ex-special-attack-skirt-alert",
@@ -2236,7 +2236,7 @@ window.SITE_DATA = {
           "basePercent": 1725.4,
           "growthPercent": 157,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1061:1061017:chain-attack-sorry",
@@ -2254,7 +2254,7 @@ window.SITE_DATA = {
           "basePercent": 2028.8,
           "growthPercent": 184.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1061:1061019:quick-assist-emergency-measures",
@@ -2272,7 +2272,7 @@ window.SITE_DATA = {
           "basePercent": 547.5,
           "growthPercent": 49.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2378,7 +2378,7 @@ window.SITE_DATA = {
           "basePercent": 64.2,
           "growthPercent": 5.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1071:1071024:assist-follow-up-aiding-blade",
@@ -2387,7 +2387,7 @@ window.SITE_DATA = {
           "basePercent": 407.2,
           "growthPercent": 37.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1071:1071025:counter-assist-bastion-suppression",
@@ -2475,7 +2475,7 @@ window.SITE_DATA = {
           "basePercent": 93.4,
           "growthPercent": 8.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1081:1081021:assist-follow-up-fatal-shot",
@@ -2484,7 +2484,7 @@ window.SITE_DATA = {
           "basePercent": 388.8,
           "growthPercent": 35.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2624,7 +2624,7 @@ window.SITE_DATA = {
           "basePercent": 215.2,
           "growthPercent": 19.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 1.45
         },
         {
           "id": "zzz:skill:1101:1101104:ex-special-attack-boiling-furnace",
@@ -2651,7 +2651,7 @@ window.SITE_DATA = {
           "basePercent": 3242.8,
           "growthPercent": 294.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1101:1101501:quick-assist-coming-thru",
@@ -2660,7 +2660,7 @@ window.SITE_DATA = {
           "basePercent": 183.8,
           "growthPercent": 16.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1101:1101505:assist-follow-up-hammer-bell",
@@ -2669,7 +2669,7 @@ window.SITE_DATA = {
           "basePercent": 359.2,
           "growthPercent": 32.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2766,7 +2766,7 @@ window.SITE_DATA = {
           "basePercent": 1816.4,
           "growthPercent": 165.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1111:1111018:quick-assist-shoulder-to-shoulder",
@@ -2784,7 +2784,7 @@ window.SITE_DATA = {
           "basePercent": 365.4,
           "growthPercent": 33.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1111:1111023:assist-follow-up-limit-burst",
@@ -2793,7 +2793,7 @@ window.SITE_DATA = {
           "basePercent": 325.8,
           "growthPercent": 29.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2863,7 +2863,7 @@ window.SITE_DATA = {
           "basePercent": 1643,
           "growthPercent": 149.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1121:1121016:quick-assist-joint-account",
@@ -2872,7 +2872,7 @@ window.SITE_DATA = {
           "basePercent": 96.7,
           "growthPercent": 8.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1121:1121020:assist-follow-up-don-t-break-contract",
@@ -2881,7 +2881,7 @@ window.SITE_DATA = {
           "basePercent": 325.9,
           "growthPercent": 29.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -2951,7 +2951,7 @@ window.SITE_DATA = {
           "basePercent": 233.29999999999998,
           "growthPercent": 21.25,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 1.0666666666666667
         },
         {
           "id": "zzz:skill:1131:1131012:special-attack-rally",
@@ -2960,7 +2960,7 @@ window.SITE_DATA = {
           "basePercent": 635.2,
           "growthPercent": 57.900000000000006,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 5.133333333333334
         },
         {
           "id": "zzz:skill:1131:1131018:chain-attack-pudding-slash",
@@ -2978,7 +2978,7 @@ window.SITE_DATA = {
           "basePercent": 1989.8,
           "growthPercent": 180.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1131:1131020:quick-assist-a-set-for-two",
@@ -2987,7 +2987,7 @@ window.SITE_DATA = {
           "basePercent": 113.4,
           "growthPercent": 10.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1131:1131024:assist-follow-up-sweeping-strike",
@@ -3030,7 +3030,7 @@ window.SITE_DATA = {
           "basePercent": 187,
           "growthPercent": 17,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1141:1141012:special-attack-time-to-hunt",
@@ -3066,7 +3066,7 @@ window.SITE_DATA = {
           "basePercent": 1694.1,
           "growthPercent": 154.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1141:1141022:quick-assist-wolf-pack",
@@ -3075,7 +3075,7 @@ window.SITE_DATA = {
           "basePercent": 63.1,
           "growthPercent": 5.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1141:1141026:assist-follow-up-vengeful-counterattack",
@@ -3084,7 +3084,7 @@ window.SITE_DATA = {
           "basePercent": 288.3,
           "growthPercent": 26.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3190,7 +3190,7 @@ window.SITE_DATA = {
           "basePercent": 349.1,
           "growthPercent": 31.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3375,7 +3375,7 @@ window.SITE_DATA = {
           "basePercent": 84.4,
           "growthPercent": 7.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1171:1171022:assist-follow-up-scorching-dew",
@@ -3445,7 +3445,7 @@ window.SITE_DATA = {
           "basePercent": 571.3,
           "growthPercent": 52,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1181:1181010:ultimate-demolition-blast-beware",
@@ -3463,7 +3463,7 @@ window.SITE_DATA = {
           "basePercent": 45.5,
           "growthPercent": 4.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1181:1181012:assist-follow-up-counter-volt-needle",
@@ -3472,7 +3472,7 @@ window.SITE_DATA = {
           "basePercent": 359.3,
           "growthPercent": 32.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3506,7 +3506,7 @@ window.SITE_DATA = {
           "basePercent": 348.09999999999997,
           "growthPercent": 31.700000000000003,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 3.0833333333333335
         },
         {
           "id": "zzz:skill:1191:1191013:dash-attack-monstrous-wave",
@@ -3578,7 +3578,7 @@ window.SITE_DATA = {
           "basePercent": 1890.8,
           "growthPercent": 171.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1191:1191018:quick-assist-shark-sentinel",
@@ -3587,7 +3587,7 @@ window.SITE_DATA = {
           "basePercent": 121.1,
           "growthPercent": 11.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1191:1191022:assist-follow-up-shark-cruiser",
@@ -3596,7 +3596,7 @@ window.SITE_DATA = {
           "basePercent": 437.9,
           "growthPercent": 39.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3612,7 +3612,7 @@ window.SITE_DATA = {
           "basePercent": 376.1,
           "growthPercent": 34.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201006:basic-attack-cloud-piercer-drift",
@@ -3621,7 +3621,7 @@ window.SITE_DATA = {
           "basePercent": 69.5,
           "growthPercent": 6.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201007:basic-attack-falling-feather",
@@ -3630,7 +3630,7 @@ window.SITE_DATA = {
           "basePercent": 105.4,
           "growthPercent": 9.6,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201008:basic-attack-ha-oto-no-ya",
@@ -3639,7 +3639,7 @@ window.SITE_DATA = {
           "basePercent": 15.9,
           "growthPercent": 1.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201011:dash-attack-hiten-no-tsuru",
@@ -3648,7 +3648,7 @@ window.SITE_DATA = {
           "basePercent": 80.7,
           "growthPercent": 7.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201012:dodge-counter-hidden-edge",
@@ -3657,7 +3657,7 @@ window.SITE_DATA = {
           "basePercent": 219.6,
           "growthPercent": 20,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201020:dash-attack-hiten-no-tsuru-slash",
@@ -3666,7 +3666,7 @@ window.SITE_DATA = {
           "basePercent": 518.5,
           "growthPercent": 47.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201009:special-attack-nowhere-to-hide",
@@ -3675,7 +3675,7 @@ window.SITE_DATA = {
           "basePercent": 52.3,
           "growthPercent": 4.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201010:ex-special-attack-nowhere-to-run",
@@ -3684,7 +3684,7 @@ window.SITE_DATA = {
           "basePercent": 449.3,
           "growthPercent": 40.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201013:chain-attack-kai-hanare",
@@ -3693,7 +3693,7 @@ window.SITE_DATA = {
           "basePercent": 517.6,
           "growthPercent": 47.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201014:ultimate-zanshin",
@@ -3702,7 +3702,7 @@ window.SITE_DATA = {
           "basePercent": 1953.9,
           "growthPercent": 177.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201015:quick-assist-braced-bow",
@@ -3711,7 +3711,7 @@ window.SITE_DATA = {
           "basePercent": 84.3,
           "growthPercent": 7.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1201:1201019:assist-follow-up-yugamae-slash",
@@ -3720,7 +3720,7 @@ window.SITE_DATA = {
           "basePercent": 307.1,
           "growthPercent": 28,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3799,7 +3799,7 @@ window.SITE_DATA = {
           "basePercent": 2116.7,
           "growthPercent": 192.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1211:1211019:quick-assist-duple-meter-allemande",
@@ -3808,7 +3808,7 @@ window.SITE_DATA = {
           "basePercent": 122.6,
           "growthPercent": 11.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1211:1211021:assist-follow-up-quadruple-meter-gavotte",
@@ -3817,7 +3817,7 @@ window.SITE_DATA = {
           "basePercent": 349.4,
           "growthPercent": 31.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3914,7 +3914,7 @@ window.SITE_DATA = {
           "basePercent": 407.1,
           "growthPercent": 37.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -3966,7 +3966,7 @@ window.SITE_DATA = {
           "basePercent": 176.8,
           "growthPercent": 16.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1241:1241015:special-attack-buckshot-blast",
@@ -4002,7 +4002,7 @@ window.SITE_DATA = {
           "basePercent": 1977.6,
           "growthPercent": 179.8,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1241:1241024:quick-assist-covering-shot",
@@ -4011,7 +4011,7 @@ window.SITE_DATA = {
           "basePercent": 51.4,
           "growthPercent": 4.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1241:1241025:assist-follow-up-defensive-counter",
@@ -4020,7 +4020,7 @@ window.SITE_DATA = {
           "basePercent": 355.8,
           "growthPercent": 32.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -4117,7 +4117,7 @@ window.SITE_DATA = {
           "basePercent": 133.9,
           "growthPercent": 12.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1251:1251020:assist-follow-up-song-of-the-clear-river",
@@ -4126,7 +4126,7 @@ window.SITE_DATA = {
           "basePercent": 376.4,
           "growthPercent": 34.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -4232,7 +4232,7 @@ window.SITE_DATA = {
           "basePercent": 119.2,
           "growthPercent": 10.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1261:1261020:quick-assist-lutz-jump",
@@ -4241,7 +4241,7 @@ window.SITE_DATA = {
           "basePercent": 137.5,
           "growthPercent": 12.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1261:1261024:assist-follow-up-gale-sweep",
@@ -4250,7 +4250,7 @@ window.SITE_DATA = {
           "basePercent": 345.5,
           "growthPercent": 31.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -4266,7 +4266,7 @@ window.SITE_DATA = {
           "basePercent": 383.4,
           "growthPercent": 35,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271005:basic-attack-lightning-strike-electrifie",
@@ -4275,7 +4275,7 @@ window.SITE_DATA = {
           "basePercent": 807,
           "growthPercent": 73.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271011:dash-attack-thunder-assault",
@@ -4284,7 +4284,7 @@ window.SITE_DATA = {
           "basePercent": 110,
           "growthPercent": 10,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271012:dodge-counter-retreat-to-advance",
@@ -4293,7 +4293,7 @@ window.SITE_DATA = {
           "basePercent": 230,
           "growthPercent": 21,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271007:special-attack-thunder-shield-rush",
@@ -4302,7 +4302,7 @@ window.SITE_DATA = {
           "basePercent": 69.2,
           "growthPercent": 6.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271008:ex-special-attack-thunder-shield-rush-hi",
@@ -4311,7 +4311,7 @@ window.SITE_DATA = {
           "basePercent": 1645.8,
           "growthPercent": 149.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271013:chain-attack-final-judgment",
@@ -4320,7 +4320,7 @@ window.SITE_DATA = {
           "basePercent": 704.1,
           "growthPercent": 64.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271014:ultimate-justice-prevails",
@@ -4329,7 +4329,7 @@ window.SITE_DATA = {
           "basePercent": 2024.3,
           "growthPercent": 184.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271015:quick-assist-armed-support",
@@ -4338,7 +4338,7 @@ window.SITE_DATA = {
           "basePercent": 100,
           "growthPercent": 9.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271019:assist-follow-up-public-security-ruling",
@@ -4347,7 +4347,7 @@ window.SITE_DATA = {
           "basePercent": 428.5,
           "growthPercent": 39,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1271:1271020:counter-assist-thunderclap-suppressor",
@@ -4408,7 +4408,7 @@ window.SITE_DATA = {
           "basePercent": 431.8,
           "growthPercent": 39.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 2.85
         },
         {
           "id": "zzz:skill:1281:1281010:ex-special-attack-engine-spin",
@@ -4435,7 +4435,7 @@ window.SITE_DATA = {
           "basePercent": 652.3,
           "growthPercent": 59.3,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1281:1281014:ultimate-hold-on-tight",
@@ -4444,7 +4444,7 @@ window.SITE_DATA = {
           "basePercent": 1660.4,
           "growthPercent": 151,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1281:1281015:quick-assist-brake-tap",
@@ -4453,7 +4453,7 @@ window.SITE_DATA = {
           "basePercent": 130,
           "growthPercent": 11.9,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1281:1281019:assist-follow-up-overtaking-maneuver",
@@ -4462,7 +4462,7 @@ window.SITE_DATA = {
           "basePercent": 400.5,
           "growthPercent": 36.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -4699,7 +4699,7 @@ window.SITE_DATA = {
           "basePercent": 494.5,
           "growthPercent": 45.099999999999994,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311005:basic-attack-interlude",
@@ -4708,7 +4708,7 @@ window.SITE_DATA = {
           "basePercent": 385,
           "growthPercent": 35,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311005:basic-attack-chorus",
@@ -4726,7 +4726,7 @@ window.SITE_DATA = {
           "basePercent": 55,
           "growthPercent": 5,
           "maxLevel": 16,
-          "durationSec": 1.4166666666666667
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311010:dash-attack-lunar-eclipse-melody",
@@ -4735,7 +4735,7 @@ window.SITE_DATA = {
           "basePercent": 80.7,
           "growthPercent": 7.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311011:dodge-counter-umbrella-waltz",
@@ -4744,7 +4744,7 @@ window.SITE_DATA = {
           "basePercent": 110,
           "growthPercent": 10,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311006:special-attack-windchimes-oaths",
@@ -4789,7 +4789,7 @@ window.SITE_DATA = {
           "basePercent": 55,
           "growthPercent": 5,
           "maxLevel": 16,
-          "durationSec": 1.4166666666666667
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1311:1311015:assist-follow-up-three-lifetimes-of-fate",
@@ -4798,7 +4798,7 @@ window.SITE_DATA = {
           "basePercent": 304.6,
           "growthPercent": 27.7,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -4965,7 +4965,7 @@ window.SITE_DATA = {
           "basePercent": 220,
           "growthPercent": 20,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1331:1331011:dash-attack-silver-thorned-melody",
@@ -5364,7 +5364,7 @@ window.SITE_DATA = {
           "basePercent": 432.9,
           "growthPercent": 39.4,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -5549,7 +5549,7 @@ window.SITE_DATA = {
           "basePercent": 59.6,
           "growthPercent": 5.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1381:1381007:special-attack-azure-flash",
@@ -5558,7 +5558,7 @@ window.SITE_DATA = {
           "basePercent": 210.2,
           "growthPercent": 19.2,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0.45
         },
         {
           "id": "zzz:skill:1381:1381008:special-attack-thunder-smite",
@@ -5567,7 +5567,7 @@ window.SITE_DATA = {
           "basePercent": 188.1,
           "growthPercent": 17.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1381:1381011:ex-special-attack-sundering-bolt",
@@ -5612,7 +5612,7 @@ window.SITE_DATA = {
           "basePercent": 407.1,
           "growthPercent": 37.1,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         }
       ]
     },
@@ -5885,7 +5885,7 @@ window.SITE_DATA = {
           "basePercent": 27.5,
           "growthPercent": 2.5,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1411:1411021:basic-attack-sugarburst-sparkles-max",
@@ -5894,7 +5894,7 @@ window.SITE_DATA = {
           "basePercent": 308,
           "growthPercent": 28,
           "maxLevel": 16,
-          "durationSec": null
+          "durationSec": 0
         },
         {
           "id": "zzz:skill:1411:1411022:basic-attack-tanuki-helper",
