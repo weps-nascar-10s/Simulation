@@ -1,0 +1,2961 @@
+{
+  "collected_at": "2026-12-15T07:13:46.785Z",
+  "source": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault",
+  "seasons": [
+    {
+      "id": "2024-12-20",
+      "start": "2024-12-20 04:00:00",
+      "end": "2025-01-10 04:00:00",
+      "version": "1.4",
+      "buffs": [
+        {
+          "name": "Spirit Break",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "* Increases Agent Anomaly Buildup Rate by 30% and Disorder DMG by 40%.\n* When inflicting Disorder on an enemy, recovers all squad members' Energy by 10 and increases Agent's ATK by 25% for 30s. The Energy Generation effect can trigger once every 20s."
+        },
+        {
+          "name": "Swift Resolution",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* Agent ATK increases by 20%, Decibel Generation Rate increases by 20%. Upon launching an Ultimate, Agent ATK increases by an additional 15% for 15s. Ultimate DMG increases by 40%, Daze dealt increases by 20%, and Anomaly Buildup increases by 20%."
+        },
+        {
+          "name": "Interrupt",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Basic Attack, Dodge Counter, EX Special Attack, and Dash Attack DMG increases by 30%.\n* After triggering a Perfect Dodge'' or Perfect Assist, increases all squad members' ATK by 10% and CRIT DMG by 10% for 15s. Stacks up to 3 times. The duration of each stack is calculated separately.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-01-10",
+      "start": "2025-01-10 04:00:00",
+      "end": "2025-01-24 04:00:00",
+      "version": "1.4",
+      "buffs": [
+        {
+          "name": "Graceful Mastery",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Increases Agent Anomaly Buildup Rate by 25% and Anomaly Proficiency by 40.\n* When an enemy suffers an Attribute Anomaly, Agents recover 500 additional Decibels and ATK increases by 30% for 15s. The Decibel recovery effect can trigger once every 15s."
+        },
+        {
+          "name": "Swift Resolution",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* Agent ATK increases by 20%, Decibel Generation Rate increases by 20%. Upon launching an Ultimate, Agent ATK increases by an additional 15% for 15s. Ultimate DMG increases by 40%, Daze dealt increases by 20%, and Anomaly Buildup increases by 20%."
+        },
+        {
+          "name": "Overthrow",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* Increases Agent Daze by 25% and Chain Attack DMG by 80%.\n* When a Chain Attack is triggered, the Agent recovers 20 Energy, and DMG increases by 50% for 20s.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-01-24",
+      "start": "2025-01-24 04:00:00",
+      "end": "2025-02-07 04:00:00",
+      "version": "1.5",
+      "buffs": [
+        {
+          "name": "Aberration",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "* Increases the Agent's Anomaly Buildup Rate by 20%.\n* When inflicting Attribute Anomaly on enemies, all squad members gain 60 points of Anomaly Proficiency, and DMG caused by Disorder increases by 40% for 15 seconds."
+        },
+        {
+          "name": "Frosty Thunder",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* The Agent's  and  will increase by 25%.\n* DMG dealt by Basic Attack, Dodge Counter, and Dash Attack increases by 40%, ignoring 15% of the enemy's DEF."
+        },
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\n* Each use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|mechanics1   = DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state.",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-02-07",
+      "start": "2025-02-07 04:00:00",
+      "end": "2025-02-21 04:00:00",
+      "version": "1.5",
+      "buffs": [
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\n* Each use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Dazing Force",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* The Agent's Daze value dealt increases by 15%, and the DMG dealt by Chain Attack increases by 60%.\n* Each use of Chain Attack increases the all squad members' ATK by 10% for 20 seconds, stacking up to 4 times. The duration of each stack is calculated separately."
+        },
+        {
+          "name": "Interrupt",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Basic Attack, Dodge Counter, EX Special Attack, and Dash Attack DMG increases by 30%.\n* After triggering a Perfect Dodge or Perfect Assist, increases all squad members' ATK by 10% and CRIT DMG by 10% for 15s. Stacks up to 3 times. The duration of each stack is calculated separately.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|mechanics1   = DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder'' on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state.",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder'' on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-02-21",
+      "start": "2025-02-21 04:00:00",
+      "end": "2025-03-07 04:00:00",
+      "version": "1.5",
+      "buffs": [
+        {
+          "name": "Dazing Force",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* The Agent's Daze value dealt increases by 15%, and the DMG dealt by Chain Attack increases by 60%.\n* Each use of Chain Attack increases the all squad members' ATK by 10% for 20 seconds, stacking up to 4 times. The duration of each stack is calculated separately."
+        },
+        {
+          "name": "Blazing Chill",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* The Agent's Fire Anomaly Buildup Rate and Ice Anomaly Buildup Rate increase by 20%, and ATK increases by 25%.\n* When inflicting Attribute Anomaly on enemies, the Agent restores 300 Decibels and increases Anomaly Proficiency by 80 points, lasting 15s."
+        },
+        {
+          "name": "Final Assault",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Decibel Generation Rate increases by 20%.\n* Ultimate DMG increases by 30%. When the Ultimate hits an enemy, it reduces the enemy's DEF by 15% for 20s.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-03-07",
+      "start": "2025-03-07 04:00:00",
+      "end": "2025-03-20 04:00:00",
+      "version": "1.5",
+      "buffs": [
+        {
+          "name": "Electrospark",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* The Agent's Fire DMG and Electric DMG will increase by 25%.\n* After triggering Chain Attack, Perfect Assist, or Quick Assist, the Agent's CRIT Rate increases by 20% and CRIT DMG increases by 40% for 20s."
+        },
+        {
+          "name": "Anomaly Surge",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* The Agent's Anomaly Buildup Rate increases by 10%, and when a shield is active, the Anomaly Buildup Rate further increases by 20%.\n* When attacking enemies in an Attribute Anomaly state, the Agent's DMG increases by 40%."
+        },
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\n* Each use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-03-21",
+      "start": "2025-03-21 04:00:00",
+      "end": "2025-04-04 04:00:00",
+      "version": "1.6",
+      "buffs": [
+        {
+          "name": "Swift Advance",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Damage dealt by Agent Aftershocks and Chain Attacks is increased by 30%.\n* When an Aftershock or Dodge Counter hits an enemy, all squad members' ATK is increased by 15%, and CRIT DMG is increased by 40% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Graceful Mastery",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Increases Agent Anomaly Buildup Rate by 25% and Anomaly Proficiency by 40%.\n* When an enemy suffers an Attribute Anomaly, Agents recover 500 additional Decibels and ATK increases by 30% for 15s. The Decibel recovery effect can trigger once every 15s."
+        },
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\n* Each use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-04-04",
+      "start": "2025-04-04 04:00:00",
+      "end": "2025-04-18 04:00:00",
+      "version": "1.6",
+      "buffs": [
+        {
+          "name": "Swift Advance",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Damage dealt by Agent Aftershocks and Chain Attacks is increased by 30%.\n* When an Aftershock or Dodge Counter hits an enemy, all squad members' ATK is increased by 15%, and CRIT DMG is increased by 40% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Worn Out",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* The Daze dealt by Agents is increased by 10%, and the DMG dealt by Chain Attacks is increased by 50%.\n* When Chain Attacks hit an enemy, the enemy's Stun DMG Multiplier is increased by 25%, and all squad members' ATK is increased by 20% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Blazing Chill",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Agent Fire Anomaly Buildup Rate and Ice Anomaly Buildup Rate increase by 20%, and ATK increases by 25%.\n* When inflicting an Attribute Anomaly on enemies, the Agent restores 400 Decibels and Anomaly Proficiency is increased by 80, lasting 15s. Decibels recovery can be triggered once every 15s.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-04-18",
+      "start": "2025-04-18 04:00:00",
+      "end": "2025-05-02 04:00:00",
+      "version": "1.6",
+      "buffs": [
+        {
+          "name": "Worn Out",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* The Daze dealt by Agents is increased by 10%, and the DMG dealt by Chain Attacks is increased by 50%.\n* When Chain Attacks hit an enemy, the enemy's Stun DMG Multiplier is increased by 25%, and all squad members' ATK is increased by 20% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Metamorphosis",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Agent Fire Anomaly Buildup Rate and Ether Anomaly Buildup Rate is increased by 20%, and Anomaly Proficiency by 80.\n* When triggering an Attribute Anomaly, the enemy's DEF is reduced by 15%, and the damage they receive from Attribute Anomalies will be increased by 40% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Final Assault",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Decibel Generation Rate increases by 20%.\n* Ultimate DMG increases by 30%. When the Ultimate hits an enemy, it reduces the enemy's DEF by 15% for 20s.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-05-02",
+      "start": "2025-05-02 04:00:00",
+      "end": "2025-05-16 04:00:00",
+      "version": "1.7",
+      "buffs": [
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\n* Each use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Swift Advance",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Damage dealt by Agent Aftershocks and Chain Attacks is increased by 30%.\n* When an Aftershock or Dodge Counter hits an enemy, all squad members' ATK is increased by 15%, and CRIT DMG is increased by 40% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Transformation Charge",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Agent Ether Anomaly Buildup Rate and Physical Anomaly Buildup Rate is increased by 25%, and Anomaly Proficiency by 60 points.\n* When triggering an Attribute Anomaly, the enemy's DEF is reduced by 10%, and the damage they receive from Attribute Anomalies will be increased by 30% for 20s. Repeated triggers reset the duration.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-05-16",
+      "start": "2025-05-16 04:00:00",
+      "end": "2025-05-30 04:00:00",
+      "version": "1.7",
+      "buffs": [
+        {
+          "name": "Raging Storm",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "* Agent Special Attack, EX Special Attack, and Ultimate DMG increases by 30%.\n* When an EX Special Attack or Aftershock hits the enemy, the Agent's CRIT DMG increases by 30% for 20s, and the enemy's DEF is reduced by 15% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Graceful Mastery",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "* Increases Agent Anomaly Buildup Rate by 25% and Anomaly Proficiency by 40%.\n* When an enemy suffers an Attribute Anomaly, Agents recover 500 additional Decibels and ATK increases by 30% for 15s. The Decibel recovery effect can trigger once every 15s."
+        },
+        {
+          "name": "Worn Out",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "* The Daze dealt by Agents is increased by 10%, and the DMG dealt by Chain Attacks is increased by 50%.\n* When Chain Attacks hit an enemy, the enemy's Stun DMG Multiplier is increased by 25%, and all squad members' ATK is increased by 20% for 15s. Repeated triggers reset the duration.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-05-30",
+      "start": "2025-05-30 04:00:00",
+      "end": "2025-06-13 04:00:00",
+      "version": "1.7",
+      "buffs": [
+        {
+          "name": "Collapse",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "*  Agent Dodge Counter and EX Special Attack DMG increases by 30%.\n* When an Agent hits an enemy that is not Stunned, the Daze dealt increases by 10%. When hitting a Stunned enemy, CRIT DMG increases by 30%, and the enemy's Stun DMG Multiplier increases by 25%."
+        },
+        {
+          "name": "Sonata",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "* Agent Decibel Generation Rate increases by 20%.\n* Ultimates and EX Special Attacks ignore 20% of DMG RES on hit. After an Ultimate hits enemies, Agent Ultimate and EX Special Attack DMG increase by 50% for 30s, repeated triggers reset the duration."
+        },
+        {
+          "name": "Aberration",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "* Increases the Agent's Anomaly Buildup Rate by 20%.\n* When inflicting Attribute Anomaly on enemies, all squad members gain 60 points of Anomaly Proficiency, and DMG caused by Disorder increases by 40% for 15 seconds.\n|}"
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-06-13",
+      "start": "2025-06-13 04:00:00",
+      "end": "2025-06-27 04:00:00",
+      "version": "2.0",
+      "buffs": [
+        {
+          "name": "Meditation",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Max HP increases by 30%, Ultimate DMG increases by 40%.\nAfter using an Ultimate, Energy and Adrenaline Generation Rate increase by 15%, Ether DMG and Ice DMG increase by 40% for 20s."
+        },
+        {
+          "name": "Interrupt",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Basic Attack, Dodge Counter, EX Special Attack, and Dash Attack DMG increases by 30%.\nAfter triggering a Perfect Dodge or Perfect Assist, increases all squad members' ATK by 10% and CRIT DMG by 10% for 15s. Stacks up to 3 times. The duration of each stack is calculated separately."
+        },
+        {
+          "name": "Transformation Charge",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Ether Anomaly Buildup Rate and Physical Anomaly Buildup Rate is increased by 25%, and Anomaly Proficiency by 60 points.\nWhen triggering an Attribute Anomaly, the enemy's DEF is reduced by 10%, and the damage they receive from Attribute Anomalies will be increased by 30% for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-06-27",
+      "start": "2025-06-27 04:00:00",
+      "end": "2025-07-11 04:00:00",
+      "version": "2.0",
+      "buffs": [
+        {
+          "name": "Lingering Illness",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "After Stunning enemies, their Stun DMG Multiplier increases by 25%, and their Stun recovery speed decreases by 10%\nAfter an Agent uses a Chain Attack, their ATK increases by 20% and CRIT DMG by 30% for 20s."
+        },
+        {
+          "name": "Sonata",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Decibel Generation Rate increases by 20%.\nUltimates and EX Special Attacks ignore 20% of DMG RES on hit. After an Ultimate hits enemies, Agent Ultimate and EX Special Attack DMG increase by 50% for 30s, repeated triggers reset the duration."
+        },
+        {
+          "name": "Graceful Mastery",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Increases Agent Anomaly Buildup Rate by 25% and Anomaly Proficiency by 40.\nWhen an enemy suffers an Attribute Anomaly, Agents recover 500 additional Decibels and ATK increases by 30% for 15s. The Decibel recovery effect can trigger once every 15s."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-07-11",
+      "start": "2025-07-11 04:00:00",
+      "end": "2025-07-25 04:00:00",
+      "version": "2.0",
+      "buffs": [
+        {
+          "name": "Meditation",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Max HP increases by 30%, Ultimate DMG increases by 40%.\nAfter using an Ultimate, Energy and Adrenaline Generation Rate increase by 15%, Ether DMG and Ice DMG increase by 40% for 20s."
+        },
+        {
+          "name": "Illusory Surge",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Ether Anomaly Buildup Rate and Physical Anomaly Buildup Rate increases by 20%, Anomaly Proficiency increases by 60.\nWhen an Agent hits enemies affected by Attribute Anomaly, DMG dealt increases by 25% and ignores 15% of enemy DEF."
+        },
+        {
+          "name": "Rapid Aid",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "The Agent's Energy generation rate increases by 25%, and the DMG dealt by Quick Assist increases by 50%.\nEach use of Quick Assist increases all squad members' ATK by 10% for 20s, stacking up to 3 times. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-07-25",
+      "start": "2025-07-25 04:00:00",
+      "end": "2025-08-08 04:00:00",
+      "version": "2.1",
+      "buffs": [
+        {
+          "name": "Meditation",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Max HP increases by 30%, Ultimate DMG increases by 40%.\nAfter using an Ultimate, Energy and Adrenaline Generation Rate increase by 15%, Ether DMG and Ice DMG increase by 40% for 20s."
+        },
+        {
+          "name": "Artful",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent DMG increases by 20% and Physical DMG increases by an additional 20%.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's DEF decreases by 10% for 10s. After inflicting Disorder on an enemy, the enemy's DEF further decreases by 25% for 10s. Each effect's duration refreshes individually."
+        },
+        {
+          "name": "Worn Out",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "The Daze dealt by Agents is increased by 10%, and the DMG dealt by Chain Attacks is increased by 50%.\nWhen Chain Attacks hit an enemy, the enemy's Stun DMG Multiplier is increased by 25%, and all squad members' ATK is increased by 20% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-08-08",
+      "start": "2025-08-08 04:00:00",
+      "end": "2025-08-22 04:00:00",
+      "version": "2.1",
+      "buffs": [
+        {
+          "name": "Artful",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent DMG increases by 20% and Physical DMG increases by an additional 20%.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's DEF decreases by 10% for 10s. After inflicting Disorder on an enemy, the enemy's DEF further decreases by 25% for 10s. Each effect's duration refreshes individually."
+        },
+        {
+          "name": "Power On",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Assist Attacks, EX Special Attacks, and Ultimates deal 25% more DMG.\nWhen an Agent triggers Quick Assist or Chain Attack, Decibel Generation Rate increases by 30%, and attacks ignore 20% of enemy RES for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Raging Storm",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent Special Attack, EX Special Attack, and Ultimate DMG increases by 30%.\nWhen an EX Special Attack or Aftershock hits the enemy, the Agent's CRIT DMG increases by 30% for 20s, and the enemy's DEF is reduced by 15% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-08-22",
+      "start": "2025-08-22 04:00:00",
+      "end": "2025-09-05 04:00:00",
+      "version": "2.1",
+      "buffs": [
+        {
+          "name": "Power Boost",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "For Agents, Electric DMG and Physical DMG increase by 30%.\nWhen inflicting Attribute Anomaly on enemies, for the whole squad, ATK increases by 8% and Decibel Generation Rate increases by 8% for 20s, stacking up to 4 times. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Sonata",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Decibel Generation Rate increases by 20%.\nUltimates and EX Special Attacks ignore 20% of DMG RES on hit. After an Ultimate hits enemies, Agent Ultimate and EX Special Attack DMG increase by 50% for 30s, repeated triggers reset the duration."
+        },
+        {
+          "name": "Lingering Illness",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "After Stunning enemies, their Stun DMG Multiplier increases by 25%, and their Stun recovery speed decreases by 10%\nAfter an Agent uses a Chain Attack, their ATK increases by 20% and CRIT DMG by 30% for 20s."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-09-05",
+      "start": "2025-09-05 04:00:00",
+      "end": "2025-09-19 04:00:00",
+      "version": "2.2",
+      "buffs": [
+        {
+          "name": "Fiery Assault",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad deals 20%/40% bonus DMG.\nAfter triggering a critical hit, the Agent's Electric DMG increases by 30%; for Agents with Attack specialty, their CRIT DMG further increases by 40% for 5s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Artful",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent DMG increases by 20% and Physical DMG increases by an additional 20%.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's DEF decreases by 10% for 10s. After inflicting Disorder on an enemy, the enemy's DEF further decreases by 25% for 10s. Each effect's duration refreshes individually."
+        },
+        {
+          "name": "Harnessing Change",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Ultimate DMG increases by 30%. When launching Ultimate, the Agent's ATK increases by 15% for 15s. Repeated triggers reset the duration.\nAfter enemies become Stunned, their Stun DMG Multiplier increases by 35%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [
+            "When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of Adjudication; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 4 stacks of Adjudication. Adjudication can stack up to 6 times and lasts for 30 seconds. Repeated triggers reset the duration."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-09-19",
+      "start": "2025-09-19 04:00:00",
+      "end": "2025-10-03 04:00:00",
+      "version": "2.2",
+      "buffs": [
+        {
+          "name": "Chasing Blade",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Aftershock DMG  from Agents increases by 30% and their CRIT DMG increases by 30%.\nWhen Agents of Attack specialty hits an enemy with EX Special Attack or Ultimate, the enemy's all DMG RES is reduced by 30% for 15 seconds. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Aberration",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Increases the Agent's Anomaly Buildup Rate by 20%.\nWhen inflicting Attribute Anomaly on enemies, all squad members gain 60 points of Anomaly Proficiency, and DMG caused by Disorder increases by 40% for 15 seconds."
+        },
+        {
+          "name": "Collapse",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Dodge Counter and EX Special Attack DMG increases by 30%.\nWhen an Agent hits an enemy that is not Stunned, the Daze dealt increases by 10%. When hitting a Stunned enemy, CRIT DMG increases by 30%, and the enemy's Stun DMG Multiplier increases by 25%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [
+            "When an Agent hits The Defiler with Defensive Assist, the whole squad gains 1 stack of Adjudication; when an Agent knocks down The Defiler attacking in mid-air, the whole squad gains 4 stacks of Adjudication. Adjudication can stack up to 6 times and lasts for 30 seconds. Repeated triggers reset the duration."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|mechanics1   = DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state.",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-10-03",
+      "start": "2025-10-03 04:00:00",
+      "end": "2025-10-17 04:00:00",
+      "version": "2.2",
+      "buffs": [
+        {
+          "name": "Aberration",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Increases the Agent's Anomaly Buildup Rate by 20%.\nWhen inflicting Attribute Anomaly on enemies, all squad members gain 60 points of Anomaly Proficiency, and DMG caused by Disorder increases by 40% for 15 seconds."
+        },
+        {
+          "name": "Fiery Assault",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad deals 20%/40% bonus DMG.\nAfter triggering a critical hit, the Agent's Electric DMG increases by 30%; for Agents with Attack specialty, their CRIT DMG further increases by 40% for 5s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Clarity",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Max HP increases by 25%, and their Sheer DMG increases by 15%.\nAgents with Rupture specialty deal 15% more DMG, and their Ultimate DMG is additionally increased by 15%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [
+            "When the Miasma Priest switches phase, their Anomaly Buildup RES increases by 10% and CRIT DMG taken increases by 30%. This effect can stack up to 2 times and is cleared when Miasmic Shield breaks."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-10-17",
+      "start": "2025-10-17 04:00:00",
+      "end": "2025-10-31 04:00:00",
+      "version": "2.3",
+      "buffs": [
+        {
+          "name": "Pinnacle",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Rupture specialty Agent Sheer DMG increases by 10%, and reduces Miasma Shield 30% faster.\nWhile in Ether Veil, Agent Sheer DMG additionally increases by 30%, and hitting an enemy makes its Stun DMG Multiplier increase by 45% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Combined Attack",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad's CRIT DMG increases by 20%/60%.\nAfter an EX Special Attack or Ultimate, the Agent's Electric DMG increases by 20%. For Agents with Attack specialty, their DMG further increases by 30% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Dream Delusion",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Agent Anomaly Proficiency increases by 40.\nWhen inflicting Attribute Anomaly on enemies, their DEF is reduced by 10%, and Agent Anomaly DMG against them increases by 20% for 10 seconds. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|mechanics1   = DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state.",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-10-31",
+      "start": "2025-10-31 04:00:00",
+      "end": "2025-11-14 04:00:00",
+      "version": "2.3",
+      "buffs": [
+        {
+          "name": "Pinnacle",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Rupture specialty Agent Sheer DMG increases by 10%, and reduces Miasma Shield 30% faster.\nWhile in Ether Veil, Agent Sheer DMG additionally increases by 30%, and hitting an enemy makes its Stun DMG Multiplier increase by 45% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Dream Delusion",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Agent Anomaly Proficiency increases by 40.\nWhen inflicting Attribute Anomaly on enemies, their DEF is reduced by 10%, and Agent Anomaly DMG against them increases by 20% for 10 seconds. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Combined Attack",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad's CRIT DMG increases by 20%/60%.\nAfter an EX Special Attack or Ultimate, the Agent's Electric DMG increases by 20%. For Agents with Attack specialty, their DMG further increases by 30% for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-11-14",
+      "start": "2025-11-14 04:00:00",
+      "end": "2025-11-28 04:00:00",
+      "version": "2.3",
+      "buffs": [
+        {
+          "name": "Gathering Point",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agent Max HP increases by 20%, Ultimate DMG increases by 40%.\nAfter using an EX Special Attack, Energy and Adrenaline Generation Rate increase by 20% and Ether DMG increases by 35% for 20s, and repeated triggers reset the duration."
+        },
+        {
+          "name": "Interrupt",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Basic Attack, Dodge Counter, EX Special Attack, and Dash Attack DMG increases by 30%.\nAfter triggering a Perfect Dodge or Perfect Assist, increases all squad members' ATK by 10% and CRIT DMG by 10% for 15s. Stacks up to 3 times. The duration of each stack is calculated separately."
+        },
+        {
+          "name": "Raging Waves",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "When an Agent with Rupture specialty has HP below 80%/50% of their Max HP, their attacks ignore 10%/25% of the enemy's Ice RES.\nWhen Agents activate or extend an Ether Veil, the whole squad's Sheer DMG increases by 20%, CRIT DMG increases by 30% for 20s, repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-11-28",
+      "start": "2025-11-28 04:00:00",
+      "end": "2025-12-12 04:00:00",
+      "version": "2.4",
+      "buffs": [
+        {
+          "name": "Meditation",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Max HP increases by 30%, Ultimate DMG increases by 40%.\nAfter using an Ultimate, Energy and Adrenaline Generation Rate increase by 15%, Ether DMG and Ice DMG increase by 40% for 20s."
+        },
+        {
+          "name": "Sever Pulse",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Ultimate DMG increases by 30%, and when Agents Stun enemies, their Stun DMG Multiplier increases by 50%.\nAfter Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore 7% All-Attribute RES for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
+        },
+        {
+          "name": "Aberration",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Increases the Agent's Anomaly Buildup Rate by 20%.\nWhen inflicting Attribute Anomaly on enemies, all squad members gain 60 points of Anomaly Proficiency, and DMG caused by Disorder increases by 40% for 15 seconds."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2025-12-12",
+      "start": "2025-12-12 04:00:00",
+      "end": "2026-01-02 04:00:00",
+      "version": "2.4",
+      "buffs": [
+        {
+          "name": "Break Through",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Agent Sheer DMG increases by 15%. When Agents with [Rupture] specialty hit enemies with attacks, ignore 20% of the target's All-DMG RES.\nAfter activating an EX Special Attack, Agent Fire DMG increases by 30% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Tempering Body",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agents deal 20% more DMG and attacks ignore 10% of enemy All-DMG RES.\nAttack specialty Agents' ATK increases by 25%, Basic Attack DMG increases by 40%, and ignore 30% of enemy DEF."
+        },
+        {
+          "name": "Graceful Mastery",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Increases Agent Anomaly Buildup Rate by 25% and Anomaly Proficiency by 40.\nWhen an enemy suffers an Attribute Anomaly, Agents recover 500 additional Decibels and ATK increases by 30% for 15s. The Decibel recovery effect can trigger once every 15s."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-01-02",
+      "start": "2026-01-02 04:00:00",
+      "end": "2026-01-16 04:00:00",
+      "version": "2.5",
+      "buffs": [
+        {
+          "name": "Focus Energy",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent ATK increases by 16%, and enemy Stun DMG Multiplier increases by 30%.\nWhen in Ether Veil, Agent attacks that hit enemies ignore 10% of Physical RES and 15% of DEF."
+        },
+        {
+          "name": "Dream Delusion",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Agent Anomaly Proficiency increases by 40.\nWhen inflicting Attribute Anomaly on enemies, their DEF is reduced by 10%, and Agent Anomaly DMG against them increases by 20% for 10 seconds. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Sonata",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Decibel Generation Rate increases by 20%.\nUltimates and EX Special Attacks ignore 20% of DMG RES on hit. After an Ultimate hits enemies, Agent Ultimate and EX Special Attack DMG increase by 50% for 30s, repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether, Physical",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-01-16",
+      "start": "2026-01-16 04:00:00",
+      "end": "2026-01-30 04:00:00",
+      "version": "2.5",
+      "buffs": [
+        {
+          "name": "Focus Energy",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent ATK increases by 16%, and enemy Stun DMG Multiplier increases by 30%.\nWhen in Ether Veil, Agent attacks that hit enemies ignore 10% of Physical RES and 15% of DEF."
+        },
+        {
+          "name": "Mutation",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent ATK increases by 25%, Anomaly Proficiency increases by 40.\nAfter inflicting Attribute Anomaly on enemies, their All-DMG RES is reduced by 10%, and Agent Attribute Anomaly DMG against them is increased by 30% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Harnessing Change",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Ultimate DMG increases by 30%. When launching Ultimate, the Agent's ATK increases by 15% for 15s. Repeated triggers reset the duration.\nAfter enemies become Stunned, their Stun DMG Multiplier increases by 35%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-01-30",
+      "start": "2026-01-30 04:00:00",
+      "end": "2026-02-13 04:00:00",
+      "version": "2.5",
+      "buffs": [
+        {
+          "name": "Adjudication",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "While in Ether Veil, Agent ATK increases by 20%, CRIT DMG increases by 20%.\nEnemy Stun DMG Multiplier increases by 30%, and when Agent Basic Attacks and Ultimates hit enemies, they ignore 10% of Physical RES and 10% of DEF."
+        },
+        {
+          "name": "Frost Night",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Ice DMG and Physical DMG increase by 30%.\nWhen inflicting Attribute Anomaly on enemies, the whole squad's ATK increases by 25% and Decibel Generation Rate increases by 20% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Formation Breaker",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "After Stunning enemies, their Stun DMG Multiplier increases by 35%, and their Stun recovery speed decreases by 10%.\nAfter an Agent uses an EX Special Attack, their CRIT DMG increases by 40% for 20s."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-02-13",
+      "start": "2026-02-13 04:00:00",
+      "end": "2026-02-27 04:00:00",
+      "version": "2.6",
+      "buffs": [
+        {
+          "name": "Ride the Current",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agents within Ether Veil have their ATK increased by 15%, and when their Basic Attack or Ultimate hits an enemy, it ignores 15% of enemy DEF.\nAfter an Agent with Assist specialty activates an EX Special Attack, the whole squad's Physical DMG increases by 20% and their CRIT DMG increases by 40% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Overwhelming Might",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Agent Max HP increases by 30%, Ultimate DMG increases by 40%.\nAfter using an Ultimate, Energy and Adrenaline Generation Rate increase by 15%, Ether DMG and Fire DMG increase by 40% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Mutation",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent ATK increases by 25%, Anomaly Proficiency increases by 40.\nAfter inflicting Attribute Anomaly on enemies, their All-DMG RES is reduced by 10%, and Agent Attribute Anomaly DMG against them is increased by 30% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-02-27",
+      "start": "2026-02-27 04:00:00",
+      "end": "2026-03-13 04:00:00",
+      "version": "2.6",
+      "buffs": [
+        {
+          "name": "Blazing Sweep",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "When an Agent inflicts an Attribute Anomaly on an enemy, their All-Attribute RES decreases by 10%, and their Ether RES decreases by 10% for 15s. Repeated triggers refresh the duration.\nAgent's Attribute Anomaly DMG increases by 15%, their Abloom DNG increases by 15%, and the Anomaly Buildup from their Chain Attacks and Ultimates increases by 20%."
+        },
+        {
+          "name": "Shatterboon",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent Electric DMG and Physical DMG increase by 20%. When Basic Attack, Chain Attack, or Ultimate hits an enemy, CRIT DMG increases by 30%.\nWhile within Ether Veil, Agent ATK increases by 10%, and attacks ignore 15% of enemy DEF."
+        },
+        {
+          "name": "Clarity",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Max HP increases by 25%, and their Sheer DMG increases by 15%.\nAgents with Rupture specialty deal 15% more DMG, and their Ultimate DMG is additionally increased by 15%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Fire, Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-13",
+      "start": "2026-03-13 04:00:00",
+      "end": "2026-03-27 04:00:00",
+      "version": "2.6",
+      "buffs": [
+        {
+          "name": "Heartcrusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent CRIT DMG increases by 30%.\nATK of Agents with Attack specialty increases by 10%. Their Basic Attack DMG increases by 30% and ignore 15% of enemy DEF."
+        },
+        {
+          "name": "Psychics",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by 10%, and Ether RES is reduced by 15% for 15s. Repeated triggers refresh the duration.\nAgent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by 15%. Agent Attribute Anomaly DMG increases by 15%, and Abloom DMG increases by 20%."
+        },
+        {
+          "name": "Harnessing Change",
+          "icon": "Deadly Assault Buff (Ultra)",
+          "effect": "Ultimate DMG increases by 30%. When launching Ultimate, the Agent's ATK increases by 15% for 15s. Repeated triggers reset the duration.\nAfter enemies become Stunned, their Stun DMG Multiplier increases by 35%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether, Physical",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-27",
+      "start": "2026-03-27 04:00:00",
+      "end": "2026-04-10 04:00:00",
+      "version": "2.7",
+      "buffs": [
+        {
+          "name": "Metamorph",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "When an Agent inflicts an Attribute Anomaly on an enemy, the enemy recovers from Stun 15% slower, and the whole squad's ATK increases by 15% for 20s. Repeated triggers reset the duration.\nWhen an enemy is Stunned, the whole squad recovers 20 Energy, and Abloom DMG increases by 30% for 30s. Repeated triggers reset the duration. The Energy Generation effect can trigger once every 30s."
+        },
+        {
+          "name": "Spectral Rupture",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Agent Ultimate DMG increases by 30%. After an Agent launches an Ultimate, the whole squad's Sheer DMG increases by 10% and CRIT DMG increases by 25% for 20s. Repeated triggers reset the duration.\nAfter an Agent Stuns an enemy, their Stun DMG Multiplier increases by 20%."
+        },
+        {
+          "name": "Sudden Nightfall",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent Basic Attack, Dodge Counter, and Ultimate DMG is increased by 20%, and ignores 30% of the enemy's Ice RES.\nWhen inflicting Disorder on an enemy, Agent CRIT DMG is increased by 50%, the enemy's Stun recovery speed is decreased by 15%, and the Stun DMG Multiplier is increased by 30% for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-04-10",
+      "start": "2026-04-10 04:00:00",
+      "end": "2026-04-24 04:00:00",
+      "version": "2.7",
+      "buffs": [
+        {
+          "name": "Metamorph",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "When an Agent inflicts an Attribute Anomaly on an enemy, the enemy recovers from Stun 15% slower, and the whole squad's ATK increases by 15% for 20s. Repeated triggers reset the duration.\nWhen an enemy is Stunned, the whole squad recovers 20 Energy, and Abloom DMG increases by 30% for 30s. Repeated triggers reset the duration. The Energy Generation effect can trigger once every 30s."
+        },
+        {
+          "name": "Combined Attack",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad's CRIT DMG increases by 20%/60%.\nAfter an EX Special Attack or Ultimate, the Agent's Electric DMG increases by 20%. For Agents with Attack specialty, their DMG further increases by 30% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Collapse",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Dodge Counter and EX Special Attack DMG increases by 30%.\nWhen an Agent hits an enemy that is not Stunned, the Daze dealt increases by 10%. When hitting a Stunned enemy, CRIT DMG increases by 30%, and the enemy's Stun DMG Multiplier increases by 25%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Fire, Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-04-24",
+      "start": "2026-04-24 04:00:00",
+      "end": "2026-05-08 04:00:00",
+      "version": "2.7",
+      "buffs": [
+        {
+          "name": "Metamorph",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "When an Agent inflicts an Attribute Anomaly on an enemy, the enemy recovers from Stun 15% slower, and the whole squad's ATK increases by 15% for 20s. Repeated triggers reset the duration.\nWhen an enemy is Stunned, the whole squad recovers 20 Energy, and Abloom DMG increases by 30% for 30s. Repeated triggers reset the duration. The Energy Generation effect can trigger once every 30s."
+        },
+        {
+          "name": "Swift Strike",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with the Attack specialty in the squad, the whole squad's ATK increases by 10%/25%.\nAgents' Basic Attack DMG increases by 40% and ignores 20% of the enemy's Electric RES."
+        },
+        {
+          "name": "Heartcrusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent CRIT DMG increases by 30%.\nATK of Agents with Attack specialty increases by 10%. Their Basic Attack DMG increases by 30% and ignore 15% of enemy DEF."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-05-08",
+      "start": "2026-05-08 04:00:00",
+      "end": "2026-05-22 04:00:00",
+      "version": "2.8",
+      "buffs": [
+        {
+          "name": "Scorching Frost",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Anomaly Proficiency increases by 30 pts, and Abloom deals 10% bonus DMG.\nAfter inflicting Abloom on enemies, enemy Ice RES drops by 25%, and Agents deal 30% bonus Ice DMG for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Breakthrough",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Rupture specialty Agent Sheer DMG increases by 15%, and reduces Miasma Shield 30% faster.\nWhile in Ether Veil, Agent Ether DMG increases by 25%, and hitting an enemy makes its Stun DMG Multiplier increase by 25% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Combined Attack",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "When there are 1/2 Agents with Attack specialty in the squad, the whole squad's CRIT DMG increases by 20%/60%.\nAfter an EX Special Attack or Ultimate, the Agent's Electric DMG increases by 20%. For Agents with Attack specialty, their DMG further increases by 30% for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-05-22",
+      "start": "2026-05-22 04:00:00",
+      "end": "2026-06-05 04:00:00",
+      "version": "2.8",
+      "buffs": [
+        {
+          "name": "Scorching Frost",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Anomaly Proficiency increases by 30 pts, and Abloom deals 10% bonus DMG.\nAfter inflicting Abloom on enemies, enemy Ice RES drops by 25%, and Agents deal 30% bonus Ice DMG for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Decree",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Agent Sheer DMG increases by 20%.\nAfter launching EX Special Attack, Agents with Rupture specialty deal 50% bonus CRIT DMG, and their EX Special Attack as well as Ultimate ignore 30% of enemy Physical RES on hit for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Singular Blade",
+          "icon": "Deadly Assault Buff (Disorder)",
+          "effect": "Agent Anomaly Proficiency increases by 20, and Attribute Anomaly DMG increases by 10%.\nWhen inflicting an Attribute Anomaly on an enemy, the whole squad's CRIT DMG increases by 60%, and the enemy's DEF decreases by 10% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether, Wind",
+          "resistance": "Fire, Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-06-05",
+      "start": "2026-06-05 04:00:00",
+      "end": "2026-06-19 03:59:59",
+      "version": "2.8",
+      "buffs": [
+        {
+          "name": "Chilling Edge",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Ice DMG and Physical DMG increase by 40%, and Abloom DMG increases by 20%.\nAfter an Agent inflicts an Attribute Anomaly on an enemy, their DEF is reduced by 15%, and their Ice RES is reduced by 30% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Decree",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Agent Sheer DMG increases by 20%.\nAfter launching EX Special Attack, Agents with Rupture specialty deal 50% bonus CRIT DMG, and their EX Special Attack as well as Ultimate ignore 30% of enemy Physical RES on hit for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Heartcrusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent CRIT DMG increases by 30%.\nATK of Agents with Attack specialty increases by 10%. Their Basic Attack DMG increases by 30% and ignore 15% of enemy DEF."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Physical",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-06-19",
+      "start": "2026-06-19 04:00:00",
+      "end": "2026-07-03 03:59:59",
+      "version": "3.0",
+      "buffs": [
+        {
+          "name": "Northern Wind",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent ATK increases by 10%. After inflicting Vortex on an enemy, the whole squad's ATK increases by 5%, and Anomaly Proficiency increases by 10, lasting for 15s, stacking up to 3 times. Repeated triggers reset the duration.\nAfter inflicting a Wind or Ice Attribute Anomaly on an enemy, the enemy's DEF  decreases by 10% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Onslaught",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Attack specialty Agents' Ether DMG and Ice DMG increases by 35%.\nBasic Attack and Ultimate deal 20% more DMG, ignoring 10% of the enemy's DEF. After launching a Chain Attack/EX Special Attack, the Agent's CRIT DMG increases by 45% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Shatter",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Agent Sheer DMG increases by 20%, and HP increases by 15%.\nAfter launching EX Special Attack, Agents with the Rupture specialty deal 40% bonus CRIT DMG, and their EX Special Attack as well as Ultimate ignore 15% of enemy Physical RES and Ether RES for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-07-03",
+      "start": "2026-07-03 04:00:00",
+      "end": "2026-07-17 03:59:59",
+      "version": "3.0",
+      "buffs": [
+        {
+          "name": "Northern Wind",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent ATK increases by 10%. After inflicting Vortex on an enemy, the whole squad's ATK increases by 5%, and Anomaly Proficiency increases by 10, lasting for 15s, stacking up to 3 times. Repeated triggers reset the duration.\nAfter inflicting a Wind or Ice Attribute Anomaly on an enemy, the enemy's DEF  decreases by 10% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Huntdown",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "DMG dealt by Agents increases by 20%, and CRIT DMG increases by 20%.\nAttack specialty Agents' ATK increases by 10%, DMG dealt by Basic Attack/Ultimate increases by 20%, and ignore 10% of enemies' DEF."
+        },
+        {
+          "name": "Oblivion",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Daze inflicted by the Agent increases by 20%. Ultimate/Chain Attack ignore 30% of the enemy's All-Attribute RES.\nAfter launching a Chain Attack, the whole squad's ATK increases by 10% and CRIT DMG increases by 15% for 20s, stacking up to 3 times. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-07-17",
+      "start": "2026-07-17 04:00:00",
+      "end": "2026-07-29 05:59:59",
+      "version": "3.0",
+      "buffs": [
+        {
+          "name": "Frostbite Breath",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent's Wind DMG and Ice DMG increase by 20%, and their Anomaly Proficiency increases by 20.\nWhen an Attribute Anomaly is inflicted on an enemy, the enemy's All-DMG RES  is reduced by 10%, and Attribute Anomaly DMG dealt by the whole squad increases by 10% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Oblivion",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Daze inflicted by the Agent increases by 20%. Ultimate/Chain Attack ignore 30% of the enemy's All-Attribute RES.\nAfter launching a Chain Attack, the whole squad's ATK increases by 10% and CRIT DMG increases by 15% for 20s, stacking up to 3 times. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Deconstruction",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Anomaly Proficiency increases by 45.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's DEF is reduced by 10% for 10s. After triggering Disorder, the enemy's DEF is additionally reduced by 15% for 10s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-07-29",
+      "start": "2026-07-29 10:00:00",
+      "end": "2026-08-14 03:59:59",
+      "version": "3.1",
+      "buffs": [
+        {
+          "name": "United Strength",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Agents in the squad with Anomaly specialty, the whole squad's Anomaly Proficiency increases by 30/70 respectively, and Attribute Anomaly DMG dealt increases by 10%/25% respectively.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by 15% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Sneak Attack",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent ATK increases by 10%, their Anomaly Proficiency increases by 30 pts, and their CRIT DMG increases by 40%.\nAfter an Agent inflicts Attribute Anomaly on an enemy, their DEF decreases by 10% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Heartcrusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent CRIT DMG increases by 30%.\nATK of Agents with Attack specialty increases by 10%. Their Basic Attack DMG increases by 30% and ignore 15% of enemy DEF."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "|resistance   =",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "DMG dealt to boss enemies by Attribute Anomaly is increased by 50%. While Notorious - Dead End Butcher is in Ether Enhanced state, the DMG it takes is reduced by 15%, and the Daze value dealt by Agents to it is reduced by 30%. Triggering Disorder on Notorious - Dead End Butcher immediately forces it to exit the Ether Enhanced state."
+          ],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "|suggspec     =",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "|resistance   =",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "When an Agent's attack hits a Boss, the Boss gains 1 point of Dissonance. The same Agent can apply at most 1 point of Dissonance every 1s."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-08-14",
+      "start": "2026-08-14 04:00:00",
+      "end": "2026-08-28 03:59:59",
+      "version": "3.1",
+      "buffs": [
+        {
+          "name": "United Strength",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Agents in the squad with Anomaly specialty, the whole squad's Anomaly Proficiency increases by 30/70 respectively, and Attribute Anomaly DMG dealt increases by 10%/25% respectively.\nAfter inflicting an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by 15% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Frost Reins",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "For Agents with Attack specialty, their ATK increases by 25%. When their Basic Attack, EX Special Attack, or Chain Attack hits an enemy, it ignores 30% of the target's Ice RES and Ether RES.\nWhen an Agent hits a Stunned enemy, the target's Stun DMG Multiplier increases by 40% for 5s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Breakthrough",
+          "icon": "Deadly Assault Buff (Ruin)",
+          "effect": "Rupture specialty Agent Sheer DMG increases by 15%, and reduces Miasma Shield 30% faster.\nWhile in Ether Veil, Agent Ether DMG increases by 25%, and hitting an enemy makes its Stun DMG Multiplier increase by 25% for 10s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "|resistance   =",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [
+            "When an Agent lands Shutdown on an enemy, the enemy's All-Attribute RES decreases by 10%, Agents with Attack specialty gain 20% bonus ATK, 25% bonus PEN Ratio, and their Ice and Ether CRIT DMG increases by 60%.<br />Upon triggering a special stagger, the whole squad's Anomaly Proficiency increases by 40 pts and their Anomaly DMG increases by 30%."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-08-28",
+      "start": "2026-08-28 04:00:00",
+      "end": "2026-09-11 03:59:59",
+      "version": "3.1",
+      "buffs": [
+        {
+          "name": "Icy Raid",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "DMG dealt by Agents' Basic Attack and Ultimate increases by 30%. When an Agent with Attack specialty hits an enemy, their attacks ignore 20% of the target's Ice RES.\nAfter an Agent uses an EX Special Attack, their own Ice DMG increases by 30% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Mutation II",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Agents with Anomaly specialty in your squad, the whole squad's Attribute Anomaly DMG , and their ATK  respectively.\nWhen dealing Attribute Anomaly DMG to an enemy, ignore  of their All-Attribute RES and  of their DEF."
+        },
+        {
+          "name": "Heartcrusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agent CRIT DMG increases by 30%.\nATK of Agents with Attack specialty increases by 10%. Their Basic Attack DMG increases by 30% and ignore 15% of enemy DEF."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Ether",
+          "resistance": "|suggspec     =",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical",
+          "resistance": "Ice, Ether",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice",
+          "resistance": "Physical",
+          "mechanics": [
+            "When an Agent lands Shutdown on an enemy, the enemy's All-Attribute RES decreases by 10%, Agents with Attack specialty gain 20% bonus ATK, 25% bonus PEN Ratio, and their Ice and Ether CRIT DMG increases by 60%.<br />Upon triggering a special stagger, the whole squad's Anomaly Proficiency increases by 40 pts and their Anomaly DMG increases by 30%."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-09-11",
+      "start": "2026-09-11 04:00:00",
+      "end": "2026-09-25 03:59:59",
+      "version": "3.2",
+      "buffs": [
+        {
+          "name": "Sharp Rupture",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agent PEN Ratio increases by 5%. When an attack hits an enemy, it ignores 15% of the target's Electric RES.\nAfter an Agent uses an EX Special Attack or Special Attack, Sharp DMG increases by 20% and DEF increases by 10% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Cinders of Corrosion",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Agents in the squad with the Anomaly specialty, the whole squad's Anomaly Proficiency increases by 20/60 respectively, and Anomaly Buildup Rate increases by 10%/20% respectively.\nAfter an Agent inflicts an Attribute Anomaly on an enemy, the enemy's DEF is reduced by 10% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Gleaming Frost",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agents with the Attack specialty deal 20% more Ice DMG.\nAgent CRIT DMG increases by 30%. When attacking a Stunned enemy, the enemy's Stun DMG Multiplier additionally increases by 20% for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire, Electric",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "|resistance   =",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-09-25",
+      "start": "2026-09-25 04:00:00",
+      "end": "2026-10-09 03:59:59",
+      "version": "3.2",
+      "buffs": [
+        {
+          "name": "Ultimate Edge",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agent Sharp DMG increases by 15%, and their DEF increases by 15%.\nAfter an Agent uses an EX Special Attack, Special Attack or Ultimate, attacks ignore 20% of enemy Electric RES on hit for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Cinders of Corrosion",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Agents in the squad with the Anomaly specialty, the whole squad's Anomaly Proficiency increases by 20/60 respectively, and Anomaly Buildup Rate increases by 10%/20% respectively.\nAfter an Agent inflicts an Attribute Anomaly on an enemy, the enemy's DEF is reduced by 10% for 10s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Collapse II",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agent Ether DMG and Physical DMG increase by 25%, and Daze dealt by Agents with the Stun specialty increases by 20%.\nAfter an Agent stuns an enemy, the enemy's Stun DMG Multiplier increases by 40% and they recover from Stun 15% slower for 20s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire, Electric",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Physical, Ether",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ice, Physical, Wind",
+          "resistance": "Electric",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-10-09",
+      "start": "2026-10-09 04:00:00",
+      "end": "2026-10-23 03:59:59",
+      "version": "3.2",
+      "buffs": [
+        {
+          "name": "Frigidity",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Ice DMG increases by 15%, and their Anomaly Proficiency increases by 60.\nWhen an Agent triggers Abloom or Disorder on an enemy, Attribute Anomaly DMG and Disorder DMG dealt by the whole squad increase by 25%, and their Buildup Rate increases by 15% for 15s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Defense Crusher",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Daze dealt to enemies by Agents increases by 20%.\nAgents with the Attack specialty have their ATK increased by 20%. After using Ultimate, their CRIT DMG increases by 50% for 20s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Knife Edge",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agent DEF increases by 15%, and their Sharp DMG increases by 15%.\nFor Agents with the Stun specialty, Daze dealt by their EX Special Attack increases by 20%. After an Agent uses an EX Special Attack or Special Attack, Electric DMG and Wind DMG increase by 30% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire, Electric",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "|resistance   =",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "When an Agent's attack hits a Boss, the Boss gains 1 point of Dissonance. The same Agent can apply at most 1 point of Dissonance every 1s."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-10-23",
+      "start": "2026-10-23 04:00:00",
+      "end": "2026-11-06 03:59:59",
+      "version": "3.3",
+      "buffs": [
+        {
+          "name": "Blazing Descent",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "If there are 2/3 Anomaly specialty Agents in your squad, the whole squad's Anomaly Proficiency increases by 20/50 respectively.\nWhen an Anomaly specialty Agent deals Attribute Anomaly DMG and triggers a critical hit, Attribute Anomaly DMG dealt by the whole squad increases by 20%, and Fire Attribute Anomaly DMG increases by 10% for 15s; repeated triggers reset the duration."
+        },
+        {
+          "name": "Radiant Sky",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Stun specialty Agents' Daze increases by 20%, and Energy generation efficiency increases by 20%.\nAfter the Agent uses an EX Special Attack or Special Attack, Sharp DMG increases by 30%, and attacks that hit enemies ignore 20% of their Electric RES and Ether RES for 15s; repeated triggers reset the duration."
+        },
+        {
+          "name": "Perfect Rhythm",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Stun specialty Agents' Daze increases by 15%. Upon hitting a Stunned enemy, their Stun recovery Speed reduces by 10% for 15s; repeated triggers reset the duration.\nAttribute Anomaly DMG dealt by Agents increases by 15%. Against Stunned enemies, Attribute Anomaly DMG dealt additionally increases by 25%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Ether",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Ether, Wind",
+          "resistance": "Fire, Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "When an Agent inflicts an Attribute Anomaly on an enemy, the target enemy gains 1 stack of Blight Mark of the corresponding attribute. When an enemy's Gash is removed upon Maim DMG settlement, they gain 2 stacks of non-Attribute Blight Marks, lasting 10s. Blight Marks can stack up to 3 times, and reapplying a Blight Mark of the same Attribute resets its duration."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-11-06",
+      "start": "2026-11-06 04:00:00",
+      "end": "2026-11-20 03:59:59",
+      "version": "3.3",
+      "buffs": [
+        {
+          "name": "Blazing Radiance",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Anomaly specialty Agents' ATK increases by 10%, and Fire Anomaly Buildup Rate increases by 10%.\nWhen an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad's Anomaly Proficiency increases by 30 and Attribute Anomaly DMG increases by 10% for 15s; repeated triggers reset the duration."
+        },
+        {
+          "name": "Storm Tribulation",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agents' Wind DMG increases by 40%, and Wind CRIT DMG increases by 40%.\nAttack specialty Agents' ATK increases by 25%, and Basic Attack DMG increases by 40%."
+        },
+        {
+          "name": "Corroding Edge",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Agents' Electric DMG increases by 30%, Sharp DMG increases by 10%.\nAttack or Armorer specialty Agents' PEN Ratio increases by 20%, and DMG dealt by Special Attack and EX Special Attack increases by 30%."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Electric, Wind",
+          "resistance": "Fire",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Fire",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20",
+      "start": "2026-11-20 04:00:00",
+      "end": "2026-12-02 03:59:59",
+      "version": "3.3",
+      "buffs": [
+        {
+          "name": "Sweeping Frost",
+          "icon": "Deadly Assault Buff (ATK)",
+          "effect": "Agents' Wind DMG increases by 30%. When attacks hit enemies, ignore 30% of their Wind RES.\nAttack specialty Agents' CRIT DMG increases by 40% and Basic Attack DMG increases by 50%."
+        },
+        {
+          "name": "Surging Thunder",
+          "icon": "Deadly Assault Buff (Stun)",
+          "effect": "Agents' DEF increases by 10%, and their Sharp DMG increases by 15%.\nAfter an Agent uses an EX Special Attack, Special Attack, or Ultimate, Electric DMG and Wind DMG increases by 20% for 15s; repeated triggers reset the duration."
+        },
+        {
+          "name": "Spirit Zenith",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Anomaly specialty Agents' ATK increases by 10%, and Fire and Wind Anomaly Buildup Rate increases by 10%.\nWhen an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad gains 20 Energy, and Attribute Anomaly DMG increases by 20% for 20s. This effect can trigger once every 20s."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire, Electric",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Fire",
+          "resistance": "|suggspec     =",
+          "mechanics": [
+            "When an Agent's attack hits a Boss, the Boss gains 1 point of Dissonance. The same Agent can apply 1 point of Dissonance at most once every 1s."
+          ],
+          "targets": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "start": "2026-12-02 11:00:00",
+      "end": "2026-12-18 03:59:59",
+      "version": "3.4",
+      "buffs": [
+        {
+          "name": "Temper",
+          "icon": "Deadly Assault Buff (ThemeSpace)",
+          "effect": "Armorer specialty Agents' DEF increases by 7.5%, and their Fire DMG increases by 35%.\nWhen an Agent triggers a critical hit, Laceration DMG increases by 10% for 5s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Encircle",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Anomaly specialty Agents' ATK increases by 15%, and their Ice DMG as well as Ether DMG increase by 30%.\nAnomaly specialty Agents' Disorder DMG increases by 35%, and their Abloom DMG increases by 20%."
+        },
+        {
+          "name": "Blazing Oblivion",
+          "icon": "Deadly Assault Buff (Element)",
+          "effect": "Agent Fire DMG increases by 20%, and Fire Anomaly Buildup Rate increases by 10%.\nWhen an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG increases by 20% for 15s. Repeated triggers reset the duration."
+        }
+      ],
+      "challenges": [
+        {
+          "slot": "Trial Mode: First Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Second Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Wind, Ice",
+          "resistance": "Physical",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Trial Mode: Third Challenge",
+          "mode": "trial",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "Ice",
+          "mechanics": [],
+          "targets": []
+        },
+        {
+          "slot": "Adversity Mode",
+          "mode": "adversity",
+          "enemy": "",
+          "level": 70,
+          "weakness": "Fire",
+          "resistance": "",
+          "mechanics": [],
+          "targets": []
+        }
+      ]
+    }
+  ]
+}
