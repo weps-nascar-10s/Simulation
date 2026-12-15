@@ -2,7 +2,7 @@ window.SITE_DATA = {
   "meta": {
     "datasetVersion": "0.3.0+3.5.1",
     "gameVersion": "3.5.1",
-    "generatedAt": "2026-12-15T06:00:04.191Z"
+    "generatedAt": "2026-12-15T07:29:43.859Z"
   },
   "seasons": [
     {
@@ -1330,7 +1330,7 @@ window.SITE_DATA = {
         "penRatio": 0,
         "penFlat": 36,
         "anomalyMastery": 97,
-        "dmgBonus": 1.98,
+        "dmgBonus": 2.33,
         "resPen": 0.35,
         "defReduction": 0.41,
         "stunDmgBonus": 0.6,
@@ -1528,7 +1528,7 @@ window.SITE_DATA = {
         "penRatio": 0,
         "penFlat": 0,
         "anomalyMastery": 90,
-        "dmgBonus": 0,
+        "dmgBonus": 0.25,
         "resPen": 0,
         "defReduction": 0,
         "stunDmgBonus": 0,

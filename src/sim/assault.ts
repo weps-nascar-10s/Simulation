@@ -9,6 +9,7 @@ import { DEFAULT_COMBAT_CONFIG, type ActionDefinition, type EnemyState } from '.
 import type { ActiveEffect } from '../effects/engine.ts';
 import type { EffectDefinition } from '../domain/types.ts';
 import { findAssaultBoss, rankForScore, scoreAssaultDamage, type AssaultRank } from '../score/assault.ts';
+import { activeAbilityEffectsForCharacter } from '../calc/abilityModifiers.ts';
 
 export interface AssaultManualStats {
   atk: number;
@@ -299,7 +300,7 @@ export function runAssaultEstimate(index: DatasetIndex, preset: PartyPreset, opt
     state.activeIndex = options.characterIndex;
     const combatant = state.combatants[options.characterIndex]!;
     townStats = combatant.townStats;
-    activeEffects = combatant.activeEffects;
+    activeEffects = [...combatant.activeEffects, ...activeAbilityEffectsForCharacter(index, preset, options.characterIndex)];
     enemy = state.enemy;
     config = state.config;
     level = character.level;

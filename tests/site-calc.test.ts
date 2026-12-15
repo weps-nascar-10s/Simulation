@@ -120,7 +120,7 @@ test('static site calc matches the Node model for season 30', async () => {
 
   assert.ok(Math.abs(site.perRotation - node.damage.perRotation) < 1e-6, `perRotation ${site.perRotation} vs ${node.damage.perRotation}`);
   assert.ok(Math.abs(site.total - node.damage.total) < 1e-6);
-  assert.ok(Math.abs(site.perRotation - 2689531) < 5, `season 30 perRotation ${site.perRotation}`);
+  assert.ok(Math.abs(site.perRotation - 3005415) < 5, `season 30 perRotation ${site.perRotation}`);
   assert.equal(site.damageScore, node.score.damageScore);
   assert.equal(site.totalScore, node.score.totalScore);
   assert.equal(site.rank, node.score.rank);

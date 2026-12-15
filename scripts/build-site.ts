@@ -2,6 +2,9 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { indexDataset, loadDataset } from '../src/data/dataset.ts';
 import { resolvePartySnapshot } from '../src/calc/preset.ts';
+import { aggregateStats } from '../src/calc/aggregate.ts';
+import { activeAbilityEffectsForCharacter } from '../src/calc/abilityModifiers.ts';
+import { gatherModifiers } from '../src/effects/engine.ts';
 import { findBossDef } from '../src/sim/assault.ts';
 import type { CharacterRecord, EffectDefinition, PartyPreset } from '../src/domain/types.ts';
 
@@ -29,29 +32,32 @@ function skillMovesOf(record: { skillMoves: CharacterRecord['skillMoves'] }) {
   }));
 }
 
-const characters = party.characters.map((snapshot) => {
+const characters = party.characters.map((snapshot, characterIndex) => {
   const record = index.characters.get(snapshot.characterId);
   if (!record) throw new Error(`Missing character record: ${snapshot.characterId}`);
   const combatEffects = [
     ...(snapshot.enginePassive?.effects ?? []),
     ...snapshot.manualCombatEffects,
   ];
+  const abilityEffects = activeAbilityEffectsForCharacter(index, preset, characterIndex);
+  const abilityMods = gatherModifiers(abilityEffects, characterIndex, 0);
+  const townStats = aggregateStats(snapshot.townStats, abilityMods.statModifiers).stats;
   return {
     id: snapshot.characterId,
     name: snapshot.characterName,
     element: snapshot.element,
     level: snapshot.level,
-    atk: snapshot.townStats.atk,
-    critRate: snapshot.townStats.critRate,
-    critDmg: snapshot.townStats.critDmg,
-    penRatio: snapshot.townStats.penRatio,
-    penFlat: snapshot.townStats.penFlat,
-    anomalyMastery: snapshot.townStats.anomalyMastery,
-    dmgBonus: sumCombatEffect(combatEffects, 'dmgBonus'),
-    resPen: sumCombatEffect(combatEffects, 'resPen'),
-    defReduction: sumCombatEffect(combatEffects, 'defIgnore'),
-    stunDmgBonus: sumCombatEffect(combatEffects, 'stunDmgBonus'),
-    anomalyDmgBonus: sumCombatEffect(combatEffects, 'anomalyDmgBonus'),
+    atk: townStats.atk,
+    critRate: townStats.critRate,
+    critDmg: townStats.critDmg,
+    penRatio: townStats.penRatio,
+    penFlat: townStats.penFlat,
+    anomalyMastery: townStats.anomalyMastery,
+    dmgBonus: sumCombatEffect(combatEffects, 'dmgBonus') + abilityMods.dmgBonus,
+    resPen: sumCombatEffect(combatEffects, 'resPen') + abilityMods.resPen,
+    defReduction: sumCombatEffect(combatEffects, 'defIgnore') + abilityMods.defIgnore,
+    stunDmgBonus: sumCombatEffect(combatEffects, 'stunDmgBonus') + abilityMods.stunDmgBonus,
+    anomalyDmgBonus: sumCombatEffect(combatEffects, 'anomalyDmgBonus') + abilityMods.anomalyDmgBonus,
     skillMoves: skillMovesOf(record),
   };
 });

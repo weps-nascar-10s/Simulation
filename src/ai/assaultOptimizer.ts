@@ -49,8 +49,8 @@ export function optimizeAssaultParty(
   const timeLimit = options.timeLimit ?? 180;
   const skillLevel = options.skillLevel ?? 12;
   const skillUses = options.skillUses ?? 1;
-  const rotationTimes = options.rotationTimes ?? [10, 15, 20, 25, 30];
-  const maxSkills = options.maxSkillsPerCharacter ?? 8;
+  const rotationTimes = options.rotationTimes ?? [5, 8, 10, 12, 15, 18, 20, 24, 30, 40, 60];
+  const maxSkills = options.maxSkillsPerCharacter ?? Number.POSITIVE_INFINITY;
 
   const party = index.charactersByGameId; // not used directly
   void party;
@@ -65,7 +65,7 @@ export function optimizeAssaultParty(
     const moves = record.skillMoves
       .filter((m) => m.basePercent > 0)
       .sort((a, b) => b.basePercent - a.basePercent)
-      .slice(0, maxSkills);
+      .slice(0, Number.isFinite(maxSkills) ? maxSkills : undefined);
     return moves.map((move) => ({
       characterIndex,
       characterId: id,
